@@ -44,8 +44,8 @@ Artigos que abordem desenvolvimento web. <br>
 Estudos publicados entre 2025 e 2026. <br>
 Artigos completos disponíveis para leitura. <br>
 
-4.	Critérios de exclusão aplicados e quantidade de artigos.
-<br> — Exemplos:
+4.	Critérios de exclusão aplicados e quantidade de artigos. <br>
+— Exemplos: <br>
 Artigos duplicados. <br>
 Estudos que não tenham relação direta com o tema. <br>
 Trabalhos anteriores a 2025. <br>
