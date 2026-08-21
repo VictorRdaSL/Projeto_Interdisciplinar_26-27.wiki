@@ -36,9 +36,8 @@ Bases: Google Scholar ,IEEE Xplore ,ACM Digital Library ,ScienceDirect , Springe
 
 
 3.	Critérios de inclusão aplicados e quantidade de artigos
-Definir quais artigos podem ou não fazer parte da pesquisa.
-
-Critérios de inclusão — exemplos:
+   Definir quais artigos podem ou não fazer parte da pesquisa.
+### Critérios de inclusão — exemplos:
 Artigos relacionados a sistemas de estoque. 
 Artigos que abordem desenvolvimento web. 
 Estudos publicados entre determinados anos. 
