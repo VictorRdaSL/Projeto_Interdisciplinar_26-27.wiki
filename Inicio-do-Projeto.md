@@ -25,7 +25,7 @@ Sistema online de controle de estoque
 Sistema informatizado de estoque
 
 2.	String de busca com a quantidade retornada em cada base
-Bases: Google Scholar ,IEEE Xplore ,ACM Digital Library ,ScienceDirect , SpringerLink 
+Bases: Google Scholar, IEEE Xplore, ACM Digital Library, ScienceDirect, SpringerLink.
 (
 
         VAZIO
