@@ -8,7 +8,7 @@ O presente projeto tem como objetivo desenvolver um **sistema web de controle de
 
 ## **Revisão Sistemática de Literatura (RSL)**
 
-1.	Lista de Termos e Sinônimos.
+### 1.	Lista de Termos e Sinônimos.
 Sistema de controle de estoque <br>
 Sistema de gerenciamento de estoque <br>
 Sistema de gestão de estoque <br>
@@ -24,14 +24,14 @@ Plataforma digital de gerenciamento de produtos <br>
 Sistema online de controle de estoque <br>
 Sistema informatizado de estoque <br>
 
-2.	String de busca com a quantidade retornada em cada base.
+### 2.	String de busca com a quantidade retornada em cada base.
 Bases: Google Scholar, IEEE Xplore, ACM Digital Library, ScienceDirect, SpringerLink. <br>
 
 253 Resultados - Google Scholar: "sistema de gerenciamento" OR "sistema de gestão") AND ("controle de estoque") AND (web OR "sistema web" OR "aplicação web" <br>
 195 - Resultados - IEEE Xplore: ("inventory management" OR "inventory control" OR "inventory management system") AND ("web-based" OR "web application" OR "web system") <br>
 80 Resultados - ScienceDirect: ("inventory management" OR "inventory control") AND ("web application" OR "web-based system")
 
-3.	Critérios de inclusão aplicados e quantidade de artigos. <br>
+### 3.	Critérios de inclusão aplicados e quantidade de artigos. <br>
 Definir quais artigos podem ou não fazer parte da pesquisa. <br>
 Exemplos: <br>
 Artigos relacionados a sistemas de estoque. <br>
@@ -39,14 +39,14 @@ Artigos que abordem desenvolvimento web. <br>
 Estudos publicados entre 2025 e 2026. <br>
 Artigos completos disponíveis para leitura. <br>
 
-4.	Critérios de exclusão aplicados e quantidade de artigos. <br>
+### 4.	Critérios de exclusão aplicados e quantidade de artigos. <br>
 Exemplos: <br>
 Artigos duplicados. <br>
 Estudos que não tenham relação direta com o tema. <br>
 Trabalhos anteriores a 2025. <br>
 Artigos sem acesso ao conteúdo completo. <br>
 
-5.	Questões de Qualidade e Ranking de artigos.
+### 5.	Questões de Qualidade e Ranking de artigos.
 Link dos artigos: 
 (
 
@@ -54,7 +54,7 @@ Link dos artigos:
 
 )
 
-6.	Resumos dos artigos.
+### 6.	Resumos dos artigos.
 (
 
         VAZIO
