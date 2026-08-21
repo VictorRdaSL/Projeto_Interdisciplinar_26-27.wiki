@@ -26,11 +26,10 @@ Sistema informatizado de estoque
 
 2.	String de busca com a quantidade retornada em cada base
 Bases: Google Scholar, IEEE Xplore, ACM Digital Library, ScienceDirect, SpringerLink.
-(
 
-        VAZIO
+Google Scholar: "sistema de gerenciamento" OR "sistema de gestão") AND ("controle de estoque") AND (web OR "sistema web" OR "aplicação web"
+253 Resultados 
 
-)
 
 
 
