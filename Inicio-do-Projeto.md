@@ -52,9 +52,16 @@ Artigos sem acesso ao conteúdo completo.
 
 5.	Questões de Qualidade e Ranking de artigos
 Link dos artigos: 
+(
 
+        VAZIO
+
+)
 
 6.	Resumos dos artigos
+(
 
+        VAZIO
 
+)
 
