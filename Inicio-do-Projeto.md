@@ -25,10 +25,10 @@ Sistema online de controle de estoque <br>
 Sistema informatizado de estoque <br>
 
 2.	String de busca com a quantidade retornada em cada base.
-Bases: Google Scholar, IEEE Xplore, ACM Digital Library, ScienceDirect, SpringerLink.
+Bases: Google Scholar, IEEE Xplore, ACM Digital Library, ScienceDirect, SpringerLink. <br>
 
-Google Scholar: "sistema de gerenciamento" OR "sistema de gestão") AND ("controle de estoque") AND (web OR "sistema web" OR "aplicação web"
-253 Resultados <br>
+253 Resultados - Google Scholar: "sistema de gerenciamento" OR "sistema de gestão") AND ("controle de estoque") AND (web OR "sistema web" OR "aplicação web"
+
 
 
 
@@ -37,17 +37,18 @@ Google Scholar: "sistema de gerenciamento" OR "sistema de gestão") AND ("contro
 3.	Critérios de inclusão aplicados e quantidade de artigos.
 Definir quais artigos podem ou não fazer parte da pesquisa.
 
-Critérios de inclusão — exemplos:
-Artigos relacionados a sistemas de estoque. 
-Artigos que abordem desenvolvimento web. 
-Estudos publicados entre determinados anos. 
-Artigos completos disponíveis para leitura. 
+Critérios de inclusão
+<br> — Exemplos: <br>
+Artigos relacionados a sistemas de estoque. <br>
+Artigos que abordem desenvolvimento web. <br>
+Estudos publicados entre 2025 e 2026. <br>
+Artigos completos disponíveis para leitura. <br>
 
 4.	Critérios de exclusão aplicados e quantidade de artigos.
-— exemplos: <br>
+<br> — Exemplos:
 Artigos duplicados. 
 Estudos que não tenham relação direta com o tema. 
-Trabalhos muito antigos, caso estejam fora do período definido. 
+Trabalhos anteriores a 2025. 
 Artigos sem acesso ao conteúdo completo.
 
 5.	Questões de Qualidade e Ranking de artigos.
