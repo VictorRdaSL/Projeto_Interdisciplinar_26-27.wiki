@@ -44,7 +44,7 @@ Estudos publicados entre determinados anos.
 Artigos completos disponíveis para leitura. 
 
 4.	Critérios de exclusão aplicados e quantidade de artigos.
-— exemplos:
+— exemplos: <br>
 Artigos duplicados. 
 Estudos que não tenham relação direta com o tema. 
 Trabalhos muito antigos, caso estejam fora do período definido. 
