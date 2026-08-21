@@ -29,7 +29,7 @@ Bases: Google Scholar, IEEE Xplore, ACM Digital Library, ScienceDirect, Springer
 
 253 Resultados - Google Scholar: "sistema de gerenciamento" OR "sistema de gestão") AND ("controle de estoque") AND (web OR "sistema web" OR "aplicação web" <br>
 195 - Resultados - IEEE Xplore: ("inventory management" OR "inventory control" OR "inventory management system") AND ("web-based" OR "web application" OR "web system") <br>
---- Resultados - SciELO: 
+80 Resultados - ScienceDirect: ("inventory management" OR "inventory control") AND ("web application" OR "web-based system")
 
 3.	Critérios de inclusão aplicados e quantidade de artigos. <br>
 Definir quais artigos podem ou não fazer parte da pesquisa. <br>
