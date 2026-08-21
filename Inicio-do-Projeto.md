@@ -46,10 +46,10 @@ Artigos completos disponíveis para leitura. <br>
 
 4.	Critérios de exclusão aplicados e quantidade de artigos.
 <br> — Exemplos:
-Artigos duplicados. 
-Estudos que não tenham relação direta com o tema. 
-Trabalhos anteriores a 2025. 
-Artigos sem acesso ao conteúdo completo.
+Artigos duplicados. <br>
+Estudos que não tenham relação direta com o tema. <br>
+Trabalhos anteriores a 2025. <br>
+Artigos sem acesso ao conteúdo completo. <br>
 
 5.	Questões de Qualidade e Ranking de artigos.
 Link dos artigos: 
