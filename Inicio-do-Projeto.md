@@ -57,8 +57,8 @@ Link dos artigos:
 * https://www.journal.msti-indonesia.com/index.php/jda/article/view/819
 * http://riu.ufam.edu.br/handle/prefix/7479
 * https://ric.cps.sp.gov.br/handle/123456789/39707
-*
-*
+* https://arandu.iffarroupilha.edu.br/handle/itemid/708
+* https://www.revistaft.com/ft/article/view/666
 *
 *
 
