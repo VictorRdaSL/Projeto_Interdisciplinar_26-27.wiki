@@ -31,13 +31,14 @@ Bases: Google Scholar, IEEE Xplore, ACM Digital Library, ScienceDirect, Springer
 195 - Resultados - IEEE Xplore: ("inventory management" OR "inventory control" OR "inventory management system") AND ("web-based" OR "web application" OR "web system") <br>
 80 Resultados - ScienceDirect: ("inventory management" OR "inventory control") AND ("web application" OR "web-based system")
 40 resultados - Google Scholar: ("sistema de gerenciamento" OR "sistema de gestão") E ("controle de estoque") AND (web OR "sistema web" OR "aplicação web") AND (2025 or 2026)
+40 - 50 resultados - https://www.journal.msti-indonesia.com/index.php/jda/issue/archive
+
 
 ### 3.	Critérios de inclusão aplicados e quantidade de artigos. <br>
 Definir quais artigos podem ou não fazer parte da pesquisa. <br>
 Exemplos: <br>
 Artigos relacionados a sistemas de estoque. <br>
 Artigos que abordem desenvolvimento web. <br>
-Estudos publicados entre 2025 e 2026. <br>
 Artigos completos disponíveis para leitura. <br>
 
 ### 4.	Critérios de exclusão aplicados e quantidade de artigos. <br>
@@ -52,8 +53,8 @@ Link dos artigos:
  
 * https://cpgsjournals.babcock.edu.ng/journals/CTICTR/article?aid=99061385&utm_source
 * https://journal.yhmm.or.id/index.php/JMBI/article/view/173?utm_source
-*
-*
+* https://arandu-test.iffarroupilha.edu.br/handle/itemid/805
+* https://www.journal.msti-indonesia.com/index.php/jda/article/view/819
 *
 *
 *
