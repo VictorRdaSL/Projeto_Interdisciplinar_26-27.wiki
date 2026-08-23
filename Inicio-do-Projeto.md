@@ -48,9 +48,10 @@ Trabalhos anteriores a 2025. <br>
 Artigos sem acesso ao conteúdo completo. <br>
 
 ### 5.	Questões de Qualidade e Ranking de artigos.
-Link dos artigos: 
-*https://cpgsjournals.babcock.edu.ng/journals/CTICTR/article?aid=99061385&utm_source
-*https://journal.yhmm.or.id/index.php/JMBI/article/view/173?utm_source
+Link dos artigos:
+ 
+* https://cpgsjournals.babcock.edu.ng/journals/CTICTR/article?aid=99061385&utm_source
+* https://journal.yhmm.or.id/index.php/JMBI/article/view/173?utm_source
 *
 *
 *
