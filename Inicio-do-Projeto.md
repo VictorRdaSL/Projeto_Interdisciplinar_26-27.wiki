@@ -49,11 +49,16 @@ Artigos sem acesso ao conteúdo completo. <br>
 
 ### 5.	Questões de Qualidade e Ranking de artigos.
 Link dos artigos: 
-(
-
-        VAZIO
-
-)
+*https://cpgsjournals.babcock.edu.ng/journals/CTICTR/article?aid=99061385&utm_source
+*https://journal.yhmm.or.id/index.php/JMBI/article/view/173?utm_source
+*
+*
+*
+*
+*
+*
+*
+*
 
 ### 6.	Resumos dos artigos.
 (
