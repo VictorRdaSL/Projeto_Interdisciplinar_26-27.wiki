@@ -62,9 +62,6 @@ Link dos artigos:
 *
 
 ### 6.	Resumos dos artigos.
-(
+1. Artigo — Web-Based Inventory Management System
 
-        VAZIO
-
-)
 
