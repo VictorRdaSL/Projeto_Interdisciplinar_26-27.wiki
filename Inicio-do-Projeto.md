@@ -63,6 +63,10 @@ Link dos artigos:
 *
 
 ### 6.	Resumos dos artigos.
-1. Artigo — Web-Based Inventory Management System
+Os trabalhos analisados indicam que o desenvolvimento de um sistema web de gerenciamento de estoque continua relevante para pequenas empresas, principalmente porque muitas delas ainda utilizam métodos manuais, registros em papel ou planilhas, que podem provocar erros, perda de informações, desperdícios e dificuldades na tomada de decisões. A informatização permite centralizar informações sobre produtos, entradas, saídas e níveis de estoque, além de disponibilizar dados mais atualizados para os responsáveis pela empresa.
+
+Estudos recentes demonstram resultados positivos dessa digitalização. Flores-Alhaddad et al. (2026), por exemplo, registraram aumento da precisão do estoque de 78% para 97,3%, redução de 45% nas ocorrências de falta de produtos e redução de 62% no tempo utilizado para conferências de estoque após a implementação de um sistema informatizado. Outros estudos de 2025 também apontam melhorias na precisão dos registros, processamento de transações e tomada de decisões com sistemas web e acesso às informações em tempo real.
+
+A utilização de PHP, HTML, CSS e SQL/MySQL também se mostra adequada ao escopo, pois trabalhos recentes desenvolveram sistemas semelhantes utilizando essa combinação. Eweoya et al. (2025) implementaram um sistema de estoque utilizando PHP, HTML, CSS, JavaScript e MySQL e observaram redução superior a 70% nos erros em comparação aos métodos manuais. Camargo (2025), por sua vez, desenvolveu uma solução para pequenas e médias empresas utilizando PHP, HTML e MySQL, demonstrando a viabilidade dessa arquitetura para funcionalidades como cadastro de produtos e fornecedores, controle de entradas e saídas e rastreamento das ações realizadas pelos usuários.
 
 
