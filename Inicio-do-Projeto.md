@@ -59,8 +59,8 @@ Link dos artigos:
 * https://ric.cps.sp.gov.br/handle/123456789/39707
 * https://arandu.iffarroupilha.edu.br/handle/itemid/708
 * https://www.revistaft.com/ft/article/view/666
-*
-*
+* https://www.ijcis.net/index.php/ijcis/article/view/194IJCIS
+* https://e-journal.uum.edu.my/index.php/jdsd/article/view/26384
 
 ### 6.	Resumos dos artigos.
 Os trabalhos analisados indicam que o desenvolvimento de um sistema web de gerenciamento de estoque continua relevante para pequenas empresas, principalmente porque muitas delas ainda utilizam métodos manuais, registros em papel ou planilhas, que podem provocar erros, perda de informações, desperdícios e dificuldades na tomada de decisões. A informatização permite centralizar informações sobre produtos, entradas, saídas e níveis de estoque, além de disponibilizar dados mais atualizados para os responsáveis pela empresa.
