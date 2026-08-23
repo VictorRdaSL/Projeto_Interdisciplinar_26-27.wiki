@@ -55,8 +55,8 @@ Link dos artigos:
 * https://journal.yhmm.or.id/index.php/JMBI/article/view/173?utm_source
 * https://arandu-test.iffarroupilha.edu.br/handle/itemid/805
 * https://www.journal.msti-indonesia.com/index.php/jda/article/view/819
-*
-*
+* http://riu.ufam.edu.br/handle/prefix/7479
+* https://ric.cps.sp.gov.br/handle/123456789/39707
 *
 *
 *
