@@ -42,6 +42,6 @@ MOVIMENTAÇÃO
 
 O diagrama abaixo apresenta as entidades, seus atributos, relacionamentos e cardinalidades definidos para a estrutura inicial do banco de dados.
 
-![DER do Sistema de Controle de Estoque](img/der-estoque.png)
+![DER do Sistema de Controle de Estoque](/img/der-estoque.png)
 
 ---
