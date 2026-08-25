@@ -1,4 +1,11 @@
-<hr><h2>🗃️ Estrutura Inicial do Banco de Dados</h2><p>O modelo inicial do banco de dados é composto por três entidades principais:</p><pre><code class="language-text">CATEGORIA
+---
+
+## 🗃️ Estrutura Inicial do Banco de Dados
+
+O modelo inicial do banco de dados é composto por três entidades principais:
+
+```text
+CATEGORIA
     │
    1:N
     │
@@ -7,4 +14,34 @@
    1:N
     │
 MOVIMENTAÇÃO
-</code></pre><h3>Categoria</h3><ul><li><p><code inline="">id_categoria</code></p></li><li><p><code inline="">nome_categoria</code></p></li></ul><h3>Produto</h3><ul><li><p><code inline="">id_produto</code></p></li><li><p><code inline="">codigo</code></p></li><li><p><code inline="">nome_produto</code></p></li><li><p><code inline="">quantidade</code></p></li><li><p><code inline="">estoque_minimo</code></p></li><li><p><code inline="">localizacao</code></p></li></ul><h3>Movimentação</h3><ul><li><p><code inline="">id_movimentacao</code></p></li><li><p><code inline="">tipo_movimentacao</code></p></li><li><p><code inline="">quantidade</code></p></li><li><p><code inline="">data_movimentacao</code></p></li><li><p><code inline="">observacao</code></p></li></ul><hr>
+```
+
+### Categoria
+
+* `id_categoria`
+* `nome_categoria`
+
+### Produto
+
+* `id_produto`
+* `codigo`
+* `nome_produto`
+* `quantidade`
+* `estoque_minimo`
+* `localizacao`
+
+### Movimentação
+
+* `id_movimentacao`
+* `tipo_movimentacao`
+* `quantidade`
+* `data_movimentacao`
+* `observacao`
+
+### 📊 Diagrama Entidade-Relacionamento (DER)
+
+O diagrama abaixo apresenta as entidades, seus atributos, relacionamentos e cardinalidades definidos para a estrutura inicial do banco de dados.
+
+![DER do Sistema de Controle de Estoque](img/der-estoque.png)
+
+---
