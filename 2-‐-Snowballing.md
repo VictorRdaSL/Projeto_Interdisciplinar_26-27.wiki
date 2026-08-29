@@ -6,3 +6,4 @@ O snowballing na pesquisa de artigos científicos é uma técnica de busca de li
 
 **Forward Snowballing (Busca para frente):** Consiste em descobrir quais trabalhos mais recentes citaram o artigo que você está lendo. Isso geralmente é feito usando plataformas acadêmicas (como Google Acadêmico, Scopus ou Web of Science) para rastrear o impacto do estudo e entender como o tema evoluiu desde a sua publicação.
 
+**Backward Snowballing - [Artigo 3](https://journal.yhmm.or.id/index.php/JMBI/article/view/173?utm_source) dos 10 analisados:**
