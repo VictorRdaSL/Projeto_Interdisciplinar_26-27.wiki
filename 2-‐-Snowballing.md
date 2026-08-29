@@ -12,10 +12,12 @@ O snowballing na pesquisa de artigos científicos é uma técnica de busca de li
  "O aumento da competição, local ou global, combinado com situações econômicas que estabelecem patamares parapreços competitivos que, por sua vez, comprimem as margens de lucro é fator relevante no contexto da gestão deestoque nos dias de hoje." [Artigo mencionado](https://anaiscbc.abcustos.org.br/anais/article/view/2402/2402)
 
 **2º Backward Snowballing - Artigo usado como estudo no [Artigo 4](https://www.journal.msti-indonesia.com/index.php/jda/article/view/819) dos 10 analisados:**
- "O estudo aborda ineficiências logísticas na Bintang Technic, uma startup de comércio de equipamentos técnicos localizada na Regência de Malang, Java Oriental. A empresa dependia de métodos de registro manual, o que resultava em 10 a 15 atrasos de distribuição por mês e uma taxa de erro superior a 15% nas transações de entrada.   " [Artigo mencionado](https://journal.kawanad.com/index.php/jics/article/view/299/228)
+ "O estudo aborda ineficiências logísticas na Bintang Technic, uma startup de comércio de equipamentos técnicos localizada na Regência de Malang, Java Oriental. A empresa dependia de métodos de registro manual, o que resultava em 10 a 15 atrasos de distribuição por mês e uma taxa de erro superior a 15% nas transações de entrada." [Artigo mencionado](https://journal.kawanad.com/index.php/jics/article/view/299/228)
 
 ***
 
-**1º Forward Snowballing: **
+**1º Forward Snowballing - Artigo usado como estudo no [Artigo 10](https://www.producaoonline.org.br/rpo/article/view/5220) dos 10 analisados: **
+" "[Artigo mencionado](https://www.producaoonline.org.br/rpo/article/view/5220)
 
+**2º Forward Snowballing: **
 
