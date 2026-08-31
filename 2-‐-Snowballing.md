@@ -19,5 +19,5 @@ O snowballing na pesquisa de artigos científicos é uma técnica de busca de li
 ***
 
 **1º Forward Snowballing - Artigo usado como estudo no [Artigo 10](https://www.producaoonline.org.br/rpo/article/view/5220) dos 10 analisados: **
-" O sucesso e a lucratividade de uma microempresa dependem de como será realizada a sua gestão, o seu planejamento e o controle das suas atividades. Entretanto o desafio de muitas microempresas é encontrar meios que as ajudem a realizar o planejamento e o controle de todas as atividades necessárias para o seu desenvolvimento, sendo o controle dos estoques um dos aspectos mais importantes para a gestão da empresa "[Artigo que mencionou](https://www.producaoonline.org.br/rpo/article/view/5220)
+"O setor de compras é um grande aliado das organizações, uma vez que promove a avaliação de fornecedores, produtos e negociações, com o objetivo de garantir condições e preços mais atrativos bem como a sustentabilidade da empresa em um mercado competitivo."[Artigo que mencionou](https://www.producaoonline.org.br/rpo/article/view/5236)
 
