@@ -6,8 +6,7 @@ O snowballing na pesquisa de artigos científicos é uma técnica de busca de li
 
 **Forward Snowballing (Busca para frente):** Consiste em descobrir quais trabalhos mais recentes citaram o artigo que você está lendo. Isso geralmente é feito usando plataformas acadêmicas (como Google Acadêmico, Scopus ou Web of Science) para rastrear o impacto do estudo e entender como o tema evoluiu desde a sua publicação.
 
-
-## # Pesquisas e artigos analisados
+## Artigos analisados - Backward Snowballing
 **1º Backward Snowballing - Artigo usado como estudo no [Artigo 3](https://journal.yhmm.or.id/index.php/JMBI/article/view/173?utm_source) dos 10 analisados:**
  "O aumento da competição, local ou global, combinado com situações econômicas que estabelecem patamares parapreços competitivos que, por sua vez, comprimem as margens de lucro é fator relevante no contexto da gestão deestoque nos dias de hoje." [Artigo mencionado](https://anaiscbc.abcustos.org.br/anais/article/view/2402/2402)
 
@@ -18,5 +17,6 @@ O snowballing na pesquisa de artigos científicos é uma técnica de busca de li
  "O sucesso e a lucratividade de uma microempresa dependem de como será realizada a sua gestão, o seu planejamento e o controle das suas atividades. Entretanto o desafio de muitas microempresas é encontrar meios que as ajudem a realizar o planejamento e o controle de todas as atividades necessárias para o seu desenvolvimento, sendo o controle dos estoques um dos aspectos mais importantes para a gestão da empresa." [Artigo mencionado](https://editorapascal.com.br/wp-content/uploads/2025/07/ENGENHARIA-DE-PRODUCAO-EM-FOCO.pdf)
 ***
 
+## Artigos analisados - Backward Snowballing
 **1º Forward Snowballing - Artigo usado como estudo no [Artigo 10](https://www.producaoonline.org.br/rpo/article/view/5220) dos 10 analisados:** "O setor de compras é um grande aliado das organizações, uma vez que promove a avaliação de fornecedores, produtos e negociações, com o objetivo de garantir condições e preços mais atrativos bem como a sustentabilidade da empresa em um mercado competitivo."[Artigo que mencionou](https://www.producaoonline.org.br/rpo/article/view/5236)
 
