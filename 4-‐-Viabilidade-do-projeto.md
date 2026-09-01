@@ -14,7 +14,6 @@ O projeto consiste no desenvolvimento de um sistema de gerenciamento de estoque 
 - **CSS3** — estilização e responsividade;
 - **PHP** — lógica de negócio e processamento no servidor;
 - **Banco de dados relacional** — armazenamento das informações;
-- **JavaScript** — interações e validações no navegador, quando necessário.
 
 O projeto será dividido em dois grandes entregáveis:
 
