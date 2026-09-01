@@ -4,6 +4,101 @@
 ### Viabilidade Técnica (o que é necessário para seu PI ser realizado)
 
 ### Viabilidade de Cronograma (qual o tempo entre as atividades para ser realizado)
+# Cronograma do Projeto — Sistema de Estoque
+
+## 1. Visão Geral
+
+O projeto consiste no desenvolvimento de um sistema de gerenciamento de estoque utilizando:
+
+- **HTML5** — estrutura das páginas;
+- **CSS3** — estilização e responsividade;
+- **PHP** — lógica de negócio e processamento no servidor;
+- **Banco de dados relacional** — armazenamento das informações;
+- **JavaScript** — interações e validações no navegador, quando necessário.
+
+O projeto será dividido em dois grandes entregáveis:
+
+| Entregável | Data prevista | Objetivo |
+|---|---|---|
+| **MVP** | 15/11/2026 | Disponibilizar uma versão funcional com as principais operações de estoque |
+| **Produto Final** | 31/05/2027 | Disponibilizar o sistema completo, testado, documentado e pronto para utilização |
+
+---
+
+# 2. Cronograma Geral
+
+```text
+SET/2026
+│
+├── Levantamento de requisitos
+├── Definição do escopo
+└── Modelagem inicial
+        │
+        ▼
+OUT/2026
+│
+├── Banco de dados
+├── Interface
+├── Autenticação
+├── Cadastro de produtos
+└── Movimentação de estoque
+        │
+        ▼
+NOV/2026
+│
+├── Finalização do MVP
+├── Testes
+├── Correções
+└── MVP ───────────────────────► 15/11/2026
+        │
+        ▼
+DEZ/2026
+│
+├── Avaliação do MVP
+├── Correções
+├── Melhorias de interface
+└── Planejamento da versão final
+        │
+        ▼
+JAN/2027
+│
+├── Novos módulos
+├── Relatórios
+├── Controle de usuários
+└── Melhorias no banco de dados
+        │
+        ▼
+FEV/2027
+│
+├── Regras de negócio
+├── Fluxos de entrada e saída
+├── Alertas
+└── Histórico de movimentações
+        │
+        ▼
+MAR/2027
+│
+├── Relatórios avançados
+├── Dashboard
+├── Filtros e pesquisas
+└── Melhorias de segurança
+        │
+        ▼
+ABR/2027
+│
+├── Integração dos módulos
+├── Testes completos
+├── Testes de segurança
+└── Correções
+        │
+        ▼
+MAI/2027
+│
+├── Testes finais
+├── Homologação
+├── Documentação
+├── Deploy
+└── PRODUTO FINAL ──────────────► 31/05/2027
 
 ### Viabilidade Econômica (qual o custo para ser desenvolvido)
 
