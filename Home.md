@@ -4,4 +4,4 @@
 
 
 <h2>👨‍💻 Desenvolvimento</h2>
-<p>Projeto desenvolvido como parte das atividades acadêmicas da <strong>FATEC</strong>, com foco no desenvolvimento de uma aplicação web para gerenciamento de estoque.</p><hr>
+<p>Projeto desenvolvido como parte das atividades acadêmicas da <strong>FATEC</strong>, com foco no desenvolvimento de uma aplicação web para gerenciamento de estoque.</p>
