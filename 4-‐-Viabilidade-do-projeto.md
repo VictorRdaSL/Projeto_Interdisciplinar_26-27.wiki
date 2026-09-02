@@ -2,7 +2,7 @@
 
 ---
 
-## 2. Viabilidade Técnica (o que é necessário para seu PI ser realizado)
+## 2. Viabilidade Técnica (o que é necessário para o PI ser realizado)
 
 Para a realização deste Projeto Integrador (PI) e desenvolvimento do Sistema de Gerenciamento de Estoque, serão utilizadas as seguintes tecnologias e recursos técnicos:
 
