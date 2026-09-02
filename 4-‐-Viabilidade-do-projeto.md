@@ -1,50 +1,74 @@
 # Estudo de Viabilidade — Sistema de Estoque
 
 ---
-## 1. Viabilidade Operacional (qual o conhecimento necessário para desenvolver seu PI)
-1. Organização e Gerenciamento do Ciclo de Vida
-Conhecimentos necessários para garantir que a construção da aplicação ocorra de forma ordenada e auditável.
+## 1. Viabilidade Operacional
+> **Conhecimento necessário para o desenvolvimento do Projeto Integrador**
 
-Metodologia Ágil Básica (Kanban / Scrum): Organização do desenvolvimento em etapas claras (A Fazer, Em Progresso, Teste, Concluído) usando ferramentas como Trello ou Jira.
+---
 
-Controle de Versão (Git e GitHub): Versionamento do código-fonte PHP, HTML e CSS, garantindo histórico de alterações, backup em nuvem e organização de branchs de desenvolvimento.
+### 📋 1. Organização e Gerenciamento do Ciclo de Vida
+*Garante que a construção da aplicação ocorra de forma ordenada, rastreável e auditável.*
 
-2. Design de Interface (UI) e Experiência do Usuário (UX)
-Conhecimentos focados na usabilidade prática para quem vai operar o sistema em ambiente de trabalho dinâmico.
-Arquitetura de Informação e Wireframing: Esboço prévio das telas (prototipagem de baixa/alta fidelidade no Figma ou papel) para validar o fluxo de navegação antes de codificar.
+* **Metodologia Ágil (Kanban / Scrum):** Organização das tarefas em etapas claras (*A Fazer*, *Em Progresso*, *Teste*, *Concluído*) utilizando ferramentas como Trello ou Jira.
+* **Controle de Versão (Git / GitHub):** Versionamento do código-fonte (PHP, HTML, CSS), mantendo o histórico de alterações, backup em nuvem e gestão de *branches* de desenvolvimento.
 
-Design de Interfaces Funcionais (UI/UX Operacional):Hierarquia Visual, Tipografia, Design System
+---
 
-3. Banco de Dados e SQL (Modelagem e Manipulação)
-O banco de dados é o coração de qualquer controle de estoque, pois lida com dados transacionais que não podem apresentar divergências de saldo.
+### 🎨 2. Design de Interface (UI) e Experiência do Usuário (UX)
+*Foco na usabilidade prática para operadores do sistema em ambientes de trabalho dinâmicos.*
 
--Modelagem Relacional (DER)
--Queries SQL Essenciais:
---Consultas e Filtros: SELECT com WHERE, ORDER BY, LIKE (para busca de produtos).
+* **Arquitetura de Informação e Wireframing:** Esboço prévio das telas (prototipagem em papel ou Figma) para validar fluxos de navegação antes do desenvolvimento.
+* **UI/UX Operacional:** Aplicação de hierarquia visual, tipografia adequada e padronização através de *Design Systems* funcionais.
 
-4. PHP (Lógica de Negócio e Backend)
-O PHP atua processando as requisições do usuário, aplicando as regras de negócio e comunicando-se com o banco de dados.
-Conexão Segura com Banco de Dados
+---
 
-5. Frontend (HTML5 e CSS3)
-A interface deve ser focada em usabilidade e agilidade operacional para quem trabalha no dia a dia do estoque
+### 🗄️ 3. Banco de Dados e SQL (Modelagem e Manipulação)
+*O núcleo do sistema de estoque, responsável pela integridade das transações e saldo exato dos produtos.*
 
-6.Segurança da Aplicação Web
-Em sistemas de controle de dados financeiros e de estoque, a proteção contra manipulações externas é obrigatória.
-SQL Injection
-Acesso Não Autorizado
-Vazamento de Senhas
-Cross-Site Scripting (XSS)
+* **Modelagem Relacional:** Construção e interpretação do Diagrama Entidade-Relacionamento (DER).
+* **Queries SQL Essenciais:** 
+  * Consultas avançadas e filtros (`SELECT` com `WHERE`, `ORDER BY`, `LIKE` para busca de itens).
+  * Operações estruturais de manipulação de dados (`INSERT`, `UPDATE`, `DELETE`).
 
+---
 
-## 2. Viabilidade Técnica (o que é necessário para o PI ser realizado)
+### ⚙️ 4. PHP (Lógica de Negócio e Backend)
+*Processamento das requisições do usuário, validação das regras de negócio e comunicação direta com a base de dados.*
 
-Para a realização deste Projeto Integrador (PI) e desenvolvimento do Sistema de Gerenciamento de Estoque, serão utilizadas as seguintes tecnologias e recursos técnicos:
+* **Conexão Segura:** Implementação via PDO ou MySQLi com tratamento de exceções.
+* **Regras de Negócio:** Manipulação de entradas, saídas, cálculo de saldo e validações de estoque mínimo.
 
-- **HTML5** — estrutura das páginas;
-- **CSS3** — estilização e responsividade;
-- **PHP** — lógica de negócio e processamento no servidor;
-- **Banco de dados relacional** — armazenamento das informações;
+---
+
+### 💻 5. Frontend (HTML5 e CSS3)
+*Construção de uma interface ágil, intuitiva e focada na eficiência operacional do dia a dia.*
+
+* **Estruturação Semântica:** Uso correto das tags do HTML5.
+* **Estilização e Responsividade:** Layouts adaptáveis e limpos para facilitar a navegação em diferentes telas.
+
+---
+
+### 🛡️ 6. Segurança da Aplicação Web
+*Mecanismos indispensáveis para proteção contra manipulações indevidas e ataques externos.*
+
+| Ameaça / Conceito | Abordagem de Proteção |
+| :--- | :--- |
+| **SQL Injection** | Utilização de *Prepared Statements* nas consultas ao banco. |
+| **Acesso Não Autorizado** | Controle de sessão (`session_start`) e autenticação de usuários. |
+| **Vazamento de Senhas** | Criptografia de senhas (*hashing* seguro com `password_hash`). |
+| **Cross-Site Scripting (XSS)** | Sanitização e validação de dados de entrada (`htmlspecialchars`). |
+
+***
+
+## 2. Viabilidade Técnica
+> **Tecnologias e recursos necessários para a execução do PI**
+
+Para o desenvolvimento completo do **Sistema de Gerenciamento de Estoque**, serão aplicadas as seguintes ferramentas e linguagens:
+
+- 🧱 **HTML5** — Estruturação semântica das páginas web.
+- 🎨 **CSS3** — Estilização, hierarquia visual e design responsivo.
+- 🐘 **PHP** — Lógica de negócio, processamento no servidor e integração.
+- 🗃️ **Banco de Dados Relacional (MySQL)** — Armazenamento, persistência e integridade dos dados.
 
 ---
 
