@@ -4,6 +4,7 @@
 
 
 <h2>👨‍💻 Desenvolvimento</h2>
-<p>Projeto desenvolvido como parte das atividades acadêmicas da <strong>FATEC</strong>, com foco no desenvolvimento de uma aplicação web para gerenciamento de estoque.</p><hr><h2>📚 Documentação</h2><p>Utilize o menu da Wiki para navegar pela documentação do projeto:</p><ul><li><p>🏠 <strong>Home</strong> — Visão geral do projeto</p></li><li><p>📋 <strong>Requisitos</strong> — Requisitos funcionais e não funcionais</p></li><li><p>🗃️ <strong>Banco de Dados</strong> — Estrutura do banco</p></li><li><p>🔗 <strong>DER</strong> — Diagrama Entidade-Relacionamento</p></li><li><p>💻 <strong>Desenvolvimento</strong> — Tecnologias e implementação</p></li><li><p>🧪 <strong>Testes</strong> — Testes realizados no sistema</p></li></ul><hr></body></html><!--EndFragment-->
+<p>Projeto desenvolvido como parte das atividades acadêmicas da <strong>FATEC</strong>, com foco no desenvolvimento de uma aplicação web para gerenciamento de estoque.</p><hr><h2>📚 Documentação</h2><p>Utilize o menu da Wiki para navegar pela documentação do projeto:</p><ul><li><p>🏠 <strong>Wiki: </strong> — Visão geral do projeto</p></li>
+<hr></body></html><!--EndFragment-->
 </body>
 </html>
