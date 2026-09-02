@@ -220,12 +220,12 @@ Não estão incluídos:
 - Materiais de escritório;
 - Outros custos administrativos.
 
-#### Premissa da equipe
+### Premissa da equipe
 
 O exemplo considera uma equipe composta por:
 
-3 × Programador Júnior  
-1 × Programador Pleno  
-1 × Programador Sênior  
+- 3 × Programador Júnior  
+- 1 × Programador Pleno  
+- 1 × Programador Sênior  
 -------------------------  
-5 × Desenvolvedores
+- 5 × Desenvolvedores
