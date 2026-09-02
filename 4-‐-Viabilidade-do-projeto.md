@@ -72,7 +72,7 @@ Para o desenvolvimento completo do **Sistema de Gerenciamento de Estoque**, ser√
 
 ---
 
-## 3. Viabilidade de Cronograma (qual o tempo entre as atividades para ser realizado)
+## 3. Viabilidade de Cronograma
 
 ### 3.1. Vis√£o Geral
 
