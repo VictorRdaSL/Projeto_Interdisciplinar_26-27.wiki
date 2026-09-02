@@ -2,7 +2,7 @@
 
 ---
 
-## 1. Viabilidade Técnica (o que é necessário para seu PI ser realizado)
+## 2. Viabilidade Técnica (o que é necessário para seu PI ser realizado)
 
 Para a realização deste Projeto Integrador (PI) e desenvolvimento do Sistema de Gerenciamento de Estoque, serão utilizadas as seguintes tecnologias e recursos técnicos:
 
@@ -14,9 +14,9 @@ Para a realização deste Projeto Integrador (PI) e desenvolvimento do Sistema d
 
 ---
 
-## 2. Viabilidade de Cronograma (qual o tempo entre as atividades para ser realizado)
+## 3. Viabilidade de Cronograma (qual o tempo entre as atividades para ser realizado)
 
-### 2.1. Visão Geral
+### 3.1. Visão Geral
 
 O projeto consiste no desenvolvimento de um sistema de gerenciamento de estoque utilizando as tecnologias mencionadas e será dividido em dois grandes entregáveis:
 
@@ -27,7 +27,7 @@ O projeto consiste no desenvolvimento de um sistema de gerenciamento de estoque 
 
 ---
 
-### 2.2. Cronograma Geral
+### 3.2. Cronograma Geral
 
 SET/2026
 │
@@ -103,7 +103,7 @@ MAI/2027
 
 ---
 
-## 3. Viabilidade Econômica (qual o custo para ser desenvolvido)
+## 4. Viabilidade Econômica (qual o custo para ser desenvolvido)
 
 # Estimativa de Custos — Escritório de Desenvolvimento
 
@@ -111,7 +111,7 @@ MAI/2027
 
 ---
 
-### 3.1. Custos do Escritório
+### 4.1. Custos do Escritório
 
 | Item | Custo Mensal | Custo Anual |
 |---|---:|---:|
@@ -126,7 +126,7 @@ MAI/2027
 
 ---
 
-### 3.2. Investimento Inicial — Hardware e Mobiliário
+### 4.2. Investimento Inicial — Hardware e Mobiliário
 
 | Item | Quantidade | Custo |
 |---|---:|---:|
@@ -143,7 +143,7 @@ MAI/2027
 
 ---
 
-### 3.3. Salários dos Programadores
+### 4.3. Salários dos Programadores
 
 Os valores abaixo são **por funcionário** e já incluem refeição e transporte.
 
@@ -155,7 +155,7 @@ Os valores abaixo são **por funcionário** e já incluem refeição e transport
 
 ---
 
-### 3.4. Exemplo de Equipe — 5 Desenvolvedores
+### 4.4. Exemplo de Equipe — 5 Desenvolvedores
 
 Considerando:
 - 3 Programadores Júnior
@@ -173,7 +173,7 @@ Considerando:
 
 ---
 
-### 3.5. Custo Operacional Total
+### 4.5. Custo Operacional Total
 
 | Categoria | Mensal | Anual |
 |---|---:|---:|
@@ -183,7 +183,7 @@ Considerando:
 
 ---
 
-### 3.6. Custo do Primeiro Ano
+### 4.6. Custo do Primeiro Ano
 
 Além dos custos operacionais, existe o investimento inicial em hardware e mobiliário.
 
@@ -195,7 +195,7 @@ Além dos custos operacionais, existe o investimento inicial em hardware e mobil
 
 ---
 
-### 3.7. Resumo
+### 4.7. Resumo
 
 | Descrição | Valor |
 |---|---:|
@@ -208,7 +208,7 @@ Além dos custos operacionais, existe o investimento inicial em hardware e mobil
 
 ---
 
-### 3.8. Observações
+### 4.8. Observações
 
 > **Importante:** este cálculo considera apenas os valores informados inicialmente.
 
