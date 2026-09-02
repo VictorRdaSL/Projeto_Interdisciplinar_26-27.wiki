@@ -60,81 +60,19 @@ O projeto consiste no desenvolvimento de um sistema de gerenciamento de estoque 
 | **Produto Final** | 31/05/2027 | Disponibilizar o sistema completo, testado, documentado e pronto para utilização |
 
 ---
+### 3.2. Cronograma Geral
 
-```mermaid
-graph TD
-    subgraph SET2026["SET/2026"]
-        A1["Levantamento de requisitos"]
-        A2["Definição do escopo"]
-        A3["Modelagem inicial"]
-    end
-
-    subgraph OUT2026["OUT/2026"]
-        B1["Banco de dados"]
-        B2["Interface"]
-        B3["Autenticação"]
-        B4["Cadastro de produtos"]
-        B5["Movimentação de estoque"]
-    end
-
-    subgraph NOV2026["NOV/2026"]
-        C1["Finalização do MVP"]
-        C2["Testes"]
-        C3["Correções"]
-        C4["🚩 MVP (15/11/2026)"]
-    end
-
-    subgraph DEZ2026["DEZ/2026"]
-        D1["Avaliação do MVP"]
-        D2["Correções"]
-        D3["Melhorias de interface"]
-        D4["Planejamento da versão final"]
-    end
-
-    subgraph JAN2027["JAN/2027"]
-        E1["Novos módulos"]
-        E2["Relatórios"]
-        E3["Controle de usuários"]
-        E4["Melhorias no banco de dados"]
-    end
-
-    subgraph FEV2027["FEV/2027"]
-        F1["Regras de negócio"]
-        F2["Fluxos de entrada e saída"]
-        F3["Alertas"]
-        F4["Histórico de movimentações"]
-    end
-
-    subgraph MAR2027["MAR/2027"]
-        G1["Relatórios avançados"]
-        G2["Dashboard"]
-        G3["Filtros e pesquisas"]
-        G4["Melhorias de segurança"]
-    end
-
-    subgraph ABR2027["ABR/2027"]
-        H1["Integração dos módulos"]
-        H2["Testes completos"]
-        H3["Testes de segurança"]
-        H4["Correções"]
-    end
-
-    subgraph MAI2027["MAI/2027"]
-        I1["Testes finais"]
-        I2["Homologação"]
-        I3["Documentação"]
-        I4["Deploy"]
-        I5["🚀 PRODUTO FINAL (31/05/2027)"]
-    end
-
-    SET2026 --> OUT2026
-    OUT2026 --> NOV2026
-    NOV2026 --> DEZ2026
-    DEZ2026 --> JAN2027
-    JAN2027 --> FEV2027
-    FEV2027 --> MAR2027
-    MAR2027 --> ABR2027
-    ABR2027 --> MAI2027
+| Período | Atividades / Entregáveis | Marco / Prazo |
+| :--- | :--- | :--- |
+| **SET/2026** | • Levantamento de requisitos<br>• Definição do escopo<br>• Modelagem inicial | — |
+| **OUT/2026** | • Banco de dados<br>• Interface<br>• Autenticação<br>• Cadastro de produtos<br>• Movimentação de estoque | — |
+| **NOV/2026** | • Finalização do MVP<br>• Testes<br>• Correções | 🚩 **MVP:** `15/11/2026` |
+| **DEZ/2026** | • Avaliação do MVP<br>• Correções<br>• Melhorias de interface<br>• Planejamento da versão final | — |
+| **JAN/2027** | • Novos módulos<br>• Relatórios<br>• Controle de usuários<br>• Melhorias no banco de dados | — |
+| **FEV/2027** | • Regras de negócio<br>• Fluxos de entrada e saída<br>• Alertas<br>• Histórico de movimentações | — |
+| **MAR/2027** | • Relatórios avançados<br>• Dashboard<br>• Filtros e pesquisas<br>• Melhorias de segurança | — |
+| **ABR/2027** | • Integração dos módulos<br>• Testes completos<br>• Testes de segurança<br>• Correções | — |
+| **MAI/2027** | • Testes finais<br>• Homologação<br>• Documentação<br>• Deploy | 🚀 **PRODUTO FINAL:** `31/05/2027` |
 ---
 
 ## 4. Viabilidade Econômica (qual o custo para ser desenvolvido)
