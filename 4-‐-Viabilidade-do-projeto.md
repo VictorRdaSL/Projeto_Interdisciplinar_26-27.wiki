@@ -61,6 +61,7 @@ O projeto consiste no desenvolvimento de um sistema de gerenciamento de estoque 
 
 ---
 
+```mermaid
 graph TD
     subgraph SET2026["SET/2026"]
         A1["Levantamento de requisitos"]
@@ -134,7 +135,6 @@ graph TD
     FEV2027 --> MAR2027
     MAR2027 --> ABR2027
     ABR2027 --> MAI2027
-
 ---
 
 ## 4. Viabilidade Econômica (qual o custo para ser desenvolvido)
