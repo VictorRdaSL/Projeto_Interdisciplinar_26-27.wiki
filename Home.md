@@ -4,7 +4,7 @@
 
 
 <h2>👨‍💻 Desenvolvimento</h2>
-<p>Projeto desenvolvido como parte das atividades acadêmicas da <strong>FATEC</strong>, com foco no desenvolvimento de uma aplicação web para gerenciamento de estoque.</p><hr><h2>📚 Documentação</h2><p>Utilize o menu da Wiki para navegar pela documentação do projeto:</p><ul><li><p>🏠 <strong>Wiki: </strong> — Visão geral do projeto</p></li>
+<p>Projeto desenvolvido como parte das atividades acadêmicas da <strong>FATEC</strong>, com foco no desenvolvimento de uma aplicação web para gerenciamento de estoque.</p><hr><h2>📚 Documentação</h2>
 <hr></body></html><!--EndFragment-->
 </body>
 </html>
