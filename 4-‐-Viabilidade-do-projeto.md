@@ -61,79 +61,79 @@ O projeto consiste no desenvolvimento de um sistema de gerenciamento de estoque 
 
 ---
 
-### 3.2. Cronograma Geral
+graph TD
+    subgraph SET2026["SET/2026"]
+        A1["Levantamento de requisitos"]
+        A2["Definição do escopo"]
+        A3["Modelagem inicial"]
+    end
 
-SET/2026
-│
-├── Levantamento de requisitos
-├── Definição do escopo
-└── Modelagem inicial
-        │
-        ▼
-OUT/2026
-│
-├── Banco de dados
-├── Interface
-├── Autenticação
-├── Cadastro de produtos
-└── Movimentação de estoque
-        │
-        ▼
-NOV/2026
-│
-├── Finalização do MVP
-├── Testes
-├── Correções
-└── MVP ───────────────────────► 15/11/2026
-        │
-        ▼
-DEZ/2026
-│
-├── Avaliação do MVP
-├── Correções
-├── Melhorias de interface
-└── Planejamento da versão final
-        │
-        ▼
-JAN/2027
-│
-├── Novos módulos
-├── Relatórios
-├── Controle de usuários
-└── Melhorias no banco de dados
-        │
-        ▼
-FEV/2027
-│
-├── Regras de negócio
-├── Fluxos de entrada e saída
-├── Alertas
-└── Histórico de movimentações
-        │
-        ▼
-MAR/2027
-│
-├── Relatórios avançados
-├── Dashboard
-├── Filtros e pesquisas
-└── Melhorias de segurança
-        │
-        ▼
-ABR/2027
-│
-├── Integração dos módulos
-├── Testes completos
-├── Testes de segurança
-└── Correções
-        │
-        ▼
-MAI/2027
-│
-├── Testes finais
-├── Homologação
-├── Documentação
-├── Deploy
-└── PRODUTO FINAL ──────────────► 31/05/2027
+    subgraph OUT2026["OUT/2026"]
+        B1["Banco de dados"]
+        B2["Interface"]
+        B3["Autenticação"]
+        B4["Cadastro de produtos"]
+        B5["Movimentação de estoque"]
+    end
+
+    subgraph NOV2026["NOV/2026"]
+        C1["Finalização do MVP"]
+        C2["Testes"]
+        C3["Correções"]
+        C4["🚩 MVP (15/11/2026)"]
+    end
+
+    subgraph DEZ2026["DEZ/2026"]
+        D1["Avaliação do MVP"]
+        D2["Correções"]
+        D3["Melhorias de interface"]
+        D4["Planejamento da versão final"]
+    end
+
+    subgraph JAN2027["JAN/2027"]
+        E1["Novos módulos"]
+        E2["Relatórios"]
+        E3["Controle de usuários"]
+        E4["Melhorias no banco de dados"]
+    end
+
+    subgraph FEV2027["FEV/2027"]
+        F1["Regras de negócio"]
+        F2["Fluxos de entrada e saída"]
+        F3["Alertas"]
+        F4["Histórico de movimentações"]
+    end
+
+    subgraph MAR2027["MAR/2027"]
+        G1["Relatórios avançados"]
+        G2["Dashboard"]
+        G3["Filtros e pesquisas"]
+        G4["Melhorias de segurança"]
+    end
+
+    subgraph ABR2027["ABR/2027"]
+        H1["Integração dos módulos"]
+        H2["Testes completos"]
+        H3["Testes de segurança"]
+        H4["Correções"]
+    end
+
+    subgraph MAI2027["MAI/2027"]
+        I1["Testes finais"]
+        I2["Homologação"]
+        I3["Documentação"]
+        I4["Deploy"]
+        I5["🚀 PRODUTO FINAL (31/05/2027)"]
+    end
+
+    SET2026 --> OUT2026
+    OUT2026 --> NOV2026
+    NOV2026 --> DEZ2026
+    DEZ2026 --> JAN2027
+    JAN2027 --> FEV2027
+    FEV2027 --> MAR2027
+    MAR2027 --> ABR2027
+    ABR2027 --> MAI2027
 
 ---
 
