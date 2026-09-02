@@ -1,6 +1,41 @@
 # Estudo de Viabilidade — Sistema de Estoque
 
 ---
+## 1. Viabilidade Operacional (qual o conhecimento necessário para desenvolver seu PI)
+1. Organização e Gerenciamento do Ciclo de Vida
+Conhecimentos necessários para garantir que a construção da aplicação ocorra de forma ordenada e auditável.
+
+Metodologia Ágil Básica (Kanban / Scrum): Organização do desenvolvimento em etapas claras (A Fazer, Em Progresso, Teste, Concluído) usando ferramentas como Trello ou Jira.
+
+Controle de Versão (Git e GitHub): Versionamento do código-fonte PHP, HTML e CSS, garantindo histórico de alterações, backup em nuvem e organização de branchs de desenvolvimento.
+
+2. Design de Interface (UI) e Experiência do Usuário (UX)
+Conhecimentos focados na usabilidade prática para quem vai operar o sistema em ambiente de trabalho dinâmico.
+Arquitetura de Informação e Wireframing: Esboço prévio das telas (prototipagem de baixa/alta fidelidade no Figma ou papel) para validar o fluxo de navegação antes de codificar.
+
+Design de Interfaces Funcionais (UI/UX Operacional):Hierarquia Visual, Tipografia, Design System
+
+3. Banco de Dados e SQL (Modelagem e Manipulação)
+O banco de dados é o coração de qualquer controle de estoque, pois lida com dados transacionais que não podem apresentar divergências de saldo.
+
+-Modelagem Relacional (DER)
+-Queries SQL Essenciais:
+--Consultas e Filtros: SELECT com WHERE, ORDER BY, LIKE (para busca de produtos).
+
+4. PHP (Lógica de Negócio e Backend)
+O PHP atua processando as requisições do usuário, aplicando as regras de negócio e comunicando-se com o banco de dados.
+Conexão Segura com Banco de Dados
+
+5. Frontend (HTML5 e CSS3)
+A interface deve ser focada em usabilidade e agilidade operacional para quem trabalha no dia a dia do estoque
+
+6.Segurança da Aplicação Web
+Em sistemas de controle de dados financeiros e de estoque, a proteção contra manipulações externas é obrigatória.
+SQL Injection
+Acesso Não Autorizado
+Vazamento de Senhas
+Cross-Site Scripting (XSS)
+
 
 ## 2. Viabilidade Técnica (o que é necessário para o PI ser realizado)
 
@@ -10,7 +45,6 @@ Para a realização deste Projeto Integrador (PI) e desenvolvimento do Sistema d
 - **CSS3** — estilização e responsividade;
 - **PHP** — lógica de negócio e processamento no servidor;
 - **Banco de dados relacional** — armazenamento das informações;
-- **JavaScript** — interações e validações no navegador, quando necessário.
 
 ---
 
