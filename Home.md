@@ -10,4 +10,4 @@
 <h2>👨‍💻 Desenvolvimento</h2>
 <p>Projeto desenvolvido como parte das atividades acadêmicas da <strong>FATEC</strong>, com foco no desenvolvimento de uma aplicação web para gerenciamento de estoque.</p>
 
-<p align="center"> <img src="../img/estoque-home.png" alt="Sistema de Controle de Estoque" width="850"> </p>
+<p align="center"> <img src="img/estoque-home.png" alt="Sistema de Controle de Estoque" width="850"> </p>
