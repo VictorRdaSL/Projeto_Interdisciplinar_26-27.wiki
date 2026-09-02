@@ -101,7 +101,7 @@ O projeto consiste no desenvolvimento de um sistema de gerenciamento de estoque 
 
 ## 4. Viabilidade Econômica (qual o custo para ser desenvolvido)
 
-## Estimativa de Custos — Escritório de Desenvolvimento
+## Estimativa de Custos - Escritório de Desenvolvimento
 
 **Endereço:** Avenida Paulista, 2073 — São Paulo/SP
 
