@@ -1,74 +1,54 @@
 # Estudo de Viabilidade — Sistema de Estoque
 
----
-## 1. Viabilidade Operacional
-> **Conhecimento necessário para o desenvolvimento do Projeto Integrador**
+## 1. Viabilidade Técnica
 
----
+O que o projeto exige para existir e rodar, em termos de infraestrutura e tecnologia.
 
-### 📋 1.1 Organização e Gerenciamento do Ciclo de Vida
-*Garante que a construção da aplicação ocorra de forma ordenada, rastreável e auditável.*
+### 1.1 Ambiente de desenvolvimento e hospedagem
+Servidor Apache + PHP + MySQL/MariaDB. O XAMPP cobre isso localmente; qualquer hospedagem LAMP/WAMP serve para produção.
 
-* **Metodologia Ágil (Kanban / Scrum):** Organização das tarefas em etapas claras (*A Fazer*, *Em Progresso*, *Teste*, *Concluído*) utilizando ferramentas como Trello ou Jira.
-* **Controle de Versão (Git / GitHub):** Versionamento do código-fonte (PHP, HTML, CSS), mantendo o histórico de alterações, backup em nuvem e gestão de *branches* de desenvolvimento.
+### 1.2 Linguagem e runtime
+PHP 8.x, usado sem framework, com a extensão `mysqli` nativa para acesso ao banco.
 
----
+### 1.3 Banco de dados
+MySQL/MariaDB, com 6 tabelas relacionadas (produtos, usuários, entradas de estoque, saídas de estoque, log de alterações), usando chaves estrangeiras e transações.
 
-### 🎨 1.2 Design de Interface (UI) e Experiência do Usuário (UX)
-*Foco na usabilidade prática para operadores do sistema em ambientes de trabalho dinâmicos.*
+### 1.4 Front-end
+HTML5 e CSS3 (CSS próprio, com variáveis e suporte a tema claro/escuro) e JavaScript vanilla, sem bibliotecas externas de peso.
 
-* **Arquitetura de Informação e Wireframing:** Esboço prévio das telas (prototipagem em papel ou Figma) para validar fluxos de navegação antes do desenvolvimento.
-* **UI/UX Operacional:** Aplicação de hierarquia visual, tipografia adequada e padronização através de *Design Systems* funcionais.
+### 1.5 Cliente
+Navegador atualizado, capaz de suportar `<details>`, CSS custom properties e o atributo `data-theme`.
 
----
+### 1.6 Controle de versão
+Git e GitHub para versionamento e histórico do código.
 
-### 🗄️ 1.3 Banco de Dados e SQL (Modelagem e Manipulação)
-*O núcleo do sistema de estoque, responsável pela integridade das transações e saldo exato dos produtos.*
+### 1.7 Dependências externas
+Nenhuma API paga ou serviço de terceiros — o projeto é autocontido, o que reduz a barreira de viabilidade técnica.
 
-* **Modelagem Relacional:** Construção e interpretação do Diagrama Entidade-Relacionamento (DER).
-* **Queries SQL Essenciais:** 
-  * Consultas avançadas e filtros (`SELECT` com `WHERE`, `ORDER BY`, `LIKE` para busca de itens).
-  * Operações estruturais de manipulação de dados (`INSERT`, `UPDATE`, `DELETE`).
+## 2. Viabilidade Operacional
 
----
+O conhecimento necessário para desenvolver ou manter este projeto.
 
-### ⚙️ 1.4 PHP (Lógica de Negócio e Backend)
-*Processamento das requisições do usuário, validação das regras de negócio e comunicação direta com a base de dados.*
+### 2.1 Lógica de programação e PHP
+Estruturas de controle, funções, sessões (`$_SESSION`), manipulação de formulários via `$_POST`/`$_GET`.
 
-* **Conexão Segura:** Implementação via PDO ou MySQLi com tratamento de exceções.
-* **Regras de Negócio:** Manipulação de entradas, saídas, cálculo de saldo e validações de estoque mínimo.
+### 2.2 SQL relacional
+`JOIN`, subconsultas, agregações (`GROUP BY`/`SUM`), transações (`BEGIN`/`COMMIT`/`ROLLBACK`) e chaves estrangeiras — incluindo cuidado com armadilhas como produto cartesiano em somas agregadas.
 
----
+### 2.3 Segurança básica de aplicações web
+Prepared statements (contra SQL Injection), hash de senha, proteção CSRF e sanitização de saída (contra XSS).
 
-### 💻 1.5 Frontend (HTML5 e CSS3)
-*Construção de uma interface ágil, intuitiva e focada na eficiência operacional do dia a dia.*
+### 2.4 HTML e CSS
+Estruturação e estilização de interfaces, incluindo responsividade e suporte a temas.
 
-* **Estruturação Semântica:** Uso correto das tags do HTML5.
-* **Estilização e Responsividade:** Layouts adaptáveis e limpos para facilitar a navegação em diferentes telas.
+### 2.5 Modelagem de permissões (RBAC)
+Definição de papéis de usuário, regras de acesso por papel e aplicação consistente dessas regras em várias telas do sistema.
 
----
+### 2.6 Versionamento com Git
+Commits organizados, uso de branches e sincronização via push/pull.
 
-### 🛡️ 1.6 Segurança da Aplicação Web
-*Mecanismos indispensáveis para proteção contra manipulações indevidas e ataques externos.*
-
-| Ameaça / Conceito | Abordagem de Proteção |
-| :--- | :--- |
-| **SQL Injection** | Utilização de *Prepared Statements* nas consultas ao banco. |
-| **Acesso Não Autorizado** | Controle de sessão (`session_start`) e autenticação de usuários. |
-| **Vazamento de Senhas** | Criptografia de senhas (*hashing* seguro com `password_hash`). |
-| **Cross-Site Scripting (XSS)** | Sanitização e validação de dados de entrada (`htmlspecialchars`). |
-
-***
-
-## 2. Viabilidade Técnica
-> **Tecnologias e recursos necessários para a execução do PI**
-
-Para o desenvolvimento completo do **Sistema de Gerenciamento de Estoque**, serão aplicadas as seguintes ferramentas e linguagens:
-
-- 🧱 **HTML5** — Estruturação semântica das páginas web.
-- 🎨 **CSS3** — Estilização, hierarquia visual e design responsivo.
-- 🐘 **PHP** — Lógica de negócio, processamento no servidor e integração.
-- 🗃️ **Banco de Dados Relacional (MySQL)** — Armazenamento, persistência e integridade dos dados.
+### 2.7 Datas e fuso horário
+Entendimento de como PHP e MySQL tratam data/hora — necessário inclusive para corrigir problemas reais de fuso horário identificados durante o desenvolvimento.
 
 ---
 
