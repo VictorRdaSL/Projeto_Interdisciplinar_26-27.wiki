@@ -6,7 +6,7 @@
 
 ---
 
-### 📋 1. Organização e Gerenciamento do Ciclo de Vida
+### 📋 1.1 Organização e Gerenciamento do Ciclo de Vida
 *Garante que a construção da aplicação ocorra de forma ordenada, rastreável e auditável.*
 
 * **Metodologia Ágil (Kanban / Scrum):** Organização das tarefas em etapas claras (*A Fazer*, *Em Progresso*, *Teste*, *Concluído*) utilizando ferramentas como Trello ou Jira.
@@ -14,7 +14,7 @@
 
 ---
 
-### 🎨 2. Design de Interface (UI) e Experiência do Usuário (UX)
+### 🎨 1.2 Design de Interface (UI) e Experiência do Usuário (UX)
 *Foco na usabilidade prática para operadores do sistema em ambientes de trabalho dinâmicos.*
 
 * **Arquitetura de Informação e Wireframing:** Esboço prévio das telas (prototipagem em papel ou Figma) para validar fluxos de navegação antes do desenvolvimento.
@@ -22,7 +22,7 @@
 
 ---
 
-### 🗄️ 3. Banco de Dados e SQL (Modelagem e Manipulação)
+### 🗄️ 1.3 Banco de Dados e SQL (Modelagem e Manipulação)
 *O núcleo do sistema de estoque, responsável pela integridade das transações e saldo exato dos produtos.*
 
 * **Modelagem Relacional:** Construção e interpretação do Diagrama Entidade-Relacionamento (DER).
@@ -32,7 +32,7 @@
 
 ---
 
-### ⚙️ 4. PHP (Lógica de Negócio e Backend)
+### ⚙️ 1.4 PHP (Lógica de Negócio e Backend)
 *Processamento das requisições do usuário, validação das regras de negócio e comunicação direta com a base de dados.*
 
 * **Conexão Segura:** Implementação via PDO ou MySQLi com tratamento de exceções.
@@ -40,7 +40,7 @@
 
 ---
 
-### 💻 5. Frontend (HTML5 e CSS3)
+### 💻 1.5 Frontend (HTML5 e CSS3)
 *Construção de uma interface ágil, intuitiva e focada na eficiência operacional do dia a dia.*
 
 * **Estruturação Semântica:** Uso correto das tags do HTML5.
@@ -48,7 +48,7 @@
 
 ---
 
-### 🛡️ 6. Segurança da Aplicação Web
+### 🛡️ 1.6 Segurança da Aplicação Web
 *Mecanismos indispensáveis para proteção contra manipulações indevidas e ataques externos.*
 
 | Ameaça / Conceito | Abordagem de Proteção |
