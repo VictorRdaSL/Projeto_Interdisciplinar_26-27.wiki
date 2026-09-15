@@ -14,7 +14,7 @@ PHP 8.x, usado sem framework, com a extensão `mysqli` nativa para acesso ao ban
 MySQL/MariaDB, com 6 tabelas relacionadas (produtos, usuários, entradas de estoque, saídas de estoque, log de alterações), usando chaves estrangeiras e transações.
 
 ### 1.4 Front-end
-HTML5 e CSS3 (CSS próprio, com variáveis e suporte a tema claro/escuro) e JavaScript vanilla, sem bibliotecas externas de peso.
+HTML5 e CSS3 (CSS próprio, com variáveis e suporte a tema claro/escuro)
 
 ### 1.5 Cliente
 Navegador atualizado, capaz de suportar `<details>`, CSS custom properties e o atributo `data-theme`.
