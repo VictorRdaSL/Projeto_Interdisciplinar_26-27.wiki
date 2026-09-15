@@ -195,7 +195,6 @@ Não estão incluídos:
 - Manutenção de equipamentos;
 - Softwares e licenças;
 - Serviços de contabilidade;
-- Telefonia;
 - Seguros;
 - Materiais de escritório;
 - Outros custos administrativos.
