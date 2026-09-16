@@ -341,11 +341,3 @@ Correios, taxas bancárias, despesas diversas: R$ 200/mês → **R$ 2.400,00/ano
 | **Custo total do primeiro ano** | **R$ 997.554,10** |
 
 > **Observação:** os valores dos itens 4.8 a 4.20 são estimativas/suposições elaboradas para fins deste projeto acadêmico, com base em parâmetros usuais de mercado e legislação trabalhista/tributária brasileira.
-
-O exemplo considera uma equipe composta por:
-
-- 3 × Programador Júnior  
-- 1 × Programador Pleno  
-- 1 × Programador Sênior  
--------------------------  
-- 5 × Desenvolvedores
