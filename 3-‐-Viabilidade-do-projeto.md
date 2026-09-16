@@ -129,30 +129,6 @@ Total | R$ 19.300 | R$ 231.600
 ## Estimativa de Custos - Escritório de Desenvolvimento
 
 **Endereço:** Avenida Paulista, 2073 — São Paulo/SP
-
-## Sumário
-
-- [[4.1. Custos do Escritório](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#41-custos-do-escrit%C3%B3rio)](#41-custos-do-escritório)
-- [[4.2. Investimento Inicial — Hardware e Mobiliário](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#42-investimento-inicial--hardware-e-mobili%C3%A1rio)](#42-investimento-inicial--hardware-e-mobiliário)
-- [[4.3. Salários dos Programadores](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#43-sal%C3%A1rios-dos-programadores)](#43-salários-dos-programadores)
-- [[4.4. Exemplo de Equipe — 5 Desenvolvedores](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#44-exemplo-de-equipe--5-desenvolvedores)](#44-exemplo-de-equipe--5-desenvolvedores)
-- [[4.5. Custo Operacional Total (base)](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#45-custo-operacional-total-base)](#45-custo-operacional-total-base)
-- [[4.6. Custo do Primeiro Ano (base)](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#46-custo-do-primeiro-ano-base)](#46-custo-do-primeiro-ano-base)
-- [[4.7. Resumo (base)](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#47-resumo-base)](#47-resumo-base)
-- [[4.8. Impostos — Estado de SP](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#48-impostos--estado-de-sp)](#48-impostos--estado-de-sp)
-- [[4.9. Encargos Trabalhistas](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#49-encargos-trabalhistas)](#49-encargos-trabalhistas)
-- [[4.10. Benefícios Adicionais](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#410-benef%C3%ADcios-adicionais)](#410-benefícios-adicionais)
-- [[4.11. Manutenção de Equipamentos](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#411-manuten%C3%A7%C3%A3o-de-equipamentos)](#411-manutenção-de-equipamentos)
-- [[4.12. Softwares e Licenças](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#412-softwares-e-licen%C3%A7as)](#412-softwares-e-licenças)
-- [[4.13. Serviços de Contabilidade](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#413-servi%C3%A7os-de-contabilidade)](#413-serviços-de-contabilidade)
-- [[4.14. Seguros](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#414-seguros)](#414-seguros)
-- [[4.15. Materiais de Escritório](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#415-materiais-de-escrit%C3%B3rio)](#415-materiais-de-escritório)
-- [[4.16. Outros Custos Administrativos](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#416-outros-custos-administrativos)](#416-outros-custos-administrativos)
-- [[4.17. Resumo — Novos Custos Anuais](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#417-resumo--novos-custos-anuais)](#417-resumo--novos-custos-anuais)
-- [[4.18. Custo Operacional Total (Atualizado)](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#418-custo-operacional-total-atualizado)](#418-custo-operacional-total-atualizado)
-- [[4.19. Custo Total do Primeiro Ano (Atualizado)](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#419-custo-total-do-primeiro-ano-atualizado)](#419-custo-total-do-primeiro-ano-atualizado)
-- [[4.20. Resumo Final (Atualizado)](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#420-resumo-final-atualizado)](#420-resumo-final-atualizado)
-
 ---
 
 ## 4.1. Custos do Escritório
@@ -387,6 +363,7 @@ Correios, taxas bancárias, despesas diversas: R$ 200/mês → **R$ 2.400,00/ano
 | **Custo total do primeiro ano** | **R$ 997.554,10** |
 
 > **Observação:** os valores dos itens 4.8 a 4.20 são estimativas/suposições elaboradas para fins deste projeto acadêmico, com base em parâmetros usuais de mercado e legislação trabalhista/tributária brasileira.
+
 O exemplo considera uma equipe composta por:
 
 - 3 × Programador Júnior  
