@@ -84,29 +84,7 @@ O projeto consiste no desenvolvimento de um sistema de gerenciamento de estoque 
 <!--StartFragment--><html><head></head><body><h1>4. Viabilidade Econômica (qual o custo para ser desenvolvido)</h1>
 <h2>Estimativa de Custos - Escritório de Desenvolvimento</h2>
 <p><strong>Endereço:</strong> Avenida Paulista, 2073 — São Paulo/SP</p>
-<h2>Sumário</h2>
-<ul>
-<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#41-custos-do-escrit%C3%B3rio">4.1. Custos do Escritório</a></li>
-<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#42-investimento-inicial--hardware-e-mobili%C3%A1rio">4.2. Investimento Inicial — Hardware e Mobiliário</a></li>
-<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#43-sal%C3%A1rios-dos-programadores">4.3. Salários dos Programadores</a></li>
-<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#44-exemplo-de-equipe--5-desenvolvedores">4.4. Exemplo de Equipe — 5 Desenvolvedores</a></li>
-<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#45-custo-operacional-total-base">4.5. Custo Operacional Total (base)</a></li>
-<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#46-custo-do-primeiro-ano-base">4.6. Custo do Primeiro Ano (base)</a></li>
-<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#47-resumo-base">4.7. Resumo (base)</a></li>
-<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#48-impostos--estado-de-sp">4.8. Impostos — Estado de SP</a></li>
-<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#49-encargos-trabalhistas">4.9. Encargos Trabalhistas</a></li>
-<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#410-benef%C3%ADcios-adicionais">4.10. Benefícios Adicionais</a></li>
-<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#411-manuten%C3%A7%C3%A3o-de-equipamentos">4.11. Manutenção de Equipamentos</a></li>
-<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#412-softwares-e-licen%C3%A7as">4.12. Softwares e Licenças</a></li>
-<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#413-servi%C3%A7os-de-contabilidade">4.13. Serviços de Contabilidade</a></li>
-<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#414-seguros">4.14. Seguros</a></li>
-<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#415-materiais-de-escrit%C3%B3rio">4.15. Materiais de Escritório</a></li>
-<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#416-outros-custos-administrativos">4.16. Outros Custos Administrativos</a></li>
-<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#417-resumo--novos-custos-anuais">4.17. Resumo — Novos Custos Anuais</a></li>
-<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#418-custo-operacional-total-atualizado">4.18. Custo Operacional Total (Atualizado)</a></li>
-<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#419-custo-total-do-primeiro-ano-atualizado">4.19. Custo Total do Primeiro Ano (Atualizado)</a></li>
-<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#420-resumo-final-atualizado">4.20. Resumo Final (Atualizado)</a></li>
-</ul>
+
 <hr>
 <h2>4.1. Custos do Escritório</h2>
 
