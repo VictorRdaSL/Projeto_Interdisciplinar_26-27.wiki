@@ -79,15 +79,83 @@ O projeto consiste no desenvolvimento de um sistema de gerenciamento de estoque 
 | **MAI/2027** | • Testes finais<br>• Homologação<br>• Documentação<br>• Deploy | 🚀 **PRODUTO FINAL:** `31/05/2027` |
 ---
 
-## 4. Viabilidade Econômica (qual o custo para ser desenvolvido)
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>4. Viabilidade Econômica (qual o custo para ser desenvolvido)</h1>
+<h2>Estimativa de Custos - Escritório de Desenvolvimento</h2>
+<p><strong>Endereço:</strong> Avenida Paulista, 2073 — São Paulo/SP</p>
+<h2>Sumário</h2>
+<ul>
+<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#41-custos-do-escrit%C3%B3rio">4.1. Custos do Escritório</a></li>
+<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#42-investimento-inicial--hardware-e-mobili%C3%A1rio">4.2. Investimento Inicial — Hardware e Mobiliário</a></li>
+<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#43-sal%C3%A1rios-dos-programadores">4.3. Salários dos Programadores</a></li>
+<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#44-exemplo-de-equipe--5-desenvolvedores">4.4. Exemplo de Equipe — 5 Desenvolvedores</a></li>
+<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#45-custo-operacional-total-base">4.5. Custo Operacional Total (base)</a></li>
+<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#46-custo-do-primeiro-ano-base">4.6. Custo do Primeiro Ano (base)</a></li>
+<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#47-resumo-base">4.7. Resumo (base)</a></li>
+<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#48-impostos--estado-de-sp">4.8. Impostos — Estado de SP</a></li>
+<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#49-encargos-trabalhistas">4.9. Encargos Trabalhistas</a></li>
+<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#410-benef%C3%ADcios-adicionais">4.10. Benefícios Adicionais</a></li>
+<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#411-manuten%C3%A7%C3%A3o-de-equipamentos">4.11. Manutenção de Equipamentos</a></li>
+<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#412-softwares-e-licen%C3%A7as">4.12. Softwares e Licenças</a></li>
+<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#413-servi%C3%A7os-de-contabilidade">4.13. Serviços de Contabilidade</a></li>
+<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#414-seguros">4.14. Seguros</a></li>
+<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#415-materiais-de-escrit%C3%B3rio">4.15. Materiais de Escritório</a></li>
+<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#416-outros-custos-administrativos">4.16. Outros Custos Administrativos</a></li>
+<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#417-resumo--novos-custos-anuais">4.17. Resumo — Novos Custos Anuais</a></li>
+<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#418-custo-operacional-total-atualizado">4.18. Custo Operacional Total (Atualizado)</a></li>
+<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#419-custo-total-do-primeiro-ano-atualizado">4.19. Custo Total do Primeiro Ano (Atualizado)</a></li>
+<li><a href="https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#420-resumo-final-atualizado">4.20. Resumo Final (Atualizado)</a></li>
+</ul>
+<hr>
+<h2>4.1. Custos do Escritório</h2>
+
+Item | Custo Mensal | Custo Anual
+-- | -- | --
+Aluguel + água e luz | R$ 17.700 | R$ 212.400
+Internet 1 Gb | R$ 300 | R$ 3.600
+Limpeza | R$ 1.000 | R$ 12.000
+Higiene pessoal e produtos de limpeza | R$ 100 | R$ 1.200
+Café — pó e água | R$ 200 | R$ 2.400
+Total | R$ 19.300 | R$ 231.600
+
+
+<blockquote>
+<p><strong>Observação:</strong> os valores dos itens 4.8 a 4.20 são estimativas/suposições elaboradas para fins deste projeto acadêmico, com base em parâmetros usuais de mercado e legislação trabalhista/tributária brasileira.</p>
+</blockquote></body></html><!--EndFragment-->
+</body>
+</html># 4. Viabilidade Econômica (qual o custo para ser desenvolvido)
 
 ## Estimativa de Custos - Escritório de Desenvolvimento
 
 **Endereço:** Avenida Paulista, 2073 — São Paulo/SP
 
+## Sumário
+
+- [[4.1. Custos do Escritório](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#41-custos-do-escrit%C3%B3rio)](#41-custos-do-escritório)
+- [[4.2. Investimento Inicial — Hardware e Mobiliário](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#42-investimento-inicial--hardware-e-mobili%C3%A1rio)](#42-investimento-inicial--hardware-e-mobiliário)
+- [[4.3. Salários dos Programadores](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#43-sal%C3%A1rios-dos-programadores)](#43-salários-dos-programadores)
+- [[4.4. Exemplo de Equipe — 5 Desenvolvedores](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#44-exemplo-de-equipe--5-desenvolvedores)](#44-exemplo-de-equipe--5-desenvolvedores)
+- [[4.5. Custo Operacional Total (base)](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#45-custo-operacional-total-base)](#45-custo-operacional-total-base)
+- [[4.6. Custo do Primeiro Ano (base)](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#46-custo-do-primeiro-ano-base)](#46-custo-do-primeiro-ano-base)
+- [[4.7. Resumo (base)](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#47-resumo-base)](#47-resumo-base)
+- [[4.8. Impostos — Estado de SP](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#48-impostos--estado-de-sp)](#48-impostos--estado-de-sp)
+- [[4.9. Encargos Trabalhistas](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#49-encargos-trabalhistas)](#49-encargos-trabalhistas)
+- [[4.10. Benefícios Adicionais](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#410-benef%C3%ADcios-adicionais)](#410-benefícios-adicionais)
+- [[4.11. Manutenção de Equipamentos](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#411-manuten%C3%A7%C3%A3o-de-equipamentos)](#411-manutenção-de-equipamentos)
+- [[4.12. Softwares e Licenças](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#412-softwares-e-licen%C3%A7as)](#412-softwares-e-licenças)
+- [[4.13. Serviços de Contabilidade](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#413-servi%C3%A7os-de-contabilidade)](#413-serviços-de-contabilidade)
+- [[4.14. Seguros](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#414-seguros)](#414-seguros)
+- [[4.15. Materiais de Escritório](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#415-materiais-de-escrit%C3%B3rio)](#415-materiais-de-escritório)
+- [[4.16. Outros Custos Administrativos](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#416-outros-custos-administrativos)](#416-outros-custos-administrativos)
+- [[4.17. Resumo — Novos Custos Anuais](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#417-resumo--novos-custos-anuais)](#417-resumo--novos-custos-anuais)
+- [[4.18. Custo Operacional Total (Atualizado)](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#418-custo-operacional-total-atualizado)](#418-custo-operacional-total-atualizado)
+- [[4.19. Custo Total do Primeiro Ano (Atualizado)](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#419-custo-total-do-primeiro-ano-atualizado)](#419-custo-total-do-primeiro-ano-atualizado)
+- [[4.20. Resumo Final (Atualizado)](https://claude.ai/chat/d0d32ecd-cac2-405b-b984-53d995f47d81#420-resumo-final-atualizado)](#420-resumo-final-atualizado)
+
 ---
 
-### 4.1. Custos do Escritório
+## 4.1. Custos do Escritório
 
 | Item | Custo Mensal | Custo Anual |
 |---|---:|---:|
@@ -102,7 +170,7 @@ O projeto consiste no desenvolvimento de um sistema de gerenciamento de estoque 
 
 ---
 
-### 4.2. Investimento Inicial — Hardware e Mobiliário
+## 4.2. Investimento Inicial — Hardware e Mobiliário
 
 | Item | Quantidade | Custo |
 |---|---:|---:|
@@ -119,7 +187,7 @@ O projeto consiste no desenvolvimento de um sistema de gerenciamento de estoque 
 
 ---
 
-### 4.3. Salários dos Programadores
+## 4.3. Salários dos Programadores
 
 Os valores abaixo são **por funcionário** e já incluem refeição e transporte.
 
@@ -131,14 +199,14 @@ Os valores abaixo são **por funcionário** e já incluem refeição e transport
 
 ---
 
-### 4.4. Exemplo de Equipe — 5 Desenvolvedores
+## 4.4. Exemplo de Equipe — 5 Desenvolvedores
 
 Considerando:
 - 3 Programadores Júnior
 - 1 Programador Pleno
 - 1 Programador Sênior
 
-#### Custo com Salários
+**Custo com Salários**
 
 | Cargo | Quantidade | Mensal | Anual |
 |---|---:|---:|---:|
@@ -149,7 +217,7 @@ Considerando:
 
 ---
 
-### 4.5. Custo Operacional Total
+## 4.5. Custo Operacional Total (base)
 
 | Categoria | Mensal | Anual |
 |---|---:|---:|
@@ -159,7 +227,7 @@ Considerando:
 
 ---
 
-### 4.6. Custo do Primeiro Ano
+## 4.6. Custo do Primeiro Ano (base)
 
 Além dos custos operacionais, existe o investimento inicial em hardware e mobiliário.
 
@@ -171,7 +239,7 @@ Além dos custos operacionais, existe o investimento inicial em hardware e mobil
 
 ---
 
-### 4.7. Resumo
+## 4.7. Resumo (base)
 
 | Descrição | Valor |
 |---|---:|
@@ -184,23 +252,141 @@ Além dos custos operacionais, existe o investimento inicial em hardware e mobil
 
 ---
 
-### 4.8. Observações
+## 4.8. Impostos — Estado de SP
 
-> **Importante:** este cálculo considera apenas os valores informados inicialmente.
+Empresas de desenvolvimento de software prestam **serviço**, não vendem mercadoria — por isso não incide ICMS (imposto estadual), e sim ISS (municipal), unificado dentro do Simples Nacional. Assumindo enquadramento no **Simples Nacional – Anexo III** (típico para empresas de TI, já que a folha de pagamento é ≥28% da receita bruta), e considerando um faturamento anual hipotético próximo ao custo operacional (~R$ 700.000, para cobrir os custos e permitir uma margem mínima):
 
-Não estão incluídos:
-- Encargos trabalhistas;
-- Impostos;
-- Benefícios adicionais;
-- Manutenção de equipamentos;
-- Softwares e licenças;
-- Serviços de contabilidade;
-- Seguros;
-- Materiais de escritório;
-- Outros custos administrativos.
+- Faixa: R$ 360.000,01 a R$ 720.000,00 → alíquota 13,5%, parcela a deduzir R$ 17.640
+- Cálculo: `(700.000 × 13,5%) − 17.640` = **R$ 76.860,00/ano** (≈ R$ 6.405/mês)
 
-### Premissa da equipe
+---
 
+## 4.9. Encargos Trabalhistas
+
+Calculado sobre a folha salarial de R$ 384.000/ano.
+
+| Encargo | % | Valor Anual |
+|---|---:|---:|
+| INSS Patronal | 20% | R$ 76.800,00 |
+| FGTS | 8% | R$ 30.720,00 |
+| 13º salário | 8,33% | R$ 31.987,20 |
+| Férias + 1/3 | 11,11% | R$ 42.662,40 |
+| RAT (risco leve — TI) | 1% | R$ 3.840,00 |
+| Sistema S (SESI/SENAI/SEBRAE/INCRA) | 5,8% | R$ 22.272,00 |
+| **Total** | **~54,24%** | **R$ 208.281,60** |
+
+---
+
+## 4.10. Benefícios Adicionais
+
+Vale-refeição e transporte já inclusos nos salários. Aqui: plano de saúde, odontológico e seguro de vida.
+
+| Item | Mensal/func. | Total (5 func.) Mensal | Anual |
+|---|---:|---:|---:|
+| Plano de saúde | R$ 350 | R$ 1.750 | R$ 21.000,00 |
+| Plano odontológico | R$ 40 | R$ 200 | R$ 2.400,00 |
+| Seguro de vida em grupo | R$ 25 | R$ 125 | R$ 1.500,00 |
+| **Total** | | **R$ 2.075** | **R$ 24.900,00** |
+
+---
+
+## 4.11. Manutenção de Equipamentos
+
+| Item | Base | % | Anual |
+|---|---:|---:|---:|
+| PCs, roteadores, cabos | R$ 24.450 | 10% | R$ 2.445,00 |
+| Eletrodomésticos (geladeira, micro-ondas, cafeteira, TV) | R$ 16.150 | 5% | R$ 807,50 |
+| **Total** | | | **R$ 3.252,50** |
+
+---
+
+## 4.12. Softwares e Licenças
+
+| Item | Mensal | Anual |
+|---|---:|---:|
+| Microsoft 365 Business (6 licenças) | R$ 300 | R$ 3.600,00 |
+| GitHub Team (5 licenças) | R$ 80 | R$ 960,00 |
+| Antivírus corporativo | R$ 50 | R$ 600,00 |
+| Servidor/Cloud para testes (AWS/Azure) | R$ 300 | R$ 3.600,00 |
+| Ferramenta de gestão de projetos (Jira/Trello) | R$ 250 | R$ 3.000,00 |
+| **Total** | **R$ 980** | **R$ 11.760,00** |
+
+---
+
+## 4.13. Serviços de Contabilidade
+
+R$ 600/mês → **R$ 7.200,00/ano**
+
+---
+
+## 4.14. Seguros
+
+Seguro empresarial (incêndio, roubo, responsabilidade civil): R$ 200/mês → **R$ 2.400,00/ano**
+
+---
+
+## 4.15. Materiais de Escritório
+
+Papel, canetas, cartuchos, etc.: R$ 150/mês → **R$ 1.800,00/ano**
+
+---
+
+## 4.16. Outros Custos Administrativos
+
+Correios, taxas bancárias, despesas diversas: R$ 200/mês → **R$ 2.400,00/ano**
+
+---
+
+## 4.17. Resumo — Novos Custos Anuais
+
+| Categoria | Valor Anual |
+|---|---:|
+| Impostos (SP) | R$ 76.860,00 |
+| Encargos trabalhistas | R$ 208.281,60 |
+| Benefícios adicionais | R$ 24.900,00 |
+| Manutenção de equipamentos | R$ 3.252,50 |
+| Softwares e licenças | R$ 11.760,00 |
+| Serviços de contabilidade | R$ 7.200,00 |
+| Seguros | R$ 2.400,00 |
+| Materiais de escritório | R$ 1.800,00 |
+| Outros custos administrativos | R$ 2.400,00 |
+| **Subtotal novos custos** | **R$ 338.854,10** |
+
+---
+
+## 4.18. Custo Operacional Total (Atualizado)
+
+| Categoria | Anual |
+|---|---:|
+| Escritório e despesas (item 4.1) | R$ 231.600,00 |
+| Salários (item 4.4) | R$ 384.000,00 |
+| Novos custos (impostos, encargos etc. — item 4.17) | R$ 338.854,10 |
+| **Custo operacional total** | **R$ 954.454,10** |
+
+---
+
+## 4.19. Custo Total do Primeiro Ano (Atualizado)
+
+| Categoria | Valor |
+|---|---:|
+| Custo operacional anual | R$ 954.454,10 |
+| Investimento inicial | R$ 43.100,00 |
+| **Custo total no primeiro ano** | **R$ 997.554,10** |
+
+---
+
+## 4.20. Resumo Final (Atualizado)
+
+| Descrição | Valor |
+|---|---:|
+| Investimento inicial | **R$ 43.100,00** |
+| Custo operacional mensal (base) | **R$ 51.300,00** |
+| Novos custos mensais (impostos, encargos etc.) | **R$ 28.237,84** |
+| **Custo operacional mensal total** | **R$ 79.537,84** |
+| **Custo operacional anual total** | **R$ 954.454,10** |
+| **Custo total do primeiro ano** | **R$ 997.554,10** |
+
+> **Observação:** os valores dos itens 4.8 a 4.20 são estimativas/suposições elaboradas para fins deste projeto acadêmico, com base em parâmetros usuais de mercado e legislação trabalhista/tributária brasileira.
 O exemplo considera uma equipe composta por:
 
 - 3 × Programador Júnior  
