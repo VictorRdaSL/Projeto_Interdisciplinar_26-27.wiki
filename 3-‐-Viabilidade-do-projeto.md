@@ -79,26 +79,3 @@ O projeto consiste no desenvolvimento de um sistema de gerenciamento de estoque 
 | **MAI/2027** | • Testes finais<br>• Homologação<br>• Documentação<br>• Deploy | 🚀 **PRODUTO FINAL:** `31/05/2027` |
 ---
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>4. Viabilidade Econômica (qual o custo para ser desenvolvido)</h1>
-<h2>Estimativa de Custos - Escritório de Desenvolvimento</h2>
-<p><strong>Endereço:</strong> Avenida Paulista, 2073 — São Paulo/SP</p>
-<hr>
-<h2>4.1. Custos do Escritório</h2>
-
-Item | Custo Mensal | Custo Anual
--- | -- | --
-Aluguel + água e luz | R$ 17.700 | R$ 212.400
-Internet 1 Gb | R$ 300 | R$ 3.600
-Limpeza | R$ 1.000 | R$ 12.000
-Higiene pessoal e produtos de limpeza | R$ 100 | R$ 1.200
-Café — pó e água | R$ 200 | R$ 2.400
-Total | R$ 19.300 | R$ 231.600
-
-
-<blockquote>
-<p><strong>Observação:</strong> os valores dos itens 4.5 a 4.13 são estimativas/suposições elaboradas para fins deste projeto acadêmico, com base em parâmetros usuais de mercado e legislação trabalhista/tributária brasileira.</p>
-</blockquote></body></html><!--EndFragment-->
-</body>
-</html>
