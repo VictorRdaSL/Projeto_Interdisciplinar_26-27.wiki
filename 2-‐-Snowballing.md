@@ -34,3 +34,12 @@ Entre os trabalhos encontrados, destacam-se estudos de **Nyland (2023), Oliveira
 ## Artigos analisados - Forward Snowballing
 **1º Forward Snowballing - Artigo usado como estudo no [Artigo 10](https://www.producaoonline.org.br/rpo/article/view/5220) dos 10 analisados:** "O setor de compras é um grande aliado das organizações, uma vez que promove a avaliação de fornecedores, produtos e negociações, com o objetivo de garantir condições e preços mais atrativos bem como a sustentabilidade da empresa em um mercado competitivo."[Artigo que mencionou](https://www.producaoonline.org.br/rpo/article/view/5236)
 
+**2º Forward Snowballing - Artigo usado como estudo no [Artigo 5](http://riu.ufam.edu.br/handle/prefix/7479) dos 10 analisados:**
+## 🔎 Forward Snowballing
+
+Foi realizado um processo de **Forward Snowballing** utilizando como trabalho-semente o TCC *“Software de Gestão Contábil e Operacional para PMEs: uma abordagem integrada de finanças e logística”*, publicado em 2025.
+
+A busca por trabalhos posteriores que **citam diretamente o TCC** não identificou novos estudos relevantes até o momento.
+
+Dessa forma, o Forward Snowballing **não acrescentou novos trabalhos ao levantamento**, sendo recomendada uma nova verificação futuramente devido à publicação recente do TCC.
+
