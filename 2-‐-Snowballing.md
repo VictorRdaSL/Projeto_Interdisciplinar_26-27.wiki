@@ -17,7 +17,7 @@ O snowballing na pesquisa de artigos científicos é uma técnica de busca de li
  "O sucesso e a lucratividade de uma microempresa dependem de como será realizada a sua gestão, o seu planejamento e o controle das suas atividades. Entretanto o desafio de muitas microempresas é encontrar meios que as ajudem a realizar o planejamento e o controle de todas as atividades necessárias para o seu desenvolvimento, sendo o controle dos estoques um dos aspectos mais importantes para a gestão da empresa." [Artigo mencionado](https://editorapascal.com.br/wp-content/uploads/2025/07/ENGENHARIA-DE-PRODUCAO-EM-FOCO.pdf)
 
 **4º Backward Snowballing - Artigo usado como estudo no [Artigo 5](http://riu.ufam.edu.br/handle/prefix/7479) dos 10 analisados:**
-##
+
 Foi realizado um processo de **Snowballing** a partir do TCC *“Software de Gestão Contábil e Operacional para PMEs: uma abordagem integrada de finanças e logística”*.
 
 A análise das referências (**Backward Snowballing**) e das buscas complementares permitiu identificar trabalhos relacionados a:
@@ -29,7 +29,6 @@ A análise das referências (**Backward Snowballing**) e das buscas complementar
 * ⚙️ **Low-Code / No-Code**
 
 Entre os trabalhos encontrados, destacam-se estudos de **Nyland (2023), Oliveira (2022), Guerino et al. (2023), Zahn e Amaral (2019/2020)** e **Galvão e Ribeiro (2013)**.
-
 ***
 
 ## Artigos analisados - Forward Snowballing
