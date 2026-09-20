@@ -31,6 +31,9 @@ A análise das referências (**Backward Snowballing**) e das buscas complementar
 Entre os trabalhos encontrados, destacam-se estudos de **Nyland (2023), Oliveira (2022), Guerino et al. (2023), Zahn e Amaral (2019/2020)** e **Galvão e Ribeiro (2013)**.
 ***
 
+**5º Backward Snowballing - Artigo usado como estudo no [Artigo 1](https://www.ijcis.net/index.php/ijcis/article/view/194IJCIS) dos 10 analisados:** Sistema web de gestão de estoque com PHP e MySQL desenvolvido para a CV. Reborn Luggage Cover, com foco em otimizar e dar eficiência às operações. [Artigo mencionado](https://jurnalmahasiswa.com/index.php/aidanspk/article/view/1495/997)
+
+
 ## Artigos analisados - Forward Snowballing
 **1º Forward Snowballing - Artigo usado como estudo no [Artigo 10](https://www.producaoonline.org.br/rpo/article/view/5220) dos 10 analisados:** "O setor de compras é um grande aliado das organizações, uma vez que promove a avaliação de fornecedores, produtos e negociações, com o objetivo de garantir condições e preços mais atrativos bem como a sustentabilidade da empresa em um mercado competitivo."[Artigo que mencionou](https://www.producaoonline.org.br/rpo/article/view/5236)
 
