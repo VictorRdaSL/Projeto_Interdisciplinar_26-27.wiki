@@ -87,15 +87,6 @@ erDiagram
         text observacao
         timestamp criado_em
     }
-    USUARIOS {
-        int id PK
-        varchar nome
-        varchar email UK
-        varchar senha_hash
-        enum role
-        enum tema
-        timestamp criado_em
-    }
     ENTRADAS_ESTOQUE {
         int id PK
         int produto_id FK
@@ -120,6 +111,15 @@ erDiagram
         int entidade_id "referência polimórfica"
         varchar valor_anterior
         varchar valor_novo
+        timestamp criado_em
+    }
+    USUARIOS {
+        int id PK
+        varchar nome
+        varchar email UK
+        varchar senha_hash
+        enum role
+        enum tema
         timestamp criado_em
     }
 
