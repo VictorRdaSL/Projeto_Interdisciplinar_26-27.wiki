@@ -123,9 +123,10 @@ erDiagram
         timestamp criado_em
     }
 
-    USUARIOS ||--o{ ENTRADAS_ESTOQUE : "registra"
+    PRODUTOS ||--o{ ENTRADAS_ESTOQUE : "gera"
     PRODUTOS ||--o{ SAIDAS_ESTOQUE : "gera"
+    USUARIOS ||--o{ ENTRADAS_ESTOQUE : "registra"
     USUARIOS ||--o{ SAIDAS_ESTOQUE : "registra"
     USUARIOS ||--o{ LOG_ALTERACOES : "realiza"
-    PRODUTOS ||--o{ ENTRADAS_ESTOQUE : "gera"
+
 ```
