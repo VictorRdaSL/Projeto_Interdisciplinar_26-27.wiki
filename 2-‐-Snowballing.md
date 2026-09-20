@@ -29,11 +29,12 @@ A análise das referências (**Backward Snowballing**) e das buscas complementar
 * ⚙️ **Low-Code / No-Code**
 
 Entre os trabalhos encontrados, destacam-se estudos de **Nyland (2023), Oliveira (2022), Guerino et al. (2023), Zahn e Amaral (2019/2020)** e **Galvão e Ribeiro (2013)**.
-***
 
 **5º Backward Snowballing - Artigo usado como estudo no [Artigo 1](https://www.ijcis.net/index.php/ijcis/article/view/194IJCIS) dos 10 analisados:** Sistema web de gestão de estoque com PHP e MySQL desenvolvido para a CV. Reborn Luggage Cover, com foco em otimizar e dar eficiência às operações. [Artigo mencionado](https://jurnalmahasiswa.com/index.php/aidanspk/article/view/1495/997)
 
+**6º Backward Snowballing - Artigo usado como estudo no [Artigo 9](https://cpgsjournals.babcock.edu.ng/journals/CTICTR/article?aid=99061385) dos 10 analisados:** Sistema web de controle de estoque para PMEs (Erameh e Odoh, 2021), que integra QR code e código de barras para rastrear o produto da compra à venda, com atualização em tempo real. Publicado no *NIPES Journal of Science and Technology Research*, 3(2), 52–60. [Artigo que mencionou](https://cpgsjournals.babcock.edu.ng/journals/CTICTR/article?aid=99061385)
 
+***
 ## Artigos analisados - Forward Snowballing
 **1º Forward Snowballing - Artigo usado como estudo no [Artigo 10](https://www.producaoonline.org.br/rpo/article/view/5220) dos 10 analisados:** "O setor de compras é um grande aliado das organizações, uma vez que promove a avaliação de fornecedores, produtos e negociações, com o objetivo de garantir condições e preços mais atrativos bem como a sustentabilidade da empresa em um mercado competitivo."[Artigo que mencionou](https://www.producaoonline.org.br/rpo/article/view/5236)
 
@@ -43,4 +44,12 @@ Foi realizado um processo de **Forward Snowballing** utilizando como trabalho-se
 A busca por trabalhos posteriores que **citam diretamente o TCC** não identificou novos estudos relevantes até o momento.
 
 Dessa forma, o Forward Snowballing **não acrescentou novos trabalhos ao levantamento**, sendo recomendada uma nova verificação futuramente devido à publicação recente do TCC.
+
+**3º Forward Snowballing - Artigo usado como estudo no [Artigo 1](https://www.ijcis.net/index.php/ijcis/article/view/194IJCIS) dos 10 analisados:** Foi realizado um processo de **Forward Snowballing** utilizando como trabalho-semente o artigo *"Web-Based Inventory Management Application Using PHP and MySQL"* (Herlina et al.), publicado em 2024.
+A busca por trabalhos posteriores que **citam diretamente o artigo** não identificou novos estudos relevantes até o momento.
+Dessa forma, o Forward Snowballing **não acrescentou novos trabalhos ao levantamento**, sendo recomendada uma nova verificação futuramente.
+
+**4º Forward Snowballing - Artigo usado como estudo no [Artigo 9](https://cpgsjournals.babcock.edu.ng/journals/CTICTR/article?aid=99061385) dos 10 analisados:** Foi realizado um processo de **Forward Snowballing** utilizando como trabalho-semente o artigo *"Design and Implementation of a Web-Based Inventory Management System"* (Eweoya et al.), publicado em 2025.
+A busca por trabalhos posteriores que **citam diretamente o artigo** não identificou novos estudos relevantes até o momento.
+Dessa forma, o Forward Snowballing **não acrescentou novos trabalhos ao levantamento**, sendo recomendada uma nova verificação futuramente devido à publicação recente do artigo.
 
