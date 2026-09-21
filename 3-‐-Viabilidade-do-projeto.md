@@ -1,92 +1,75 @@
 # Estudo de Viabilidade — Sistema de Estoque
 
-# 1. Viabilidade Técnica
+## 1. Viabilidade Técnica
 
 O que o projeto exige para existir e rodar, e quais competências são necessárias para construí-lo e mantê-lo.
 
-## 1.1 Ambiente de desenvolvimento e hospedagem
+### 1.1 Ambiente de desenvolvimento e hospedagem
 
 Servidor Apache + PHP + MySQL/MariaDB. O XAMPP fornece essa pilha localmente e é indicado para desenvolvimento e testes. Em produção, recomenda-se uma hospedagem LAMP ou um servidor configurado com senha no banco, acesso restrito ao phpMyAdmin e rotina de backup.
 
-## 1.2 Linguagem e runtime
+### 1.2 Linguagem e runtime
 
 PHP 8.x, sem framework, com a extensão mysqli nativa para acesso ao banco. A escolha reduz dependências e mantém o projeto simples de instalar e entender.
 
-## 1.3 Banco de dados
+### 1.3 Banco de dados
 
 MySQL/MariaDB com 5 tabelas relacionadas (produtos, usuários, entradas de estoque, saídas de estoque e log de alterações), usando chaves estrangeiras e transações para garantir a integridade dos dados.
 
-## 1.4 Front-end
+### 1.4 Front-end
 
 HTML5 e CSS3, com CSS próprio, variáveis (custom properties) e suporte a tema claro/escuro.
 
-## 1.5 Cliente
+### 1.5 Cliente
 
 Navegador atualizado, com suporte a details, CSS custom properties e ao atributo data-theme. Não exige instalação nas estações de trabalho.
 
-## 1.6 Controle de versão
+### 1.6 Controle de versão
 
 Git e GitHub para versionamento, histórico do código e sincronização entre ambientes.
 
-## 1.7 Dependências externas
+### 1.7 Dependências externas
 
 Nenhuma API paga ou serviço de terceiros. O projeto é autocontido, o que reduz custos e barreiras técnicas.
 
-## 1.8 Competências necessárias
+### 1.8 Competências necessárias
 
-### Lógica de programação e PHP
+- Lógica de programação e PHP: estruturas de controle, funções, sessões ($_SESSION) e manipulação de formulários via $_POST e $_GET.
+- SQL relacional: JOIN, subconsultas, agregações (GROUP BY e SUM), transações (BEGIN, COMMIT e ROLLBACK) e chaves estrangeiras, com atenção a armadilhas como produto cartesiano em somas agregadas.
+- Segurança básica de aplicações web: prepared statements (contra SQL Injection), hash de senha, proteção CSRF e sanitização de saída (contra XSS).
+- HTML e CSS: estruturação e estilização de interfaces, incluindo responsividade e temas.
+- Modelagem de permissões (RBAC): definição de papéis, regras de acesso por papel e aplicação consistente em todas as telas.
+- Datas e fuso horário: tratamento de data/hora em PHP e MySQL, necessário inclusive para corrigir problemas reais de fuso identificados durante o desenvolvimento.
 
-Estruturas de controle, funções, sessões ($_SESSION) e manipulação de formulários via $_POST e $_GET.
-
-### SQL relacional
-
-JOIN, subconsultas, agregações (GROUP BY e SUM), transações (BEGIN, COMMIT e ROLLBACK) e chaves estrangeiras, com atenção a armadilhas como produto cartesiano em somas agregadas.
-
-### Segurança básica de aplicações web
-
-Prepared statements (contra SQL Injection), hash de senha, proteção CSRF e sanitização de saída (contra XSS).
-
-### HTML e CSS
-
-Estruturação e estilização de interfaces, incluindo responsividade e temas.
-
-### Modelagem de permissões (RBAC)
-
-Definição de papéis, regras de acesso por papel e aplicação consistente em todas as telas.
-
-### Datas e fuso horário
-
-Tratamento de data/hora em PHP e MySQL, necessário inclusive para corrigir problemas reais de fuso identificados durante o desenvolvimento.
-
-# 2. Viabilidade Operacional
+## 2. Viabilidade Operacional
 
 Se o sistema será adotado e sustentado na rotina real da organização.
 
-## 2.1 Usuários e perfis
+### 2.1 Usuários e perfis
 
 O sistema atende diferentes perfis (por exemplo, administrador, gerente e operador de estoque), cada um com permissões próprias. A interface é simples, voltada a usuários com familiaridade básica de computador, sem exigir conhecimento técnico.
 
-## 2.2 Aderência ao processo
+### 2.2 Aderência ao processo
 
 O sistema foi desenhado para refletir o fluxo real do estoque: cadastro de produtos, registro de entradas e saídas, consulta de saldo e rastreabilidade por log de alterações. Antes da implantação, o fluxo atual da empresa deve ser levantado e validado com quem opera o estoque, para ajustar o sistema ao processo, e não o contrário.
 
-## 2.3 Treinamento e adoção
+### 2.3 Treinamento e adoção
 
 Se a empresa hoje usa planilhas ou registros manuais, há risco de resistência à mudança. Como mitigação, prevê-se treinamento curto por perfil de usuário, material de apoio (manual ou guia rápido) e um período de uso acompanhado.
 
-## 2.4 Infraestrutura no local
+### 2.4 Infraestrutura no local
 
 O sistema exige um computador ou servidor que fique ligado durante o expediente, conectado à rede local, com Apache e MySQL configurados. Os demais usuários acessam apenas pelo navegador. Se houver necessidade de acesso remoto, é preciso avaliar hospedagem externa.
 
-## 2.5 Backup e continuidade
+### 2.5 Backup e continuidade
 
 Backup periódico do banco de dados (exportação automática ou agendada), armazenado fora da máquina do servidor, com procedimento de restauração documentado. Devem estar definidos o responsável e a frequência do backup.
 
-## 2.6 Suporte e manutenção
+### 2.6 Suporte e manutenção
 
 Deve estar definido quem corrige falhas, aplica atualizações e faz ajustes após a entrega, e por qual canal a empresa solicita suporte. Como o código é em PHP puro e versionado no GitHub, a manutenção é simples e não depende de licenças.
 
-## 2.7 Implantação e migração de dados
+### 2.7 Implantação e migração de dados
 
 A implantação deve ocorrer sem interromper o estoque: importação dos produtos e saldos atuais (por exemplo, a partir de planilha), fase de testes com dados reais, período curto de uso paralelo ao método antigo e, por fim, a virada definitiva para o sistema.
 
