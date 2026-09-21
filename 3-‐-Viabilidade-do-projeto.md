@@ -10,7 +10,7 @@ Servidor Apache + PHP + MySQL/MariaDB. O XAMPP fornece essa pilha localmente e �
 
 ### 1.2 Linguagem e runtime
 
-PHP 8.x, sem framework, com a extensão mysqli nativa para acesso ao banco. A escolha reduz dependências e mantém o projeto simples de instalar e entender.
+PHP 8.x, sem framework, com a extensão mysql nativa para acesso ao banco. A escolha reduz dependências e mantém o projeto simples de instalar e entender.
 
 ### 1.3 Banco de dados
 
