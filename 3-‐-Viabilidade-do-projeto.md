@@ -78,7 +78,7 @@ A implantação deve ocorrer sem interromper o estoque: importação dos produto
 
 ## 3. Viabilidade de Cronograma
 
-### 3.1. Visão Geral
+### 3.1 Visão Geral
 
 O projeto consiste no desenvolvimento de um sistema de gerenciamento de estoque utilizando as tecnologias mencionadas e será dividido em dois grandes entregáveis:
 
@@ -88,7 +88,7 @@ O projeto consiste no desenvolvimento de um sistema de gerenciamento de estoque 
 | **Produto Final** | 31/05/2027 | Disponibilizar o sistema completo, testado, documentado e pronto para utilização |
 
 ---
-### 3.2. Cronograma Geral
+### 3.2 Cronograma Geral
 
 | Período | Atividades / Entregáveis | Marco / Prazo |
 | :--- | :--- | :--- |
@@ -110,7 +110,7 @@ O projeto consiste no desenvolvimento de um sistema de gerenciamento de estoque 
 
 ---
 
-## 4.1. Custos do Escritório
+## 4.1 Custos do Escritório
 
 | Item | Custo Mensal | Custo Anual |
 |---|---:|---:|
@@ -125,7 +125,7 @@ O projeto consiste no desenvolvimento de um sistema de gerenciamento de estoque 
 
 ---
 
-## 4.2. Investimento Inicial — Hardware e Mobiliário
+## 4.2 Investimento Inicial — Hardware e Mobiliário
 
 | Item | Quantidade | Custo |
 |---|---:|---:|
@@ -142,7 +142,7 @@ O projeto consiste no desenvolvimento de um sistema de gerenciamento de estoque 
 
 ---
 
-## 4.3. Salários dos Programadores
+## 4.3 Salários dos Programadores
 
 Os valores abaixo são **por funcionário** e já incluem refeição e transporte.
 
@@ -154,7 +154,7 @@ Os valores abaixo são **por funcionário** e já incluem refeição e transport
 
 ---
 
-## 4.4. Exemplo de Equipe — 5 Desenvolvedores
+## 4.4 Exemplo de Equipe — 5 Desenvolvedores
 
 Considerando:
 - 3 Programadores Júnior
@@ -172,7 +172,7 @@ Considerando:
 
 ---
 
-## 4.5. Impostos — Estado de SP
+## 4.5 Impostos — Estado de SP
 
 Empresas de desenvolvimento de software prestam **serviço**, não vendem mercadoria — por isso não incide ICMS (imposto estadual), e sim ISS (municipal), unificado dentro do Simples Nacional. Assumindo enquadramento no **Simples Nacional – Anexo III** (típico para empresas de TI, já que a folha de pagamento é ≥28% da receita bruta), e considerando um faturamento anual hipotético próximo ao custo operacional (~R$ 700.000, para cobrir os custos e permitir uma margem mínima):
 
@@ -181,7 +181,7 @@ Empresas de desenvolvimento de software prestam **serviço**, não vendem mercad
 
 ---
 
-## 4.6. Encargos Trabalhistas
+## 4.6 Encargos Trabalhistas
 
 Calculado sobre a folha salarial de R$ 384.000/ano.
 
@@ -197,7 +197,7 @@ Calculado sobre a folha salarial de R$ 384.000/ano.
 
 ---
 
-## 4.7. Benefícios Adicionais
+## 4.7 Benefícios Adicionais
 
 Vale-refeição e transporte já inclusos nos salários. Aqui: plano de saúde, odontológico e seguro de vida.
 
@@ -210,7 +210,7 @@ Vale-refeição e transporte já inclusos nos salários. Aqui: plano de saúde, 
 
 ---
 
-## 4.8. Manutenção de Equipamentos
+## 4.8 Manutenção de Equipamentos
 
 | Item | Base | % | Anual |
 |---|---:|---:|---:|
@@ -220,7 +220,7 @@ Vale-refeição e transporte já inclusos nos salários. Aqui: plano de saúde, 
 
 ---
 
-## 4.9. Softwares e Licenças
+## 4.9 Softwares e Licenças
 
 | Item | Mensal | Anual |
 |---|---:|---:|
@@ -233,31 +233,31 @@ Vale-refeição e transporte já inclusos nos salários. Aqui: plano de saúde, 
 
 ---
 
-## 4.10. Serviços de Contabilidade
+## 4.10 Serviços de Contabilidade
 
 R$ 600/mês → **R$ 7.200,00/ano**
 
 ---
 
-## 4.11. Seguros
+## 4.11 Seguros
 
 Seguro empresarial (incêndio, roubo, responsabilidade civil): R$ 200/mês → **R$ 2.400,00/ano**
 
 ---
 
-## 4.12. Materiais de Escritório
+## 4.12 Materiais de Escritório
 
 Papel, canetas, cartuchos, etc.: R$ 150/mês → **R$ 1.800,00/ano**
 
 ---
 
-## 4.13. Outros Custos Administrativos
+## 4.13 Outros Custos Administrativos
 
 Correios, taxas bancárias, despesas diversas: R$ 200/mês → **R$ 2.400,00/ano**
 
 ---
 
-## 4.14. Custo Operacional Total
+## 4.14 Custo Operacional Total
 
 | Categoria | Mensal | Anual |
 |---|---:|---:|
@@ -276,7 +276,7 @@ Correios, taxas bancárias, despesas diversas: R$ 200/mês → **R$ 2.400,00/ano
 
 ---
 
-## 4.15. Custo Total do Primeiro Ano
+## 4.15 Custo Total do Primeiro Ano
 
 Além dos custos operacionais, existe o investimento inicial em hardware e mobiliário.
 
@@ -288,7 +288,7 @@ Além dos custos operacionais, existe o investimento inicial em hardware e mobil
 
 ---
 
-## 4.16. Resumo
+## 4.16 Resumo
 
 | Descrição | Valor |
 |---|---:|
