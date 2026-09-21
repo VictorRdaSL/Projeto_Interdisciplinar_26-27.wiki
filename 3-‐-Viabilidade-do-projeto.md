@@ -102,7 +102,7 @@ O projeto consiste no desenvolvimento de um sistema de gerenciamento de estoque 
 | **ABR/2027** | • Integração dos módulos<br>• Testes completos<br>• Testes de segurança<br>• Correções | — |
 | **MAI/2027** | • Testes finais<br>• Homologação<br>• Documentação<br>• Deploy | 🚀 **PRODUTO FINAL:** `31/05/2027` |
 ---
-# 4. Viabilidade Econômica (qual o custo para ser desenvolvido)
+## 4. Viabilidade Econômica (qual o custo para ser desenvolvido)
 
 ## Estimativa de Custos - Escritório de Desenvolvimento
 
