@@ -1,4 +1,4 @@
-## 🗃️ Estrutura Atual do Banco de Dados
+## 🗃️ Estrutura Inicial do Banco de Dados
 
 O banco `sistema_estoque` é composto por 5 tabelas:
 
