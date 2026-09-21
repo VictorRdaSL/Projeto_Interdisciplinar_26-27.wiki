@@ -6,12 +6,12 @@ O banco `sistema_estoque` é composto por 5 tabelas:
 PRODUTOS                    USUARIOS
     │                           │
    1:N                        1:N ──────────┐
-    │                           │            │
-ENTRADAS_ESTOQUE ──────────────┘            │
-    │                                        │
+    │                           │           │
+ENTRADAS_ESTOQUE ───────────────┘           │
+    │                                       │
 PRODUTOS ──1:N── SAIDAS_ESTOQUE ────────────┤
-                                              │
-                              LOG_ALTERACOES ─┘
+                                            │
+                            LOG_ALTERACOES ─┘
 ```
 
 ### Produtos
