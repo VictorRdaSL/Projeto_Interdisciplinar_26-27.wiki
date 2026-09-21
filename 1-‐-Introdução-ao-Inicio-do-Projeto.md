@@ -16,7 +16,6 @@ Tecnologia | Utilização
 -- | --
 HTML5 | Estrutura das páginas
 CSS3 | Estilização da interface
-Tailwind CSS | Desenvolvimento e padronização da interface
 PHP | Desenvolvimento do back-end
 MySQL | Banco de dados relacional
 SQL | Manipulação e consulta dos dados
