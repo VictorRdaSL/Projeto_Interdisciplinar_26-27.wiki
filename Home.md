@@ -1,10 +1,25 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>📦 Sistema de Controle de Estoque</h1>
-<p>O <strong>Sistema de Controle de Estoque</strong> é um projeto desenvolvido para auxiliar pequenos negócios no gerenciamento de produtos, categorias e movimentações de estoque.</p>
-<p>A proposta é oferecer uma solução simples, organizada e intuitiva para facilitar o controle das informações e reduzir erros no gerenciamento manual.</p><hr>
+# 📚 WareSys — Controle Editorial
 
-<h2>🎯 Objetivo</h2><p>Desenvolver um sistema web capaz de:</p><ul><li><p>Cadastrar e organizar produtos;</p></li><li><p>Classificar produtos por categorias;</p></li><li><p>Controlar a quantidade disponível em estoque;</p></li><li><p>Definir estoque mínimo;</p></li><li><p>Registrar entradas e saídas de produtos;</p></li><li><p>Identificar a localização dos produtos;</p></li><li><p>Facilitar a consulta das informações.</p></li></ul><hr>
+O **WareSys — Controle Editorial** é um sistema web desenvolvido para auxiliar editoras no acompanhamento da produção de livros, desde o orçamento até o depósito legal na Biblioteca Nacional.
+
+A proposta é oferecer uma solução simples, organizada e intuitiva que mostre em que etapa cada livro está e com quem ele se encontra, reduzindo atrasos, retrabalho e a perda de livros durante o processo.
+
+---
+
+## 🎯 Objetivo
+
+Desenvolver um sistema web capaz de:
+
+- Cadastrar livros e seus contribuidores (autores, organizadores e ilustradores);
+- Acompanhar cada livro pelas etapas do fluxo de publicação;
+- Identificar o responsável atual por cada livro (mesa);
+- Registrar o histórico completo de movimentações entre etapas e responsáveis;
+- Localizar livros extraviados por meio do registro de resgate;
+- Alertar sobre livros parados há muito tempo na mesma etapa;
+- Gerar relatórios que ajudem a identificar gargalos no processo;
+- Facilitar a consulta das informações por título, pessoa ou ISBN.
+
+---
 
 
 <h2>👨‍💻 Desenvolvimento</h2>
