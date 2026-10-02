@@ -84,7 +84,7 @@ O projeto consiste no desenvolvimento de um sistema de gerenciamento de estoque 
 
 | Entregável | Data prevista | Objetivo |
 |---|---|---|
-| **MVP** | 15/11/2026 | Disponibilizar uma versão funcional com as principais operações de estoque |
+| **MVP** | 15/11/2026 | Disponibilizar uma versão funcional com as principais operações editoriais |
 | **Produto Final** | 31/05/2027 | Disponibilizar o sistema completo, testado, documentado e pronto para utilização |
 
 ---
