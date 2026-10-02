@@ -54,7 +54,7 @@
 <li><strong>SpringerLink</strong></li>
 </ul>
 <h4>Google Scholar</h4>
-<p><strong>Resultados:</strong> <em>a preencher</em></p>
+<p><strong>Resultados:</strong> <em>17.300</em></p>
 <pre><code class="language-text">("gestão editorial" OR "produção editorial" OR "fluxo editorial")
 AND (sistema OR "sistema web" OR "aplicação web")
 </code></pre>
