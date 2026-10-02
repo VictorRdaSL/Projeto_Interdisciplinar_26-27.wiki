@@ -53,13 +53,11 @@
 <li><strong>SpringerLink</strong></li>
 </ul>
 <h4>Google Scholar</h4>
-<p><strong>Resultados:</strong> <em>17.300</em></p>
-<pre><code class="language-text">("gestão editorial" OR "produção editorial" OR "fluxo editorial")
-AND (sistema OR "sistema web" OR "aplicação web")
+<p><strong>Resultados:</strong> <em>7.070</em></p>
+<pre><code class="language-text">("gestão editorial" OR "produção editorial" OR "fluxo editorial") ("sistema web" OR "aplicação web" OR "sistema de gestão" OR "sistema de informação" OR software)
 </code></pre>
-<p><strong>Resultados do rastreamento de documentos e processos (2025 e 2026):</strong> <em>3.360</em></p>
-<pre><code class="language-text">("rastreamento de documentos" OR "tramitação de documentos" OR "tramitação de processos")
-AND ("sistema web" OR "aplicação web")
+<p><strong>Resultados do rastreamento de documentos e processos (2025 e 2026):</strong> <em>818</em></p>
+<pre><code class="language-text">("gestão editorial" OR "produção editorial" OR "fluxo editorial") ("sistema web" OR "aplicação web" OR "sistema de gestão" OR "sistema de informação" OR software)
 AND (2025 OR 2026)
 </code></pre>
 <h4>IEEE Xplore</h4>
@@ -84,7 +82,7 @@ AND ("web-based" OR "web application")
 </code></pre>
 
 <blockquote>
-<p>BUSCAS FEITAS ENTRE 02/10/2026 E 04/10/2026, TOTALIZANDO 20.888 RESULTADOS </p>
+<p>BUSCAS FEITAS ENTRE 02/10/2026 E 04/10/2026, TOTALIZANDO 7.298 RESULTADOS </p>
 </blockquote>
 <hr>
 <h3>3. Critérios de Inclusão</h3>
@@ -99,7 +97,7 @@ AND ("web-based" OR "web application")
 <li>Artigos completos disponíveis para leitura.</li>
 </ul>
 <blockquote>
-<p><strong>Quantidade de artigos após aplicação dos critérios:</strong> 3.391</p>
+<p><strong>Quantidade de artigos após aplicação dos critérios:</strong> 909</p>
 </blockquote>
 <hr>
 <h3>4. Critérios de Exclusão</h3>
@@ -113,7 +111,7 @@ AND ("web-based" OR "web application")
 <li>Artigos sem acesso ao conteúdo completo.</li>
 </ul>
 <blockquote>
-<p><strong>Quantidade de artigos excluídos:</strong> a definir.</p>
+<p><strong>Quantidade de artigos excluídos:</strong> 3 + (a definir).</p>
 </blockquote>
 <hr>
 <h3>5. Questões de Qualidade e Ranking dos Artigos</h3>
