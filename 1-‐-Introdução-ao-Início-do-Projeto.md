@@ -47,7 +47,6 @@
 <p>As principais bases utilizadas para a pesquisa foram:</p>
 <ul>
 <li><strong>Google Scholar</strong></li>
-<li><strong>Journal of Digital Applications</strong></li>
 <li><strong>IEEE Xplore</strong></li>
 <li><strong>ACM Digital Library</strong></li>
 <li><strong>ScienceDirect</strong></li>
@@ -83,10 +82,7 @@ AND ("web application" OR "web-based system")
 <pre><code class="language-text">("publishing workflow" OR "editorial management system" OR "document tracking system")
 AND ("web-based" OR "web application")
 </code></pre>
-<h4>Journal of Digital Applications</h4>
-<p><strong>Resultados:</strong> <em>a preencher</em></p>
-<p>Busca manual no arquivo da revista pelos termos <em>document tracking</em>, <em>workflow</em> e <em>management system</em>.</p>
-<p><a href="https://www.journal.msti-indonesia.com/index.php/jda/issue/archive">Journal of Digital Applications — Archive</a></p>
+
 <blockquote>
 <p>Os números de resultados devem ser registrados no momento em que cada busca for executada, com a data da consulta, pois as bases são atualizadas continuamente.</p>
 </blockquote>
