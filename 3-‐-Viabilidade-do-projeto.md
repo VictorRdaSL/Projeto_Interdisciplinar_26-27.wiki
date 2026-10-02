@@ -93,11 +93,11 @@ O projeto consiste no desenvolvimento de um sistema de gerenciamento de estoque 
 | Período | Atividades / Entregáveis | Marco / Prazo |
 | :--- | :--- | :--- |
 | **SET/2026** | • Levantamento de requisitos<br>• Definição do escopo<br>• Modelagem inicial | **Feito:** `13/09/2026` |
-| **OUT/2026** | • Banco de dados<br>• Interface<br>• Autenticação<br>• Cadastro de produtos<br>• Movimentação de estoque | **Feito:** `19/09/2026` |
+| **OUT/2026** | • Banco de dados<br>• Interface<br><br>• Histórico de movimentações<br>• Cadastro de livros<br>• Fluxos de movimentações | Até `30/10/2026` |
 | **NOV/2026** | • Ajuste de UI<br>• Finalização do MVP<br>• Testes<br>• Correções | 🚩 **MVP:** `15/11/2026` |
 | **DEZ/2026** | • Avaliação do MVP<br>• Correções<br>• Melhorias de interface<br>• Planejamento da versão final | — |
 | **JAN/2027** | • Novos módulos<br>• Relatórios<br>• Controle de usuários<br>• Melhorias no banco de dados | — |
-| **FEV/2027** | • Regras de negócio<br>• Fluxos de entrada e saída<br>• Alertas<br>• Histórico de movimentações | — |
+| **FEV/2027** | • Regras de negócio<br>• Alertas<br>• Ajustes | — |
 | **MAR/2027** | • Relatórios avançados<br>• Dashboard<br>• Filtros e pesquisas<br>• Melhorias de segurança | — |
 | **ABR/2027** | • Integração dos módulos<br>• Testes completos<br>• Testes de segurança<br>• Correções | — |
 | **MAI/2027** | • Testes finais<br>• Homologação<br>• Documentação<br>• Deploy | 🚀 **PRODUTO FINAL:** `31/05/2027` |
