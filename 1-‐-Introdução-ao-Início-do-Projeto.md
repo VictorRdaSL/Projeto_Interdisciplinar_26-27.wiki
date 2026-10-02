@@ -117,7 +117,18 @@ AND ("web-based" OR "web application")
 <h3>5. Questões de Qualidade e Ranking dos Artigos</h3>
 <p>Nesta etapa, os artigos selecionados serão avaliados considerando sua relevância para o desenvolvimento do projeto e sua contribuição para responder às questões propostas pela RSL.</p>
 <h4>Artigos analisados</h4>
-<p><em>A preencher após a seleção dos artigos.</em></p>
+<ul>
+<li>1 - ;</li>
+<li>2 - ;</li>
+<li>3 - ;</li>
+<li>4 - ;</li>
+<li>5 - ;</li>
+<li>6 - ;</li>
+<li>7 - ;</li>
+<li>8 - ;</li>
+<li>9 - ;</li>
+<li>10 - ;</li>
+</ul>
 <hr>
 <h3>6. Resumo dos Artigos</h3>
 <p><em>A preencher após a seleção e a revisão dos artigos.</em></p>
