@@ -117,18 +117,16 @@ AND ("web-based" OR "web application")
 <h3>5. Questões de Qualidade e Ranking dos Artigos</h3>
 <p>Nesta etapa, os artigos selecionados serão avaliados considerando sua relevância para o desenvolvimento do projeto e sua contribuição para responder às questões propostas pela RSL.</p>
 <h4>Artigos analisados</h4>
-<ul>
-1.[Developing Dynamic Web Applications with PHP and MySQL](https://ijiest.in/admin1/upload/02%20Deepak%20Bansal%2001199.pdf)<br>
-<li>2 - </li>
-<li>3 - </li>
-<li>4 - </li>
-<li>5 - </li>
-<li>6 - </li>
-<li>7 - </li>
-<li>8 - </li>
-<li>9 - </li>
-<li>10 - </li>
-</ul>
+1. [Developing Dynamic Web Applications with PHP and MySQL](https://ijiest.in/admin1/upload/02%20Deepak%20Bansal%2001199.pdf)
+2. [TITULO](LINK)
+3. [TITULO](LINK)
+4. [TITULO](LINK)
+5. [TITULO](LINK)
+6. [TITULO](LINK)
+7. [TITULO](LINK)
+8. [TITULO](LINK)
+9. [TITULO](LINK)
+10. [TITULO](LINK)
 <hr>
 <h3>6. Resumo dos Artigos</h3>
 <p><em>A preencher após a seleção e a revisão dos artigos.</em></p>
