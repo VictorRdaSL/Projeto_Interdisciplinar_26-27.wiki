@@ -64,7 +64,7 @@ AND ("sistema web" OR "aplicação web")
 AND (2025 OR 2026)
 </code></pre>
 <h4>IEEE Xplore</h4>
-<p><strong>Resultados:</strong> <em>a preencher</em></p>
+<p><strong>Resultados:</strong> <em>104</em></p>
 <pre><code class="language-text">("editorial workflow" OR "publishing workflow" OR "document tracking system" OR "workflow management system")
 AND ("web-based" OR "web application" OR "web system")
 </code></pre>
