@@ -84,7 +84,7 @@ AND ("web-based" OR "web application")
 </code></pre>
 
 <blockquote>
-<p>Os números de resultados devem ser registrados no momento em que cada busca for executada, com a data da consulta, pois as bases são atualizadas continuamente.</p>
+<p>BUSCAS FEITAS ENTRE 02/10/2026 E 04/10/2026</p>
 </blockquote>
 <hr>
 <h3>3. Critérios de Inclusão</h3>
