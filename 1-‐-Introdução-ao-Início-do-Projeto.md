@@ -118,7 +118,7 @@ AND ("web-based" OR "web application")
 <p>Nesta etapa, os artigos selecionados serão avaliados considerando sua relevância para o desenvolvimento do projeto e sua contribuição para responder às questões propostas pela RSL.</p>
 <h4>Artigos analisados</h4>
 <ul>
-<li>1 - [Developing Dynamic Web Applications with PHP and MySQL](https://ijiest.in/admin1/upload/02%20Deepak%20Bansal%2001199.pdf)</li>
+<li>1. [Developing Dynamic Web Applications with PHP and MySQL](https://ijiest.in/admin1/upload/02%20Deepak%20Bansal%2001199.pdf)</li>
 <li>2 - </li>
 <li>3 - </li>
 <li>4 - </li>
