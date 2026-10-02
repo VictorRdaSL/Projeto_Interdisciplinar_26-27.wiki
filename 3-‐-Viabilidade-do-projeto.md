@@ -1,4 +1,4 @@
-# Estudo de Viabilidade — Sistema de Estoque
+# Estudo de Viabilidade — Controle Editorial
 
 ## 1. Viabilidade Técnica
 
