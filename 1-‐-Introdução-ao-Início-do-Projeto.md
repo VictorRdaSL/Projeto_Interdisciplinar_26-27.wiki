@@ -79,7 +79,7 @@ AND ("web-based" OR "web application")
 AND ("web application" OR "web-based system")
 </code></pre>
 <h4>SpringerLink</h4>
-<p><strong>Resultados:</strong> <em>a preencher</em></p>
+<p><strong>Resultados:</strong> <em>63</em></p>
 <pre><code class="language-text">("publishing workflow" OR "editorial management system" OR "document tracking system")
 AND ("web-based" OR "web application")
 </code></pre>
