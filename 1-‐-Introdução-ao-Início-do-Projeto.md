@@ -119,8 +119,8 @@ AND ("web-based" OR "web application")
 <h4>Artigos analisados</h4>
 <ol>
   <li><a href="https://ijiest.in/admin1/upload/02%20Deepak%20Bansal%2001199.pdf">Developing Dynamic Web Applications with PHP and MySQL</a></li>
-  <li><a href="LINK">TITULO</a></li>
-  <li><a href="LINK">TITULO</a></li>
+  <li><a href="https://revistas.uniube.br/index.php/retii/article/download/1751/1732">DESENVOLVIMENTO DE SOFTWARE PARA GESTÃO DE DOCUMENTOS LICITATÓRIOS</a></li>
+  <li><a href="https://periodicos.ufsm.br/gutenberg/article/download/70545/61391/382907">Cenário tecnológico das editoras universitárias brasileiras</a></li>
   <li><a href="LINK">TITULO</a></li>
   <li><a href="LINK">TITULO</a></li>
   <li><a href="LINK">TITULO</a></li>
