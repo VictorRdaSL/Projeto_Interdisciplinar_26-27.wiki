@@ -84,7 +84,7 @@ AND ("web-based" OR "web application")
 </code></pre>
 
 <blockquote>
-<p>BUSCAS FEITAS ENTRE 02/10/2026 E 04/10/2026</p>
+<p>BUSCAS FEITAS ENTRE 02/10/2026 E 04/10/2026, TOTALIZANDO 20.888 RESULTADOS </p>
 </blockquote>
 <hr>
 <h3>3. Critérios de Inclusão</h3>
