@@ -99,7 +99,7 @@ AND ("web-based" OR "web application")
 <li>Artigos completos disponíveis para leitura.</li>
 </ul>
 <blockquote>
-<p><strong>Quantidade de artigos após aplicação dos critérios:</strong> a definir.</p>
+<p><strong>Quantidade de artigos após aplicação dos critérios:</strong> 3.391</p>
 </blockquote>
 <hr>
 <h3>4. Critérios de Exclusão</h3>
