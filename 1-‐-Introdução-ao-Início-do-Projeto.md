@@ -58,12 +58,7 @@
 <pre><code class="language-text">("gestão editorial" OR "produção editorial" OR "fluxo editorial")
 AND (sistema OR "sistema web" OR "aplicação web")
 </code></pre>
-<p><strong>Resultados — considerando 2025 e 2026:</strong> <em>a preencher</em></p>
-<pre><code class="language-text">("gestão editorial" OR "produção editorial" OR "fluxo editorial")
-AND (sistema OR "sistema web" OR "aplicação web")
-AND (2025 OR 2026)
-</code></pre>
-<p><strong>Resultados — rastreamento de documentos e processos (2025 e 2026):</strong> <em>a preencher</em></p>
+<p><strong>Resultados — rastreamento de documentos e processos (2025 e 2026):</strong> <em>3.360</em></p>
 <pre><code class="language-text">("rastreamento de documentos" OR "tramitação de documentos" OR "tramitação de processos")
 AND ("sistema web" OR "aplicação web")
 AND (2025 OR 2026)
