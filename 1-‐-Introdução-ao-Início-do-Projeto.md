@@ -74,7 +74,7 @@ AND ("web-based" OR "web application" OR "web system")
 AND ("web-based" OR "web application")
 </code></pre>
 <h4>ScienceDirect</h4>
-<p><strong>Resultados:</strong> <em>a preencher</em></p>
+<p><strong>Resultados:</strong> <em>14</em></p>
 <pre><code class="language-text">("editorial workflow" OR "book production" OR "document tracking system")
 AND ("web application" OR "web-based system")
 </code></pre>
