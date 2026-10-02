@@ -69,7 +69,7 @@ AND (2025 OR 2026)
 AND ("web-based" OR "web application" OR "web system")
 </code></pre>
 <h4>ACM Digital Library</h4>
-<p><strong>Resultados:</strong> <em>a preencher</em></p>
+<p><strong>Resultados:</strong> <em>47</em></p>
 <pre><code class="language-text">("editorial management" OR "publishing workflow" OR "document tracking")
 AND ("web-based" OR "web application")
 </code></pre>
