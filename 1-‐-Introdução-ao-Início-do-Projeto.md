@@ -123,7 +123,7 @@ AND ("web-based" OR "web application")
   <li><a href="https://periodicos.ufsm.br/gutenberg/article/download/70545/61391/382907">Cenário tecnológico das editoras universitárias brasileiras</a></li>
   <li><a href="https://revistageo.com.br/revgeo/pt_BR/article/view/2927">APLICAÇÃO DE SISTEMAS DE INFORMAÇÃO NA GESTÃO DE MICRO E PEQUENAS EMPRESAS</a></li>
   <li><a href="https://ojs.revistacontemporanea.com/ojs/index.php/home/article/download/7906/5546/22686">A IMPORTÂNCIA DA INSERÇÃO DE SISTEMAS DE INFORMAÇÃO PARA A GESTÃO DO CONHECIMENTO E TOMADA DE DECISÃO EM MICROEMPRESAS</a></li>
-  <li><a href="LINK">TITULO</a></li>
+  <li><a href="https://ijere.iaescore.com/index.php/IJERE/article/download/20418/12952">Accreditation document tracking system using Scrum approach</a></li>
   <li><a href="LINK">TITULO</a></li>
   <li><a href="LINK">TITULO</a></li>
   <li><a href="LINK">TITULO</a></li>
