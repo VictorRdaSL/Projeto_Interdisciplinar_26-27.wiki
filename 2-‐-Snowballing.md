@@ -22,5 +22,5 @@ their work done." [Artigo mencionado](https://researchportal.scu.edu.au/esploro/
 
 ***
 ## Artigos analisados - Forward Snowballing
-**1º Forward Snowballing - Usou o [Artigo 5](https://revistas.cesmac.edu.br/administracao/article/view/523) como estudo dos 10 analisados:** " "[Artigo que mencionou](https://ojs.revistacontemporanea.com/ojs/index.php/home/article/download/7906/5546/22686)
+**1º Forward Snowballing - Usou o [Artigo 5](https://revistas.cesmac.edu.br/administracao/article/view/523) como estudo dos 10 analisados:** "Este artigo analisa a importância da inserção de sistemas de informação (SI) na gestão do conhecimento e na tomada de decisão em microempresas. Através de uma revisão de literatura, o estudo identifica as vantagens e os desafios enfrentados por essas organizações ao implementar SI, destacando seu papel estratégico na otimização de processos, melhoria da comunicação interna, organização de dados e apoio à inovação."[Artigo que mencionou](https://ojs.revistacontemporanea.com/ojs/index.php/home/article/download/7906/5546/22686)
 
