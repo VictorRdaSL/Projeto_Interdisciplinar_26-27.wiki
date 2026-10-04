@@ -124,7 +124,7 @@ AND ("web-based" OR "web application")
   <li><a href="https://revistageo.com.br/revgeo/pt_BR/article/view/2927">APLICAÇÃO DE SISTEMAS DE INFORMAÇÃO NA GESTÃO DE MICRO E PEQUENAS EMPRESAS</a></li>
   <li><a href="https://ojs.revistacontemporanea.com/ojs/index.php/home/article/download/7906/5546/22686">A IMPORTÂNCIA DA INSERÇÃO DE SISTEMAS DE INFORMAÇÃO PARA A GESTÃO DO CONHECIMENTO E TOMADA DE DECISÃO EM MICROEMPRESAS</a></li>
   <li><a href="https://ijere.iaescore.com/index.php/IJERE/article/download/20418/12952">Accreditation document tracking system using Scrum approach</a></li>
-  <li><a href="LINK">TITULO</a></li>
+  <li><a href="https://jisem-journal.com/index.php/journal/article/view/745/286">Web-Based Document Tracking System for Catanduanes State University with QR-Code Technology: In Alignment with Republic Act No. 11032</a></li>
   <li><a href="LINK">TITULO</a></li>
   <li><a href="LINK">TITULO</a></li>
   <li><a href="LINK">TITULO</a></li>
