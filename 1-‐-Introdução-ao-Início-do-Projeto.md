@@ -125,8 +125,8 @@ AND ("web-based" OR "web application")
   <li><a href="https://ojs.revistacontemporanea.com/ojs/index.php/home/article/download/7906/5546/22686">A IMPORTÂNCIA DA INSERÇÃO DE SISTEMAS DE INFORMAÇÃO PARA A GESTÃO DO CONHECIMENTO E TOMADA DE DECISÃO EM MICROEMPRESAS</a></li>
   <li><a href="https://ijere.iaescore.com/index.php/IJERE/article/download/20418/12952">Accreditation document tracking system using Scrum approach</a></li>
   <li><a href="https://jisem-journal.com/index.php/journal/article/view/745/286">Web-Based Document Tracking System for Catanduanes State University with QR-Code Technology: In Alignment with Republic Act No. 11032</a></li>
-  <li><a href="LINK">TITULO</a></li>
-  <li><a href="LINK">TITULO</a></li>
+  <li><a href="https://www.researchgate.net/profile/Jesse-Nery-Filho/publication/330970745_Desenvolvimento_de_Aplicativo_Web_para_Documentacao_e_Armazenamento_Eletronico_em_Um_Orgao_Publico/links/5c5de64692851c48a9c48000/Desenvolvimento-de-Aplicativo-Web-para-Documentacao-e-Armazenamento-Eletronico-em-Um-Orgao-Publico.pdf?_tp=eyJjb250ZXh0Ijp7ImZpcnN0UGFnZSI6InB1YmxpY2F0aW9uIiwicGFnZSI6InB1YmxpY2F0aW9uIn19">Desenvolvimento de Aplicativo Web para Documentação e Armazenamento Eletrônico em Um Órgão Público</a></li>
+  <li><a href="https://ijerst.org/index.php/ijerst/article/view/3297/2995">Prime Pulse: An Enterprise Role-Based News Content Management Systemfor Scalable Editorial Governance and Big Data Integration</a></li>
   <li><a href="LINK">TITULO</a></li>
 </ol>
 
