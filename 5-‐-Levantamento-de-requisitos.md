@@ -187,21 +187,3 @@ pie showData
 ### Gráficos do questionário
 
 `NO AGUARDO` (o questionário ainda será aplicado)
-
-### Leis e regras que afetam o produto
-
-| Lei ou regra | O que determina | Efeito | Impacto no sistema |
-|---|---|---|---|
-| Lei nº 10.753/2003 (Lei do Livro), art. 6º | ISBN e ficha catalográfica são obrigatórios na editoração do livro | Auxilia | Justifica a etapa de catalogação e os campos de ISBN e ficha no cadastro do livro |
-| Lei nº 10.994/2004 (Depósito Legal) | Envio de no mínimo um exemplar à Biblioteca Nacional em até 30 dias após a publicação, com multa em caso de descumprimento | Auxilia | Justifica a etapa de Depósito legal, com prazo e alerta de vencimento |
-| Lei nº 9.610/1998 (Direitos Autorais) | Regula o contrato de edição e obriga o editor a prestar contas ao autor e a informá-lo sobre o estado da edição | Auxilia e exige cuidado | Justifica a etapa de Contrato e o histórico por livro; os originais inéditos são obras protegidas, então o acesso precisa ser restrito por papel |
-| Lei nº 13.709/2018 (LGPD) | Regras para o tratamento de dados pessoais (autores, ilustradores, usuários do sistema) | Exige adequação | Controle de acesso por papel, log de alterações e coleta apenas dos dados necessários |
-| Resolução CD/ANPD nº 2/2022 | Simplifica obrigações da LGPD para agentes de tratamento de pequeno porte | Auxilia | Reduz o custo de adequação para editoras pequenas, público do sistema |
-| Lei nº 9.609/1998 (Lei do Software) | Protege o programa de computador e prevê o contrato de licença de uso | Auxilia | Protege o sistema como produto e define a forma de fornecê-lo à editora |
-
-**Referências**
-
-- [Depósito Legal — Fundação Biblioteca Nacional](https://www.gov.br/bn/pt-br/acesso-a-informacao-2/acoes-e-programas/atividades-da-bn/deposito-legal/deposito-legal)
-- [Catalogação — Portal de Serviços CBL](https://www.cblservicos.org.br/catalogacao/)
-- [Lei nº 9.610/1998 — Câmara dos Deputados](https://www2.camara.leg.br/legin/fed/lei/1998/lei-9610-19-fevereiro-1998-365399-normaatualizada-pl.pdf)
-- [Resolução CD/ANPD nº 2/2022 — ANPD](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022)
