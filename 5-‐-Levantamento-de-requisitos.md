@@ -26,125 +26,117 @@ As que mais demoram são as que dependem de outra pessoa, de fora da editora. En
 
 A ideia foi desenvolver um questionário e trabalhar em cima dele com ao menos 15 pessoas.
 
-**Tema:** Sistema de Gestão para Editoras de Pequeno Porte
+**Tema:** Uso de sistemas para acompanhar tarefas e trabalhos em etapas
 
-**Público-alvo:** editores e proprietários, gestores administrativos, revisores, preparadores, diagramadores, designers de capa e autores independentes.
+**Público-alvo:** alunos, professores e funcionários da faculdade que usam sistemas no dia a dia.
 
 ### Bloco 1: Perfil
 
-1. **Qual é o seu papel?**
-   - Editor/proprietário
-   - Gestor administrativo
-   - Revisor ou preparador
-   - Diagramador ou designer
-   - Autor independente
+1. **Qual é o seu vínculo com a faculdade?**
+   - Aluno de DSM
+   - Aluno de outro curso
+   - Professor ou funcionário
    - Outro
-2. **Quantas pessoas trabalham na editora (incluindo freelancers frequentes)?**
-   - 1 a 2
-   - 3 a 5
-   - 6 a 10
-   - 11 a 20
-   - Não atuo em editora
-3. **Quantos títulos a editora publica por ano?**
-   - 1 a 5
-   - 6 a 15
-   - 16 a 30
-   - Mais de 30
-   - Não sei
+2. **Com que frequência você usa sistemas ou aplicativos para organizar tarefas, estudos ou trabalho?**
+   - Todos os dias
+   - Algumas vezes por semana
+   - Raramente
+   - Nunca
 
 ### Bloco 2: Situação atual
 
-4. **Como você acompanha hoje o fluxo editorial (originais, revisão, diagramação, gráfica)?**
+3. **Como você acompanha hoje o andamento de um trabalho em grupo?** _(marque quantas quiser)_
    - Papel
    - Planilhas
-   - WhatsApp e e-mail
-   - Trello ou similar
-   - Sistema próprio ou ERP
+   - WhatsApp
+   - Google Drive ou Docs
+   - Trello, Notion ou similar
    - Não acompanho
-5. **Quais as maiores dificuldades na rotina da editora?** _(marque quantas quiser)_
-   - Atrasos de prazo
-   - Perda ou confusão de versões de arquivos
-   - Comunicação com autores e freelancers
-   - Controle de royalties
-   - Controle de estoque
-   - ISBN e ficha catalográfica
-   - Custos de produção
-   - Distribuição e vendas
-   - Retrabalho
-   - Outra
-6. **Com que frequência ocorre cada um dos problemas abaixo?** _(marque uma opção por linha)_
+   - Outro
+4. **Com que frequência ocorre cada um dos problemas abaixo?** _(marque uma opção por linha)_
 
    | Problema | Nunca | Raramente | Às vezes | Frequentemente | Sempre |
    |---|:---:|:---:|:---:|:---:|:---:|
-   | Atrasos de prazo | ( ) | ( ) | ( ) | ( ) | ( ) |
-   | Versões erradas de arquivos | ( ) | ( ) | ( ) | ( ) | ( ) |
-   | Erros no cálculo de royalties | ( ) | ( ) | ( ) | ( ) | ( ) |
+   | Não saber em que etapa o trabalho está | ( ) | ( ) | ( ) | ( ) | ( ) |
+   | Não saber quem é o responsável por cada parte | ( ) | ( ) | ( ) | ( ) | ( ) |
+   | Usar a versão errada de um arquivo | ( ) | ( ) | ( ) | ( ) | ( ) |
+   | Perder o prazo | ( ) | ( ) | ( ) | ( ) | ( ) |
+
+5. **Em média, quantas vezes um trabalho volta para correção antes de ficar pronto?**
+   - Nenhuma
+   - 1
+   - 2
+   - 3 ou mais
 
 ### Bloco 3: Requisitos funcionais
 
-7. **Classifique cada funcionalidade de um sistema de gestão editorial.** _(marque uma opção por linha)_
+6. **Classifique cada funcionalidade de um sistema de acompanhamento de trabalhos.** _(marque uma opção por linha)_
 
    | Funcionalidade | Essencial | Desejável | Não preciso |
    |---|:---:|:---:|:---:|
-   | Cadastro de obras com acompanhamento das etapas (originais, revisão, diagramação, capa, gráfica) | ( ) | ( ) | ( ) |
-   | Cadastro de autores e gestão de contratos de edição | ( ) | ( ) | ( ) |
-   | Cálculo e relatório de royalties | ( ) | ( ) | ( ) |
-   | Controle de estoque e de tiragens | ( ) | ( ) | ( ) |
-   | Controle de prazos e tarefas de revisores, diagramadores e ilustradores | ( ) | ( ) | ( ) |
+   | Ver em que etapa cada trabalho está | ( ) | ( ) | ( ) |
+   | Ver quem é o responsável por cada etapa | ( ) | ( ) | ( ) |
+   | Prazos com aviso de atraso | ( ) | ( ) | ( ) |
+   | Aviso quando um trabalho chega para mim | ( ) | ( ) | ( ) |
+   | Histórico de quem fez o quê e quando | ( ) | ( ) | ( ) |
+   | Campo de observações em cada trabalho | ( ) | ( ) | ( ) |
+   | Busca por nome | ( ) | ( ) | ( ) |
    | Armazenamento de arquivos com controle de versões | ( ) | ( ) | ( ) |
-   | Controle de ISBN e ficha catalográfica | ( ) | ( ) | ( ) |
-   | Orçamentos e custos de produção com gráficas | ( ) | ( ) | ( ) |
-   | Registro de vendas e relatórios financeiros | ( ) | ( ) | ( ) |
-   | Integração com loja virtual e marketplaces | ( ) | ( ) | ( ) |
-   | Painel de indicadores (títulos em produção, vendas, prazos) | ( ) | ( ) | ( ) |
-   | Portal do autor para acompanhar sua obra e seus royalties | ( ) | ( ) | ( ) |
+   | Painel com resumo do que está em andamento | ( ) | ( ) | ( ) |
+   | Relatórios que podem ser exportados | ( ) | ( ) | ( ) |
+   | Tema claro e escuro | ( ) | ( ) | ( ) |
 
 ### Bloco 4: Requisitos não funcionais
 
-8. **Como você prefere acessar o sistema?**
-   - Pela internet, sem instalar nada
+7. **Por onde você mais usaria um sistema desses?**
+   - Computador
+   - Celular
+   - Os dois igualmente
+8. **Como você prefere acessar?**
+   - Pelo navegador, sem instalar nada
    - Programa instalado no computador
    - Aplicativo de celular
    - Tanto faz
-9. **O que mais importa em um sistema para a editora?**
-   - Facilidade de uso
-   - Segurança dos originais e dos dados dos autores
-   - Integração com outras ferramentas
-   - Preço
-   - Suporte e atendimento
-10. **"Eu guardaria originais inéditos e dados pessoais de autores em um sistema online."**
+9. **O que mais faz você desistir de um sistema?** _(escolha até 2)_
+   - Lentidão
+   - Telas confusas
+   - Muitos cliques para fazer algo simples
+   - Erros e travamentos
+   - Não funcionar bem no celular
+   - Login complicado
+10. **O que mais importa em um sistema?** _(escolha até 2)_
+    - Facilidade de uso
+    - Rapidez
+    - Segurança dos dados
+    - Funcionar no celular
+    - Visual agradável
+    - Suporte
+11. **Quanto tempo você aceita gastar para aprender o básico de um sistema novo?**
+    - Quero usar sem explicação
+    - Até 15 minutos
+    - Até 1 hora
+    - Aceito fazer um treinamento
+12. **"Eu guardaria arquivos importantes e ainda não divulgados em um sistema online."**
     - _Escala de 1 a 5: 1 = discordo totalmente, 5 = concordo totalmente_
-11. **Com quais ferramentas o sistema precisaria se integrar?** _(marque quantas quiser)_
-    - Word
-    - Google Drive ou Dropbox
-    - InDesign
-    - Amazon KDP
-    - Loja virtual própria
-    - Marketplaces
-    - Sistema de nota fiscal
-    - Nenhuma
+13. **Como você prefere receber avisos do sistema?** _(marque quantas quiser)_
+    - Dentro do sistema
+    - E-mail
+    - WhatsApp
+    - Notificação no celular
+    - Não quero avisos
 
-### Bloco 5: Aceitação e valor
+### Bloco 5: Experiência com textos e livros
 
-> **Sobre o sistema:** imagine um sistema online em que a editora cadastra cada obra e acompanha em que etapa ela está (originais, revisão, diagramação, capa, gráfica), quem é o responsável e qual é o prazo, com o histórico de tudo o que foi feito.
+14. **Você já escreveu, revisou, diagramou ou publicou algum texto ou livro?**
+    - Sim, profissionalmente
+    - Sim, por conta própria
+    - Não
 
-12. **"Minha editora (ou a editora com que trabalho) usaria um sistema como o descrito acima."**
-    - _Escala de 1 a 5: 1 = discordo totalmente, 5 = concordo totalmente_
-13. **Quanto a editora estaria disposta a pagar por mês por esse sistema?**
-    - Nada, só usaria se fosse gratuito
-    - Até R$ 50
-    - De R$ 51 a R$ 150
-    - De R$ 151 a R$ 300
-    - Acima de R$ 300
-    - Não sei / não sou eu quem decide
-14. **Qual forma de pagamento a editora preferiria?**
-    - Mensalidade
-    - Pagamento único
-    - Tanto faz
+    _Se respondeu sim: em uma linha, qual foi a maior dificuldade do processo?_
 
 ### Bloco 6: Aberta
 
-15. **Que sugestão, funcionalidade ou dificuldade da rotina editorial você gostaria de ver resolvida pelo sistema?**
+15. **O que um sistema de acompanhamento de trabalhos precisaria ter para você usar no dia a dia?**
 
 ## Análise de Texto
 
