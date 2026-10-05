@@ -141,16 +141,7 @@ A ideia foi desenvolver um questionário e trabalhar em cima dele com ao menos 1
 15. **O que um sistema de acompanhamento de trabalhos precisaria ter para você usar no dia a dia?**
 
 ## Análise de Texto
-
-> Analise as respostas dos clientes e desenvolva gráficos sobre as respostas; procure leis e regras que auxiliem ou prejudiquem seu produto/serviço.
-
-`NO AGUARDO`
-
---------------------------------------------------
-
-## Análise de Texto
-
-> Analise as respostas dos clientes e desenvolva gráficos sobre as respostas; procure leis e regras que auxiliem ou prejudiquem seu produto/serviço.
+> Analise das respostas dos clientes e gráficos referentes as respostas, com o intuito de procurar leis e regras que auxiliem ou prejudiquem o produto/serviço.
 
 ### Análise das respostas da entrevista
 
