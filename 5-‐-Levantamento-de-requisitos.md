@@ -4,7 +4,25 @@
 
 > Desenvolva uma entrevista e entreviste ao menos 5 pessoas.
 
-`NO AGUARDO`
+Revise as respostas e analise se está dentro do contexto do documento
+
+1. Quando precisam encontrar um livro, o que vocês têm em mãos primeiro? Que relatórios usariam no dia a dia?
+
+No nosso dia a dia, a informação mais importante para localizar um livro é o título, porque normalmente é a primeira informação pela qual identificamos o projeto editorial. Entretanto, também podemos utilizar o nome de uma pessoa vinculada ao livro, como autor, organizador ou ilustrador, e o ISBN, principalmente depois que o livro chega à etapa de catalogação.
+
+2. Quando um livro passa de uma pessoa para outra na mesma etapa, como isso é combinado? Que informação o próximo responsável precisa receber?
+
+Quando o livro precisa passar para outra pessoa sem mudar de etapa, entendemos isso como uma troca de responsável ou de mesa. Por exemplo, o livro pode continuar na etapa de Revisão, mas deixar de estar com um revisor e passar para outro profissional.
+3. Ilustração, Aprovação da capa e Revisão podem ser puladas. Quem decide e com que frequência acontece? Faz diferença registrar o motivo?
+
+No fluxo definido para a editora, Ilustração, Aprovação da capa e Revisão são etapas opcionais. Isso significa que o livro pode seguir adiante sem passar por uma dessas etapas quando houver uma decisão de que ela não é necessária para aquele projeto.
+4. Como vocês acompanham o livro antes de o contrato ser fechado? Existem orçamentos que não viram contrato? O livro deveria ser cancelado ou ficar em outra situação?
+
+O fluxo começa justamente pelo Orçamento, que é a primeira etapa do processo editorial. Depois dele vem o Contrato. Portanto, o sistema precisa conseguir acompanhar um projeto mesmo antes de existir um contrato formalizado.
+
+5. Em quais etapas vocês sentem que os livros mais demoram? O que os relatórios de tempo por etapa deveriam mostrar?
+
+As que mais demoram são as que dependem de outra pessoa, de fora da editora. Envio de material é a primeira, porque o autor promete e atrasa, e às vezes o livro fica semanas esperando. Depois vêm Aprovação da capa e Leitura da cópia até aprovação, porque cada rodada depende de o autor ler e responder. Contrato também trava com frequência, por causa de ajustes e assinatura. A Revisão e a Diagramação demoram por causa da fila interna e do tamanho do livro. Impressão e Depósito legal demoram menos para nós, mas dependem da gráfica e do envio ao Rio.
 
 ## Questionário
 
