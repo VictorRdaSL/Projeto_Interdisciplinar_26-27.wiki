@@ -10,7 +10,7 @@
 
 A ideia foi desenvolver um questionário e trabalhar em cima dele com ao menos 15 pessoas.
 
-**Tema:** Sistema de Gestão para Editoras de Pequeno Porte
+****Tema:** Sistema de Gestão para Editoras de Pequeno Porte**
 
 **Público-alvo:** editores e proprietários, gestores administrativos, revisores, preparadores, diagramadores, designers de capa e autores independentes.
 
