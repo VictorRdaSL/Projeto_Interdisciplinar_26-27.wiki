@@ -4,8 +4,6 @@
 
 > Desenvolva uma entrevista e entreviste ao menos 5 pessoas.
 
-Revise as respostas e analise se está dentro do contexto do documento
-
 1. Quando precisam encontrar um livro, o que vocês têm em mãos primeiro? Que relatórios usariam no dia a dia?
 
 No nosso dia a dia, a informação mais importante para localizar um livro é o título, porque normalmente é a primeira informação pela qual identificamos o projeto editorial. Entretanto, também podemos utilizar o nome de uma pessoa vinculada ao livro, como autor, organizador ou ilustrador, e o ISBN, principalmente depois que o livro chega à etapa de catalogação.
