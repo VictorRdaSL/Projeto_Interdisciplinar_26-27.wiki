@@ -11,8 +11,6 @@
 | **O que não gostam** | Formulários longos; perder livro no meio do processo; ter que redigitar dados; telas confusas; ser culpado por um livro "perdido" | Descobrir tarde que um livro está parado; falta de histórico confiável; relatórios que exigem montar planilha à mão | Mudanças de regra que dependem de programador; falta de rastreabilidade de quem fez o quê |
 | **Onde frequentam** | Mesa de trabalho, e-mail, WhatsApp/telefone com autores e gráfica, planilhas e arquivos de texto, o próprio sistema no navegador | Os mesmos canais, mais reuniões internas de acompanhamento e contato com a gráfica e a diretoria | Navegador no módulo de Configurações; servidor local (XAMPP) |
 
-**Leitura estratégica:** com 5 pessoas que movimentam livros, a adoção depende de o registro ser mais rápido que o hábito atual (planilha, WhatsApp, memória). Se avançar uma etapa custar mais de poucos cliques, o histórico deixa de ser confiável.
-
 ## Cliente Externo
 
 | | Autor (quem paga ou co-edita) | Organizador / Ilustrador | Gráfica | Biblioteca Nacional (RJ) |
