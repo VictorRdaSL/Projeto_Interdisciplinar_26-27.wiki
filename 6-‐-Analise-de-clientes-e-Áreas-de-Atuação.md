@@ -20,9 +20,21 @@
 | **O que não gostam** | Livro "sumido"; demora sem explicação; ter de insistir para saber o status; trocar de interlocutor e repetir informações | Briefing que muda no meio; falta de retorno | Retrabalho depois da impressão; arquivo com erro; aprovação tardia | Exemplares ou dados incorretos |
 | **Onde frequentam** | E-mail, WhatsApp, telefone, redes sociais, eventos literários e feiras de livro | E-mail, WhatsApp, redes sociais e portfólios online | E-mail, WhatsApp, telefone, presencial | Canais institucionais e presencial no Rio de Janeiro |
 
-## Cliente Ativo
+## Clientes ativos
 
-## Cliente Inativo
+| Nível | Quem é | Critério |
+|---|---|---|
+| **Cliente do WareSys** | Editora | Usa o sistema no dia a dia para movimentar os livros |
+| **Cliente da editora** | Autores e organizadores | Tem livro em produção na editora ou publicou nos últimos 12 meses |
+| **Fornecedor da editora** | Gráfica e ilustradores | Tem serviço em andamento ou foi utilizado nos últimos 12 meses |
+
+## Clientes inativos
+
+| Nível | Quem é | Critério |
+|---|---|---|
+| **Cliente do WareSys** | Editora | Tem o sistema, mas parou de usar e voltou ao caderno, planilha e WhatsApp |
+| **Cliente da editora** | Autores e organizadores | Já publicou, não tem livro em produção e está há mais de 12 meses sem novo título |
+| **Fornecedor da editora** | Gráfica e ilustradores | Está cadastrado, mas sem serviço há mais de 12 meses |
 
 ## Cliente Satisfeito
 
