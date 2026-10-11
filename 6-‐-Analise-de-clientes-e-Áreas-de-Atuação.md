@@ -47,8 +47,9 @@
 # Área de Atuação
 
 ## Microrregião
-
-> Região inicial de implementação do PI.
+| Área de Atuação | Definição | Público | Objetivo/ações|
+|---|---|---|---|
+| **Implementação do PI** | Gestão de processos em etapas com rastreabilidade de responsável.| Editora cliente com cerca de 5 usuários. | Flexibilidade: etapas, papéis e dias limite editáveis pelo Admin. Histórico imutável, resgate e relatório de tempo por etapa servem a qualquer domínio.
 
 ## Macrorregião
 
