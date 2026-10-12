@@ -53,5 +53,10 @@
 
 ## Macrorregião
 
-> Expansão depois de consolidação na Microrregião: campanhas de marketing, criação de filiais, novos produtos/serviços, entre outros.
+| Área de Atuação | Público | Objetivo/ações|
+|---|---|---|
+| **Mais editoras** | Editoras pequenas e independentes da região.| Replicar o modelo atual, realizando as adaptações para cada cliente. |
+| **Negócios vizinhos** | Gráficas e estúdios de diagramação.| Utilizar o trabalho em etapas e manter a aprovação do cliente. |
+| **Outros setores com processo em etapas** | Agências de design e publicidade, produtoras audiovisuais, assistências técnicas, escritórios com processos e prazos. | Implantação com etapas pré-configuradas por segmento. |
+
 
