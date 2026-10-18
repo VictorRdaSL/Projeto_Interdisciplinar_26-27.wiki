@@ -11,8 +11,6 @@ O banco tem **10 tabelas**, organizadas em três grupos:
 ### Convenções adotadas
 
 - Nomes de tabelas no plural, em `snake_case` e sem acento.
-- Motor **InnoDB** e codificação **utf8mb4** (`utf8mb4_unicode_ci`).
-- Campos como `status`, `tipo`, `perfil` e `tema` são `VARCHAR` validados no PHP (sem `ENUM`, de propósito, para facilitar mudanças).
 - Datas em `DATETIME`, sempre preenchidas pelo PHP no fuso `America/Sao_Paulo`.
 - Todas as chaves estrangeiras usam `ON UPDATE CASCADE ON DELETE RESTRICT`: nenhum registro referenciado pode ser apagado.
 - O histórico de movimentações nunca é apagado nem sobrescrito.
