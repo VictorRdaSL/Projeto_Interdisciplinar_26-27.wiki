@@ -38,7 +38,37 @@
 
 ## Cliente Satisfeito
 
+> Quem é o cliente satisfeito e como percebemos isso?
+
+| Perfil | Como se manifesta | Sinais observáveis |
+|---|---|---|
+| **Usuário comum** | Sabe onde cada livro está sem perguntar a ninguém e não redigita dados | Usa a "Minha mesa" todo dia; deixou de lado planilhas e controles paralelos |
+| **Gerente** | Enxerga gargalos e livros parados a tempo de agir | Consulta os relatórios de tempo por etapa; raramente precisa fazer resgate de livro |
+| **Admin** | Ajusta etapas, papéis e usuários sem depender de programador | Poucos chamados de suporte; usa o log de auditoria para saber quem fez o quê |
+| **Autor** | Acompanha a etapa do livro sem precisar ligar e recebe prazos claros | Aprova capa e cópia teste no prazo; indica a editora para outros autores; publica novo título |
+| **Organizador / Ilustrador** | Sabe o que a editora espera e quando | Entrega no prazo; briefing não muda no meio; aceita novos trabalhos |
+| **Gráfica** | Recebe arquivo fechado e termo de impressão aprovado antes de rodar | Sem retrabalho; mantém parceria contínua com a editora |
+| **Biblioteca Nacional** | Recebe depósito legal correto, com ISBN e ficha catalográfica válidos | Sem devolução de exemplares ou pedidos de correção |
+
 ## Cliente Insatisfeito
+
+> Quem é o cliente insatisfeito e como percebemos isso?
+
+| Perfil | Como se manifesta | Sinais observáveis |
+|---|---|---|
+| **Usuário comum** | Perde livro no meio do processo, enfrenta formulários longos e telas confusas | Volta para planilha, WhatsApp e caderno; pergunta aos colegas onde está o livro |
+| **Gerente** | Descobre tarde que um livro está parado; não confia no histórico | Monta relatório à mão; cobra prazos por mensagem em vez de usar o sistema |
+| **Admin** | Precisa de programador para qualquer mudança de regra; não sabe quem fez o quê | Muitos chamados de suporte; pede mudanças em código com frequência |
+| **Autor** | Livro "sumido", demora sem explicação, precisa insistir para saber o status | Liga e manda mensagens repetidas; reclama nas redes sociais; não publica de novo |
+| **Organizador / Ilustrador** | Briefing que muda no meio e falta de retorno | Atrasa entregas; recusa novos trabalhos com a editora |
+| **Gráfica** | Arquivo com erro, aprovação tardia, retrabalho depois da impressão | Cobra custo extra; reduz prioridade da editora ou troca de cliente |
+| **Biblioteca Nacional** | Exemplares ou dados incorretos | Devolve o depósito legal ou pede correções |
+
+### Como medir a satisfação (opcional)
+
+- **Indicadores no sistema:** tempo médio por etapa, quantidade de livros parados, número de resgates e retrocessos.
+- **Contato direto:** perguntas rápidas ao fim de cada livro, como "Foi fácil acompanhar o andamento?".
+- **Churn:** editora que para de usar o sistema entra nos *Clientes inativos*, o que é o sinal mais forte de insatisfação.
 
 ## Retenção e Recuperação de Clientes
 
