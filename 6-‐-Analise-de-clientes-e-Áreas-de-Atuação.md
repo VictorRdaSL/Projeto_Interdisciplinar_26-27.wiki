@@ -38,7 +38,6 @@
 
 ## Cliente Satisfeito
 
-> Quem é o cliente satisfeito e como percebemos isso?
 
 | Perfil | Como se manifesta | Sinais observáveis |
 |---|---|---|
@@ -48,11 +47,9 @@
 | **Autor** | Acompanha a etapa do livro sem precisar ligar e recebe prazos claros | Aprova capa e cópia teste no prazo; indica a editora para outros autores; publica novo título |
 | **Organizador / Ilustrador** | Sabe o que a editora espera e quando | Entrega no prazo; briefing não muda no meio; aceita novos trabalhos |
 | **Gráfica** | Recebe arquivo fechado e termo de impressão aprovado antes de rodar | Sem retrabalho; mantém parceria contínua com a editora |
-| **Biblioteca Nacional** | Recebe depósito legal correto, com ISBN e ficha catalográfica válidos | Sem devolução de exemplares ou pedidos de correção |
 
 ## Cliente Insatisfeito
 
-> Quem é o cliente insatisfeito e como percebemos isso?
 
 | Perfil | Como se manifesta | Sinais observáveis |
 |---|---|---|
@@ -62,7 +59,6 @@
 | **Autor** | Livro "sumido", demora sem explicação, precisa insistir para saber o status | Liga e manda mensagens repetidas; reclama nas redes sociais; não publica de novo |
 | **Organizador / Ilustrador** | Briefing que muda no meio e falta de retorno | Atrasa entregas; recusa novos trabalhos com a editora |
 | **Gráfica** | Arquivo com erro, aprovação tardia, retrabalho depois da impressão | Cobra custo extra; reduz prioridade da editora ou troca de cliente |
-| **Biblioteca Nacional** | Exemplares ou dados incorretos | Devolve o depósito legal ou pede correções |
 
 ### Como medir a satisfação (opcional)
 
