@@ -68,68 +68,83 @@
 
 ## Retenção e Recuperação de Clientes
 
-> Informar formas de manter seus clientes, recuperar clientes perdidos, feedback, sugestões, promoções, entre outros.
-## Retenção e Recuperação de Clientes
+> Perspectiva do desenvolvedor: como manter a editora usando o WareSys e como trazê-la de volta caso ela abandone o sistema.
 
-> Foco: manter quem já usa e trazer de volta quem parou, nos três níveis de cliente do projeto (WareSys, editora e fornecedores).
+### Quem é o cliente
 
-### Ponto de partida: o que gera insatisfação
-
-O WareSys existe para resolver um problema: **livros que se perdem no processo**. Por isso, o que mais afasta cada público é:
-
-- **Editora (usuários):** voltar ao caderno, à planilha e ao WhatsApp porque o sistema é trabalhoso.
-- **Autores:** não saber em que etapa está o livro e precisar insistir para obter respostas.
-- **Gráfica e ilustradores:** retrabalho e falta de retorno.
-
----
-
-### 1. Retenção (manter quem está ativo)
-
-| Cliente | Como manter | Recurso do WareSys |
+| Nível | Quem é | Papel na retenção |
 | --- | --- | --- |
-| **Editora (usuário do sistema)** | Facilitar o uso diário para que o sistema vire hábito | "Minha mesa", ações simples (avançar, repetir, passar de mesa), linha do tempo do livro, tema claro/escuro |
-| **Editora (gerente)** | Mostrar valor com dados | Alerta de livro parado (padrão de 15 dias), relatório de tempo médio por etapa (gargalos) |
-| **Editora (admin)** | Dar autonomia, sem depender de programador | Etapas, papéis e prazos configuráveis; log de auditoria |
-| **Autor e organizador** | Transparência ativa, para o autor não precisar perguntar | Informar o status a cada mudança de etapa (ex.: "etapa 7 de 15") e avisar quando houver aprovações pendentes (capa, cópia teste) |
-| **Gráfica e ilustradores** | Clareza e prazos combinados | Termo de impressão e arquivo fechado registrados antes do envio |
+| **Cliente direto** | Editora (cerca de 5 usuários) | Paga e usa o sistema; é quem precisamos reter |
+| **Usuários indiretos** | Autores, organizadores, ilustradores, gráfica | Não usam o sistema, mas a satisfação deles com a editora depende dele |
 
-**Boas práticas:**
-- Manter o cadastro de contribuidores sempre atualizado, para facilitar o contato.
-- Fazer reuniões curtas de acompanhamento usando o Painel como base.
-- Reconhecer o papel de cada colaborador na obra (créditos corretos).
+**Risco principal de abandono:** a editora voltar ao caderno, à planilha e ao WhatsApp. Isso acontece quando o sistema dá mais trabalho do que o método antigo.
 
 ---
 
-### 2. Recuperação (trazer de volta quem parou)
+### 1. Retenção (manter a editora usando)
 
-Os critérios de inatividade são os definidos em *Clientes inativos*.
-
-| Cliente inativo | Sinal de alerta | Ação de recuperação |
+| Estratégia | Ação concreta | Resultado esperado |
 | --- | --- | --- |
-| **Editora que voltou à planilha** | Livros sem movimentação registrada | Perguntar o motivo, simplificar o fluxo que causou o abandono e oferecer treinamento rápido |
-| **Autor sem novo título há 12+ meses** | Sem livro em produção | Contato periódico (e-mail/WhatsApp) com novidades, convite para a próxima obra ou coletânea, e presença em feiras e eventos literários |
-| **Gráfica ou ilustrador sem serviço há 12+ meses** | Cadastro sem uso | Contato antes de novos projetos para retomar a parceria |
+| **Onboarding assistido** | Treinar os 5 usuários por perfil (comum, gerente, admin) e migrar os livros que já estão em andamento | Uso desde o primeiro dia, sem depender de planilha paralela |
+| **Simplicidade no dia a dia** | Priorizar "Minha mesa", ações em poucos cliques e evitar formulários longos | O sistema vira mais rápido que o método antigo |
+| **Valor visível para o gerente** | Manter o Painel, o alerta de livro parado (padrão de 15 dias) e o relatório de tempo médio por etapa | O gerente enxerga gargalos e passa a depender do sistema |
+| **Autonomia do admin** | Etapas, papéis e prazos configuráveis sem mexer em código | A editora não precisa chamar o desenvolvedor a cada mudança de regra |
+| **Confiança nos dados** | Backups periódicos, histórico imutável e log de auditoria | Nenhum livro "some" e há rastreabilidade de quem fez o quê |
+| **Suporte e manutenção** | Canal único de suporte (e-mail ou WhatsApp), com prazo de resposta combinado | Problemas resolvidos antes de virarem motivo de abandono |
+| **Evolução contínua** | Entregar melhorias pequenas e frequentes, em vez de grandes pacotes raros | O cliente percebe o sistema evoluindo |
 
-**Livro perdido também é recuperação.** O fluxo de **resgate** do sistema (última etapa, última mesa e dias desde a última movimentação) transforma um problema grave em um processo rastreável e protege a confiança do autor.
-
----
-
-### 3. Feedback e melhoria contínua
-
-- **Sistema:** coletar sugestões dos 5 usuários após o uso real e priorizar ajustes de usabilidade.
-- **Autores:** pesquisa curta ao concluir o depósito legal (clareza do processo, prazos, comunicação).
-- **Fornecedores:** retorno informal sobre retrabalho e erros de arquivo.
-- Registrar os pedidos e tratá-los como novos requisitos, mantendo os usuários informados sobre o que foi atendido.
+**Evoluções que reforçam a retenção** (já previstas no projeto): etapas em paralelo, prazo por etapa e módulo opcional de estoque, caso a editora passe a guardar livros.
 
 ---
 
-### 4. Incentivos (adaptados ao modelo da editora)
+### 2. Recuperação (se a editora parar de usar)
 
-Como o modelo é de publicação paga ou coedição, em vez de promoções genéricas, a editora pode oferecer:
+**Sinais de alerta** (detectáveis no próprio banco de dados):
+- Nenhuma movimentação registrada há vários dias, quando antes havia uso diário.
+- Livros com movimentação aberta muito acima do prazo, sem atualização.
+- Usuários que deixaram de fazer login.
+- Poucos livros cadastrados em comparação com a produção real da editora.
 
-- Condições especiais no orçamento para autores que publicam um segundo título.
-- Indicação premiada: desconto ou benefício para o autor que trouxer outro autor.
-- Prioridade ou condições melhores para fornecedores recorrentes.
+**Plano de recuperação:**
+
+| Passo | Ação |
+| --- | --- |
+| 1. Contato rápido | Conversar com o gerente da editora logo ao perceber a queda de uso |
+| 2. Diagnóstico | Descobrir a causa: tela confusa, falta de treinamento, bug ou processo que não cabe no sistema |
+| 3. Correção | Priorizar o ajuste que removeu a confiança no sistema |
+| 4. Reentrada facilitada | Ajudar a atualizar o status dos livros que ficaram fora do sistema, para a editora não recomeçar do zero |
+| 5. Acompanhamento | Revisar o uso após 2 semanas e depois mensalmente |
+
+---
+
+### 3. Feedback
+
+| Canal | Frequência | Uso |
+| --- | --- | --- |
+| Conversa com o gerente | Mensal | Entender se o sistema atende ao fluxo real |
+| Formulário curto para os usuários | Após cada nova versão | Medir facilidade de uso |
+| Pedidos de melhoria | Contínuo | Registrar como novos requisitos e priorizar |
+| Retorno sobre autores e gráfica | Trimestral | Saber se o sistema melhorou a comunicação com eles |
+
+Tratar todo pedido recebido com resposta (aceito, adiado ou recusado, com o motivo), para o cliente sentir que é ouvido.
+
+---
+
+### 4. Incentivos comerciais (sugestões a validar com o cliente)
+
+- Período inicial com suporte ampliado e treinamento incluso.
+- Condição especial para novos módulos (ex.: controle de estoque) para quem já é cliente.
+- Pacote de manutenção com valor fixo, para evitar cobranças inesperadas.
+
+---
+
+### Resumo
+
+| Objetivo | Estratégia principal |
+| --- | --- |
+| Reter | Facilitar o uso diário, mostrar valor ao gerente e dar suporte rápido |
+| Recuperar | Detectar queda de uso cedo, descobrir a causa e facilitar a volta |
+| Melhorar | Feedback regular transformado em requisitos e entregas frequentes |
 
 ---
 
