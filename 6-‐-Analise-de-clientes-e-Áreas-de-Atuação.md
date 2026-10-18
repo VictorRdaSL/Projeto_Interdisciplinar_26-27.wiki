@@ -69,7 +69,78 @@
 ## Retenção e Recuperação de Clientes
 
 > Informar formas de manter seus clientes, recuperar clientes perdidos, feedback, sugestões, promoções, entre outros.
+## Retenção e Recuperação de Clientes
 
+> Foco: manter quem já usa e trazer de volta quem parou, nos três níveis de cliente do projeto (WareSys, editora e fornecedores).
+
+### Ponto de partida: o que gera insatisfação
+
+O WareSys existe para resolver um problema: **livros que se perdem no processo**. Por isso, o que mais afasta cada público é:
+
+- **Editora (usuários):** voltar ao caderno, à planilha e ao WhatsApp porque o sistema é trabalhoso.
+- **Autores:** não saber em que etapa está o livro e precisar insistir para obter respostas.
+- **Gráfica e ilustradores:** retrabalho e falta de retorno.
+
+---
+
+### 1. Retenção (manter quem está ativo)
+
+| Cliente | Como manter | Recurso do WareSys |
+| --- | --- | --- |
+| **Editora (usuário do sistema)** | Facilitar o uso diário para que o sistema vire hábito | "Minha mesa", ações simples (avançar, repetir, passar de mesa), linha do tempo do livro, tema claro/escuro |
+| **Editora (gerente)** | Mostrar valor com dados | Alerta de livro parado (padrão de 15 dias), relatório de tempo médio por etapa (gargalos) |
+| **Editora (admin)** | Dar autonomia, sem depender de programador | Etapas, papéis e prazos configuráveis; log de auditoria |
+| **Autor e organizador** | Transparência ativa, para o autor não precisar perguntar | Informar o status a cada mudança de etapa (ex.: "etapa 7 de 15") e avisar quando houver aprovações pendentes (capa, cópia teste) |
+| **Gráfica e ilustradores** | Clareza e prazos combinados | Termo de impressão e arquivo fechado registrados antes do envio |
+
+**Boas práticas:**
+- Manter o cadastro de contribuidores sempre atualizado, para facilitar o contato.
+- Fazer reuniões curtas de acompanhamento usando o Painel como base.
+- Reconhecer o papel de cada colaborador na obra (créditos corretos).
+
+---
+
+### 2. Recuperação (trazer de volta quem parou)
+
+Os critérios de inatividade são os definidos em *Clientes inativos*.
+
+| Cliente inativo | Sinal de alerta | Ação de recuperação |
+| --- | --- | --- |
+| **Editora que voltou à planilha** | Livros sem movimentação registrada | Perguntar o motivo, simplificar o fluxo que causou o abandono e oferecer treinamento rápido |
+| **Autor sem novo título há 12+ meses** | Sem livro em produção | Contato periódico (e-mail/WhatsApp) com novidades, convite para a próxima obra ou coletânea, e presença em feiras e eventos literários |
+| **Gráfica ou ilustrador sem serviço há 12+ meses** | Cadastro sem uso | Contato antes de novos projetos para retomar a parceria |
+
+**Livro perdido também é recuperação.** O fluxo de **resgate** do sistema (última etapa, última mesa e dias desde a última movimentação) transforma um problema grave em um processo rastreável e protege a confiança do autor.
+
+---
+
+### 3. Feedback e melhoria contínua
+
+- **Sistema:** coletar sugestões dos 5 usuários após o uso real e priorizar ajustes de usabilidade.
+- **Autores:** pesquisa curta ao concluir o depósito legal (clareza do processo, prazos, comunicação).
+- **Fornecedores:** retorno informal sobre retrabalho e erros de arquivo.
+- Registrar os pedidos e tratá-los como novos requisitos, mantendo os usuários informados sobre o que foi atendido.
+
+---
+
+### 4. Incentivos (adaptados ao modelo da editora)
+
+Como o modelo é de publicação paga ou coedição, em vez de promoções genéricas, a editora pode oferecer:
+
+- Condições especiais no orçamento para autores que publicam um segundo título.
+- Indicação premiada: desconto ou benefício para o autor que trouxer outro autor.
+- Prioridade ou condições melhores para fornecedores recorrentes.
+
+---
+
+### Resumo
+
+| Objetivo | Estratégia principal |
+| --- | --- |
+| Reter a editora | Sistema simples, que mostra gargalos e evita livros perdidos |
+| Reter autores | Transparência de status sem precisar perguntar |
+| Recuperar inativos | Contato periódico após 12 meses e resolução da causa do abandono |
+| Melhorar sempre | Coleta contínua de feedback transformada em requisitos |
 # Área de Atuação
 
 ## Microrregião
