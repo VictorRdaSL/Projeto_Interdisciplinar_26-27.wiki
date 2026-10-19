@@ -60,12 +60,6 @@
 | **Organizador / Ilustrador** | Briefing que muda no meio e falta de retorno | Atrasa entregas; recusa novos trabalhos com a editora |
 | **Gráfica** | Arquivo com erro, aprovação tardia, retrabalho depois da impressão | Cobra custo extra; reduz prioridade da editora ou troca de cliente |
 
-### Como medir a satisfação (opcional)
-
-- **Indicadores no sistema:** tempo médio por etapa, quantidade de livros parados, número de resgates e retrocessos.
-- **Contato direto:** perguntas rápidas ao fim de cada livro, como "Foi fácil acompanhar o andamento?".
-- **Churn:** editora que para de usar o sistema entra nos *Clientes inativos*, o que é o sinal mais forte de insatisfação.
-
 ## Retenção e Recuperação de Clientes
 
 > Perspectiva do desenvolvedor: como manter a editora usando o WareSys e como trazê-la de volta caso ela abandone o sistema.
