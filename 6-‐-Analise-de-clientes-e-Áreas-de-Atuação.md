@@ -142,14 +142,6 @@ Tratar todo pedido recebido com resposta (aceito, adiado ou recusado, com o moti
 
 ---
 
-### Resumo
-
-| Objetivo | Estratégia principal |
-| --- | --- |
-| Reter a editora | Sistema simples, que mostra gargalos e evita livros perdidos |
-| Reter autores | Transparência de status sem precisar perguntar |
-| Recuperar inativos | Contato periódico após 12 meses e resolução da causa do abandono |
-| Melhorar sempre | Coleta contínua de feedback transformada em requisitos |
 # Área de Atuação
 
 ## Microrregião
