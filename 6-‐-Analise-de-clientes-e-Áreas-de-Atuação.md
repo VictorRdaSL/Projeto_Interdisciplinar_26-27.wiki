@@ -2,11 +2,6 @@
 
 > O que eles gostam? Onde gastam? O que não gostam? Onde frequentam? Trace um perfil de seu cliente.
 
-# Análise de Cliente
-
-> Perspectiva: empresa de software que desenvolve e mantém o **WareSys**, sistema de controle editorial (acompanha cada livro por 15 etapas, do orçamento ao depósito legal).
-> Cliente contratante: a **editora** (cerca de 5 usuários, sem estoque físico, fluxo sequencial).
-
 ---
 
 ## 1. Cliente Interno (quem usa e decide dentro da editora)
