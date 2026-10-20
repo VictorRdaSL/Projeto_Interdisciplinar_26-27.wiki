@@ -2,143 +2,149 @@
 
 > O que eles gostam? Onde gastam? O que não gostam? Onde frequentam? Trace um perfil de seu cliente.
 
-## Cliente Interno
+# Análise de Cliente
+
+> Perspectiva: empresa de software que desenvolve e mantém o **WareSys**, sistema de controle editorial (acompanha cada livro por 15 etapas, do orçamento ao depósito legal).
+> Cliente contratante: a **editora** (cerca de 5 usuários, sem estoque físico, fluxo sequencial).
+
+---
+
+## 1. Cliente Interno (quem usa e decide dentro da editora)
+
+São as pessoas da editora que lidam diretamente com o nosso software e com a nossa equipe.
 
 | | Usuário comum | Gerente | Admin |
-|---|---|---|---|
-| **O que gostam** | Saber de bate pronto o que está na sua mesa ("Minha mesa"); ações simples (avançar, repetir, passar para outra mesa); linha do tempo que evita ter que lembrar onde o livro parou | Visão de gargalos e livros parados; poder de retroceder, cancelar e conduzir resgates; relatórios de tempo por etapa | Controle de etapas, papéis e usuários sem mexer em código; log de auditoria; tema claro/escuro já existente |
-| **Onde gastam** | Tempo conferindo onde cada livro está, perguntando aos colegas e atualizando controles paralelos; tempo lendo e revisando | Tempo cobrando prazos e fazendo resgates quando um livro some; atenção em decisões de retrocesso e cancelamento | Tempo com configuração, permissões e suporte aos colegas |
-| **O que não gostam** | Formulários longos; perder livro no meio do processo; ter que redigitar dados; telas confusas; ser culpado por um livro "perdido" | Descobrir tarde que um livro está parado; falta de histórico confiável; relatórios que exigem montar planilha à mão | Mudanças de regra que dependem de programador; falta de rastreabilidade de quem fez o quê |
-| **Onde frequentam** | Mesa de trabalho, e-mail, WhatsApp/telefone com autores e gráfica, planilhas e arquivos de texto, o próprio sistema no navegador | Os mesmos canais, mais reuniões internas de acompanhamento e contato com a gráfica e a diretoria | Navegador no módulo de Configurações; servidor local (XAMPP) |
+| --- | --- | --- | --- |
+| **O que gostam no nosso software** | Ver de imediato o que está na sua mesa; ações simples (avançar, repetir, passar de mesa) | Painel de gargalos, livros parados e relatórios de tempo por etapa | Configurar etapas, papéis e prazos sem chamar programador; log de auditoria |
+| **Onde gastam (tempo e dinheiro conosco)** | Tempo de adaptação e treinamento | Tempo avaliando se o sistema entrega resultado; é quem influencia a renovação | Tempo configurando o sistema; contato direto com nosso suporte |
+| **O que não gostam** | Telas confusas, formulários longos, sistema mais lento que a planilha | Dados pouco confiáveis; relatórios que ainda exigem planilha manual | Depender de nós para qualquer mudança de regra; falta de rastreabilidade |
+| **Onde frequentam** | Navegador no posto de trabalho, e-mail e WhatsApp | Reuniões internas, e-mail e WhatsApp | Módulo de Configurações; servidor local (XAMPP) |
 
-## Cliente Externo
-
-| | Autor (quem paga ou co-edita) | Organizador / Ilustrador | Gráfica | Biblioteca Nacional (RJ) |
-|---|---|---|---|---|
-| **O que gostam** | Transparência: saber em que etapa o livro está, sem precisar ligar; prazos claros; sentir que a obra está em boas mãos | Clareza sobre o que a editora espera deles e quando; reconhecimento do papel na obra | Arquivo fechado e termo de impressão aprovado antes de rodar; especificações sem retrabalho | Depósito legal feito corretamente, com ISBN e ficha catalográfica válidos |
-| **Onde gastam** | Dinheiro (orçamento, impressão, serviços editoriais); tempo e ansiedade esperando respostas e aprovações (capa, cópia teste) | Tempo de trabalho criativo e de revisão de provas | Máquina e insumos; tempo de produção | Tempo de processamento dos exemplares recebidos |
-| **O que não gostam** | Livro "sumido"; demora sem explicação; ter de insistir para saber o status; trocar de interlocutor e repetir informações | Briefing que muda no meio; falta de retorno | Retrabalho depois da impressão; arquivo com erro; aprovação tardia | Exemplares ou dados incorretos |
-| **Onde frequentam** | E-mail, WhatsApp, telefone, redes sociais, eventos literários e feiras de livro | E-mail, WhatsApp, redes sociais e portfólios online | E-mail, WhatsApp, telefone, presencial | Canais institucionais e presencial no Rio de Janeiro |
-
-## Clientes Ativos
-
-| Nível | Quem é | Critério |
-|---|---|---|
-| **Cliente do WareSys** | Editora | Usa o sistema no dia a dia para movimentar os livros |
-| **Cliente da editora** | Autores e organizadores | Tem livro em produção na editora ou publicou nos últimos 12 meses |
-| **Fornecedor da editora** | Gráfica e ilustradores | Tem serviço em andamento ou foi utilizado nos últimos 12 meses |
-
-## Clientes Inativos
-
-| Nível | Quem é | Critério |
-|---|---|---|
-| **Cliente do WareSys** | Editora | Tem o sistema, mas parou de usar e voltou ao caderno, planilha e WhatsApp |
-| **Cliente da editora** | Autores e organizadores | Já publicou, não tem livro em produção e está há mais de 12 meses sem novo título |
-| **Fornecedor da editora** | Gráfica e ilustradores | Está cadastrado, mas sem serviço há mais de 12 meses |
-
-## Cliente Satisfeito
-
-
-| Perfil | Como se manifesta | Sinais observáveis |
-|---|---|---|
-| **Usuário comum** | Sabe onde cada livro está sem perguntar a ninguém e não redigita dados | Usa a "Minha mesa" todo dia; deixou de lado planilhas e controles paralelos |
-| **Gerente** | Enxerga gargalos e livros parados a tempo de agir | Consulta os relatórios de tempo por etapa; raramente precisa fazer resgate de livro |
-| **Admin** | Ajusta etapas, papéis e usuários sem depender de programador | Poucos chamados de suporte; usa o log de auditoria para saber quem fez o quê |
-| **Autor** | Acompanha a etapa do livro sem precisar ligar e recebe prazos claros | Aprova capa e cópia teste no prazo; indica a editora para outros autores; publica novo título |
-| **Organizador / Ilustrador** | Sabe o que a editora espera e quando | Entrega no prazo; briefing não muda no meio; aceita novos trabalhos |
-| **Gráfica** | Recebe arquivo fechado e termo de impressão aprovado antes de rodar | Sem retrabalho; mantém parceria contínua com a editora |
-
-## Cliente Insatisfeito
-
-
-| Perfil | Como se manifesta | Sinais observáveis |
-|---|---|---|
-| **Usuário comum** | Perde livro no meio do processo, enfrenta formulários longos e telas confusas | Volta para planilha, WhatsApp e caderno; pergunta aos colegas onde está o livro |
-| **Gerente** | Descobre tarde que um livro está parado; não confia no histórico | Monta relatório à mão; cobra prazos por mensagem em vez de usar o sistema |
-| **Admin** | Precisa de programador para qualquer mudança de regra; não sabe quem fez o quê | Muitos chamados de suporte; pede mudanças em código com frequência |
-| **Autor** | Livro "sumido", demora sem explicação, precisa insistir para saber o status | Liga e manda mensagens repetidas; reclama nas redes sociais; não publica de novo |
-| **Organizador / Ilustrador** | Briefing que muda no meio e falta de retorno | Atrasa entregas; recusa novos trabalhos com a editora |
-| **Gráfica** | Arquivo com erro, aprovação tardia, retrabalho depois da impressão | Cobra custo extra; reduz prioridade da editora ou troca de cliente |
-
-## Retenção e Recuperação de Clientes
-
-> Perspectiva do desenvolvedor: como manter a editora usando o WareSys e como trazê-la de volta caso ela abandone o sistema.
-
-### Quem é o cliente
-
-| Nível | Quem é | Papel na retenção |
-| --- | --- | --- |
-| **Cliente direto** | Editora (cerca de 5 usuários) | Paga e usa o sistema; é quem precisamos reter |
-| **Usuários indiretos** | Autores, organizadores, ilustradores, gráfica | Não usam o sistema, mas a satisfação deles com a editora depende dele |
-
-**Risco principal de abandono:** a editora voltar ao caderno, à planilha e ao WhatsApp. Isso acontece quando o sistema dá mais trabalho do que o método antigo.
+**Perfil resumido:** equipe pequena, sem perfil técnico. O principal concorrente do WareSys é o método atual (caderno, planilha e WhatsApp), não outro software.
 
 ---
 
-### 1. Retenção (manter a editora usando)
+## 2. Cliente Externo (quem está fora do contrato, mas influencia o negócio)
 
-| Estratégia | Ação concreta | Resultado esperado |
-| --- | --- | --- |
-| **Onboarding assistido** | Treinar os 5 usuários por perfil (comum, gerente, admin) e migrar os livros que já estão em andamento | Uso desde o primeiro dia, sem depender de planilha paralela |
-| **Simplicidade no dia a dia** | Priorizar "Minha mesa", ações em poucos cliques e evitar formulários longos | O sistema vira mais rápido que o método antigo |
-| **Valor visível para o gerente** | Manter o Painel, o alerta de livro parado (padrão de 15 dias) e o relatório de tempo médio por etapa | O gerente enxerga gargalos e passa a depender do sistema |
-| **Autonomia do admin** | Etapas, papéis e prazos configuráveis sem mexer em código | A editora não precisa chamar o desenvolvedor a cada mudança de regra |
-| **Confiança nos dados** | Backups periódicos, histórico imutável e log de auditoria | Nenhum livro "some" e há rastreabilidade de quem fez o quê |
-| **Suporte e manutenção** | Canal único de suporte (e-mail ou WhatsApp), com prazo de resposta combinado | Problemas resolvidos antes de virarem motivo de abandono |
-| **Evolução contínua** | Entregar melhorias pequenas e frequentes, em vez de grandes pacotes raros | O cliente percebe o sistema evoluindo |
+| | Outras editoras (mercado e indicações) | Autores e organizadores da editora | Gráfica e Biblioteca Nacional |
+| --- | --- | --- | --- |
+| **Relação com nossa empresa** | Clientes em potencial, que podem chegar por indicação | Usuários indiretos: percebem o sistema pela rapidez e clareza das respostas da editora | Parceiros do fluxo da editora; dependem dos dados corretos |
+| **O que gostam** | Solução simples, de implantação rápida e sem estoque | Saber a etapa do livro sem precisar insistir | Arquivos e dados corretos, sem retrabalho |
+| **O que não gostam** | Sistemas caros, complexos ou genéricos de mais | Livro "sumido" e demora sem explicação | Erro de ISBN, ficha catalográfica ou arquivo |
+| **Onde frequentam** | Feiras de livro, eventos do mercado editorial, redes sociais, indicações | E-mail, WhatsApp, redes sociais | E-mail, telefone, canais institucionais |
 
-**Evoluções que reforçam a retenção** (já previstas no projeto): etapas em paralelo, prazo por etapa e módulo opcional de estoque, caso a editora passe a guardar livros.
+**Por que importa:** o cliente externo não paga o WareSys, mas é quem prova seu valor. Autor bem informado melhora a imagem da editora, e editora satisfeita nos indica a outras.
 
 ---
 
-### 2. Recuperação (se a editora parar de usar)
+## 3. Cliente Ativo
 
-**Sinais de alerta** (detectáveis no próprio banco de dados):
-- Nenhuma movimentação registrada há vários dias, quando antes havia uso diário.
-- Livros com movimentação aberta muito acima do prazo, sem atualização.
-- Usuários que deixaram de fazer login.
-- Poucos livros cadastrados em comparação com a produção real da editora.
+Editora que usa o WareSys de forma regular.
 
-**Plano de recuperação:**
-
-| Passo | Ação |
+| Critério (a validar com o cliente) | Evidência no sistema |
 | --- | --- |
-| 1. Contato rápido | Conversar com o gerente da editora logo ao perceber a queda de uso |
-| 2. Diagnóstico | Descobrir a causa: tela confusa, falta de treinamento, bug ou processo que não cabe no sistema |
-| 3. Correção | Priorizar o ajuste que removeu a confiança no sistema |
-| 4. Reentrada facilitada | Ajudar a atualizar o status dos livros que ficaram fora do sistema, para a editora não recomeçar do zero |
-| 5. Acompanhamento | Revisar o uso após 2 semanas e depois mensalmente |
+| Movimentações registradas com frequência | Livros avançando de etapa toda semana |
+| Todos os usuários acessam | Logins dos 5 usuários |
+| Livros novos cadastrados | Cadastros acompanham a produção real |
+| Sem planilhas paralelas | Poucos livros parados além do prazo (padrão de 15 dias) |
+
+**Tratamento:** acompanhamento mensal, evolução contínua (etapas em paralelo, prazo por etapa) e oferta de módulos adicionais.
 
 ---
 
-### 3. Feedback
+## 4. Cliente Inativo
+
+Editora que contratou, mas voltou ao método antigo.
+
+| Sinal de abandono | Como detectar |
+| --- | --- |
+| Queda nas movimentações | Menos registros por semana |
+| Usuários sem login | Último acesso antigo |
+| Livros sem atualização | Movimentações abertas muito acima do prazo |
+| Cadastro incompleto | Menos livros do que a produção real |
+
+**Tratamento:** plano de recuperação descrito na seção de Retenção e Recuperação.
+
+---
+
+## 5. Cliente Satisfeito
+
+**Como reconhecer:**
+- Todos os livros estão no sistema, atualizados na hora.
+- A editora abandonou as planilhas paralelas.
+- Pede novos recursos, o que mostra que vê futuro no WareSys.
+- O gerente usa os relatórios para cobrar prazos.
+- Raramente precisa de resgate de livro perdido.
+
+**Como aproveitar:** pedir depoimento, estudo de caso e indicação a outras editoras; apresentar novos módulos (como controle de estoque).
+
+---
+
+## 6. Cliente Insatisfeito
+
+| Causa | Resposta da nossa empresa |
+| --- | --- |
+| Sistema lento ou trabalhoso | Reduzir cliques e simplificar telas |
+| Perda de dado ou de livro | Histórico imutável, backups e fluxo de resgate |
+| Mudança de regra exige programador | Etapas, papéis e prazos configuráveis pelo Admin |
+| Falta de treinamento | Treino por perfil e guia rápido |
+| Bug ou suporte lento | Canal único de suporte, com prazo de resposta combinado |
+| Relatórios insuficientes | Priorizar novos relatórios a partir do feedback |
+
+---
+
+# Retenção e Recuperação de Clientes
+
+## Retenção (manter a editora conosco)
+
+| Estratégia | Ação |
+| --- | --- |
+| **Onboarding** | Treinar os 5 usuários por perfil e migrar os livros em andamento |
+| **Simplicidade** | Priorizar "Minha mesa" e ações em poucos cliques |
+| **Valor para o gerente** | Painel, alerta de livro parado e relatório de gargalos |
+| **Autonomia** | Admin configura etapas e papéis sem programador |
+| **Confiança** | Backups periódicos, histórico imutável e log de auditoria |
+| **Suporte** | Canal único com prazo de resposta combinado |
+| **Evolução** | Melhorias pequenas e frequentes |
+
+## Recuperação (editora inativa)
+
+1. **Detectar cedo:** monitorar a queda de movimentações e logins.
+2. **Contato rápido:** conversar com o gerente da editora.
+3. **Diagnóstico:** descobrir a causa (usabilidade, bug, falta de treino ou processo que não cabe).
+4. **Correção:** priorizar o ajuste que quebrou a confiança.
+5. **Reentrada facilitada:** ajudar a atualizar os livros que ficaram fora do sistema.
+6. **Acompanhamento:** revisar o uso após 2 semanas e depois mensalmente.
+
+## Feedback
 
 | Canal | Frequência | Uso |
 | --- | --- | --- |
-| Conversa com o gerente | Mensal | Entender se o sistema atende ao fluxo real |
-| Formulário curto para os usuários | Após cada nova versão | Medir facilidade de uso |
-| Pedidos de melhoria | Contínuo | Registrar como novos requisitos e priorizar |
-| Retorno sobre autores e gráfica | Trimestral | Saber se o sistema melhorou a comunicação com eles |
+| Conversa com o gerente | Mensal | Verificar se o sistema atende ao fluxo real |
+| Formulário curto | A cada nova versão | Medir facilidade de uso |
+| Pedidos de melhoria | Contínuo | Registrar como requisitos e priorizar |
 
-Tratar todo pedido recebido com resposta (aceito, adiado ou recusado, com o motivo), para o cliente sentir que é ouvido.
+Toda sugestão recebe resposta (aceita, adiada ou recusada, com o motivo).
 
----
+## Sugestões e promoções (a validar com o cliente)
 
-### 4. Incentivos comerciais (sugestões a validar com o cliente)
-
-- Período inicial com suporte ampliado e treinamento incluso.
-- Condição especial para novos módulos (ex.: controle de estoque) para quem já é cliente.
-- Pacote de manutenção com valor fixo, para evitar cobranças inesperadas.
+- Treinamento e suporte ampliado no período inicial.
+- Condição especial em novos módulos para quem já é cliente.
+- Pacote de manutenção com valor fixo mensal.
+- Desconto ou benefício por indicação de outra editora.
 
 ---
 
-### Resumo
+## Resumo
 
-| Objetivo | Estratégia principal |
-| --- | --- |
-| Reter | Facilitar o uso diário, mostrar valor ao gerente e dar suporte rápido |
-| Recuperar | Detectar queda de uso cedo, descobrir a causa e facilitar a volta |
-| Melhorar | Feedback regular transformado em requisitos e entregas frequentes |
+| Cliente | O que espera de nós | Nossa resposta |
+| --- | --- | --- |
+| Interno | Rapidez e rastreabilidade | Interface simples e relatórios |
+| Externo | Transparência e boa indicação | Status claro e casos de sucesso |
+| Ativo | Continuar vendo valor | Evolução e acompanhamento |
+| Inativo | Motivo para voltar | Detecção precoce e plano de recuperação |
+| Satisfeito | Reconhecimento | Indicação e novos módulos |
+| Insatisfeito | Problema resolvido | Suporte rápido e correção prioritária |
 
 ---
 
