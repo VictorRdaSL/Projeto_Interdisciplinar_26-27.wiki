@@ -1,9 +1,3 @@
-# Cliente
-
-> O que eles gostam? Onde gastam? O que não gostam? Onde frequentam? Trace um perfil de seu cliente.
-
----
-
 ## 1. Cliente Interno (quem usa e decide dentro da editora)
 
 São as pessoas da editora que lidam diretamente com o nosso software e com a nossa equipe.
@@ -49,16 +43,32 @@ Editora que usa o WareSys de forma regular.
 
 ## 4. Cliente Inativo
 
-Editora que contratou, mas voltou ao método antigo.
+Editora que contratou, mas voltou ao método antigo (caderno, planilha e WhatsApp).
 
-| Sinal de abandono | Como detectar |
+### 4.1 Sinais de abandono (o que medir)
+
+| Sinal | Como aparece nos dados |
 | --- | --- |
-| Queda nas movimentações | Menos registros por semana |
-| Usuários sem login | Último acesso antigo |
+| Queda nas movimentações | Menos registros por semana na tabela `movimentacoes` |
+| Usuários sem login | Último acesso antigo (log de auditoria) |
 | Livros sem atualização | Movimentações abertas muito acima do prazo |
-| Cadastro incompleto | Menos livros do que a produção real |
+| Cadastro incompleto | Menos livros cadastrados do que a produção real |
 
-**Tratamento:** plano de recuperação descrito na seção de Retenção e Recuperação.
+### 4.2 Como verificar com o sistema local (sem acesso remoto)
+
+Como o WareSys roda no computador da editora, só vemos o que o cliente nos mostra. A verificação precisa ser **combinada em contrato** e feita de forma ativa:
+
+| Método | Frequência | Como funciona | Cuidados |
+| --- | --- | --- | --- |
+| **Relatório "Saúde de uso"** (recomendado) | Mensal | Tela no WareSys (Admin/Gerente) com total de movimentações, último login de cada usuário, livros cadastrados e livros parados. A editora exporta em CSV/PDF e envia por e-mail ou WhatsApp | Contém apenas contagens, sem títulos nem dados de autores |
+| **Backup como ponto de verificação** | Trimestral | A editora envia o backup do banco (ou recolhemos em visita) e consultamos `movimentacoes` e o log de auditoria | Contém dados reais; exige cláusula de confidencialidade e LGPD |
+| **Envio automático (opcional)** | Semanal | O PHP envia um resumo agregado por e-mail, se houver internet | Só com autorização por escrito, desligável pelo Admin, apenas contagens |
+| **Contato humano** | Mensal | Ligação curta com o gerente: "todos estão usando? algum livro está fora do sistema?" | Costuma detectar abandono antes de qualquer métrica |
+| **Verificação no suporte** | A cada chamado | Conferir a última movimentação e o último login durante qualquer atendimento | Aproveita um contato já existente |
+
+**Combinação sugerida:** relatório mensal + conversa com o gerente + backup trimestral.
+
+**No contrato:** incluir um item dizendo que a editora concorda em enviar o relatório de uso periodicamente. Sem isso, não temos como saber se o cliente está inativo antes de ele cancelar.
 
 ---
 
@@ -101,10 +111,11 @@ Editora que contratou, mas voltou ao método antigo.
 | **Confiança** | Backups periódicos, histórico imutável e log de auditoria |
 | **Suporte** | Canal único com prazo de resposta combinado |
 | **Evolução** | Melhorias pequenas e frequentes |
+| **Acompanhamento** | Relatório mensal de "Saúde de uso" e conversa com o gerente |
 
 ## Recuperação (editora inativa)
 
-1. **Detectar cedo:** monitorar a queda de movimentações e logins.
+1. **Detectar cedo:** analisar o relatório mensal de uso e o contato com o gerente (seção 4.2).
 2. **Contato rápido:** conversar com o gerente da editora.
 3. **Diagnóstico:** descobrir a causa (usabilidade, bug, falta de treino ou processo que não cabe).
 4. **Correção:** priorizar o ajuste que quebrou a confiança.
@@ -137,10 +148,9 @@ Toda sugestão recebe resposta (aceita, adiada ou recusada, com o motivo).
 | Interno | Rapidez e rastreabilidade | Interface simples e relatórios |
 | Externo | Transparência e boa indicação | Status claro e casos de sucesso |
 | Ativo | Continuar vendo valor | Evolução e acompanhamento |
-| Inativo | Motivo para voltar | Detecção precoce e plano de recuperação |
+| Inativo | Motivo para voltar | Relatório de uso, contato mensal e plano de recuperação |
 | Satisfeito | Reconhecimento | Indicação e novos módulos |
 | Insatisfeito | Problema resolvido | Suporte rápido e correção prioritária |
-
 ---
 
 # Área de Atuação
