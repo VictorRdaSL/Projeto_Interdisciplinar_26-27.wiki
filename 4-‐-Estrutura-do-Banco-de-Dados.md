@@ -1,4 +1,4 @@
-# Estrutura inicial do banco de dados
+# Estrutura do banco de dados
 
 O WareSys usa um banco **MySQL/MariaDB** chamado `waresys`, rodando localmente no XAMPP. A estrutura foi pensada para acompanhar o **fluxo editorial** da editora: cada livro passa por uma sequência de etapas (como diagramação, revisão, capa e ilustração), e o sistema registra em qual etapa ele está, com quem está (a "mesa") e todo o histórico de idas e vindas.
 
