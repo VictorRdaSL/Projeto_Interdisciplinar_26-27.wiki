@@ -35,7 +35,7 @@ O arquivo `.htaccess` do sistema redireciona HTTP para HTTPS, envia cabeçalhos 
 - log de alterações;
 - tentativas de login.
 
-O banco usa chaves estrangeiras e transações com travamento de linha (`SELECT ... FOR UPDATE`) para garantir a integridade dos dados, inclusive quando duas pessoas agem ao mesmo tempo. Também tem 3 views só de leitura e 1 stored procedure (troca de responsável pelo livro). A instalação é feita por scripts SQL versionados.
+O banco usa chaves estrangeiras e transações com travamento de linha (`SELECT ... FOR UPDATE`) para garantir a integridade dos dados, inclusive quando duas pessoas agem ao mesmo tempo. Também tem 3 views só de leitura e 1 stored procedure (troca de responsável pelo livro).
 
 ### 1.4 Front-end
 
