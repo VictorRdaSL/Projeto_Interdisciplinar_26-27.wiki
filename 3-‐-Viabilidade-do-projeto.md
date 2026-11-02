@@ -87,13 +87,6 @@ O sistema foi desenhado para refletir o fluxo real da editora: cadastro dos livr
 
 O fluxo é configurável, com etapas opcionais, como a ilustração, e idas e voltas entre etapas. A diagramação pode ir e voltar até 3 vezes e a revisão até 2 vezes; o que passar disso é cobrado. O limite de rodadas fica na configuração das etapas, para que possa ser ajustado sem reescrever o sistema.
 
-Antes da implantação, o fluxo deve ser validado com quem trabalha nos livros, para ajustar o sistema ao processo, e não o contrário. Ainda precisam ser confirmados com a editora:
-
-- o que conta como uma rodada;
-- o que acontece ao passar do limite;
-- se há nova revisão após a última diagramação;
-- quem pode voltar uma etapa.
-
 ### 2.3 Treinamento e adoção
 
 Hoje a editora controla os livros com papéis, caderno, planilhas, WhatsApp e de cabeça, o que traz risco de resistência à mudança. Como mitigação, prevê-se treinamento curto por perfil de usuário, material de apoio (manual ou guia rápido) e um período de uso acompanhado.
