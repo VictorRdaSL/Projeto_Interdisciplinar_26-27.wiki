@@ -6,40 +6,72 @@ O que o projeto exige para existir e rodar, e quais competências são necessár
 
 ### 1.1 Ambiente de desenvolvimento e hospedagem
 
-Servidor Apache + PHP + MySQL/MariaDB. O XAMPP fornece essa pilha localmente e é indicado para desenvolvimento e testes. Em produção, recomenda-se uma hospedagem LAMP ou um servidor configurado com senha no banco, acesso restrito ao phpMyAdmin e rotina de backup.
+Servidor **Apache + PHP + MySQL/MariaDB**. Localmente, o XAMPP fornece essa pilha para desenvolvimento e testes. Em produção, o sistema vai para uma hospedagem compartilhada (Hostinger), seguindo um roteiro próprio de publicação (`DEPLOY.md`). Esse roteiro prevê:
+
+- HTTPS obrigatório;
+- banco com usuário e senha próprios;
+- arquivo de configuração com as credenciais fora da pasta pública;
+- rotina de backup.
+
+O arquivo `.htaccess` do sistema redireciona HTTP para HTTPS, envia cabeçalhos de segurança (HSTS, CSP, X-Frame-Options e outros) e bloqueia o acesso pelo navegador às pastas e arquivos sensíveis.
 
 ### 1.2 Linguagem e runtime
 
-PHP 8.x, sem framework, com a extensão mysql nativa para acesso ao banco. A escolha reduz dependências e mantém o projeto simples de instalar e entender.
+**PHP 8** (exige 8.0 ou superior; testado em 8.0 e 8.3), sem framework, com a extensão nativa `mysqli` e prepared statements para acesso ao banco. A escolha reduz dependências e mantém o projeto simples de instalar e entender.
 
 ### 1.3 Banco de dados
 
-MySQL/MariaDB com 5 tabelas relacionadas (produtos, usuários, entradas de estoque, saídas de estoque e log de alterações), usando chaves estrangeiras e transações para garantir a integridade dos dados.
+**MySQL/MariaDB** (InnoDB, utf8mb4) com 11 tabelas relacionadas:
+
+- livros;
+- etapas;
+- movimentações;
+- pessoas;
+- papéis de autoria;
+- contribuições (vínculo livro–pessoa–papel);
+- resgates;
+- usuários;
+- configurações;
+- log de alterações;
+- tentativas de login.
+
+O banco usa chaves estrangeiras e transações com travamento de linha (`SELECT ... FOR UPDATE`) para garantir a integridade dos dados, inclusive quando duas pessoas agem ao mesmo tempo. Também tem 3 views só de leitura e 1 stored procedure (troca de responsável pelo livro). A instalação é feita por scripts SQL versionados.
 
 ### 1.4 Front-end
 
-HTML5 e CSS3, com CSS próprio, variáveis (custom properties) e suporte a tema claro/escuro.
+**HTML5, CSS3 e JavaScript puro**, sem framework. O design system é próprio, com classes padronizadas, variáveis CSS (custom properties), tema claro/escuro por usuário e layout responsivo, testado de 320 a 1920 px. A fonte (Inter) e os ícones (Lucide) ficam no próprio projeto, sem CDN.
+
+O JavaScript só melhora a interface: modais de confirmação, avisos temporários, menu no celular, filtro de listas durante a digitação e bloqueio de envio duplicado de formulários. Todas as regras e validações continuam no servidor, e o sistema funciona mesmo com o JavaScript desligado.
 
 ### 1.5 Cliente
 
-Navegador atualizado, com suporte a details, CSS custom properties e ao atributo data-theme. Não exige instalação nas estações de trabalho.
+Navegador atualizado, com suporte a CSS custom properties, ao elemento `<dialog>` e ao atributo `data-theme`. Não exige instalação nas estações de trabalho.
 
 ### 1.6 Controle de versão
 
-Git e GitHub para versionamento, histórico do código e sincronização entre ambientes.
+**Git e GitHub** para versionamento, histórico do código e sincronização entre ambientes. As credenciais e os logs ficam fora do repositório.
 
 ### 1.7 Dependências externas
 
-Nenhuma API paga ou serviço de terceiros. O projeto é autocontido, o que reduz custos e barreiras técnicas.
+Nenhuma API paga ou serviço de terceiros. O projeto é autocontido: o único custo externo é a hospedagem. A tabela oficial de faixas de ISBN (International ISBN Agency), usada para exibir o ISBN com traços, também é guardada no próprio projeto.
 
 ### 1.8 Competências necessárias
 
-- Lógica de programação e PHP: estruturas de controle, funções, sessões ($_SESSION) e manipulação de formulários via $_POST e $_GET.
-- SQL relacional: JOIN, subconsultas, agregações (GROUP BY e SUM), transações (BEGIN, COMMIT e ROLLBACK) e chaves estrangeiras, com atenção a armadilhas como produto cartesiano em somas agregadas.
-- Segurança básica de aplicações web: prepared statements (contra SQL Injection), hash de senha, proteção CSRF e sanitização de saída (contra XSS).
-- HTML e CSS: estruturação e estilização de interfaces, incluindo responsividade e temas.
-- Modelagem de permissões (RBAC): definição de papéis, regras de acesso por papel e aplicação consistente em todas as telas.
-- Datas e fuso horário: tratamento de data/hora em PHP e MySQL, necessário inclusive para corrigir problemas reais de fuso identificados durante o desenvolvimento.
+- **Lógica de programação e PHP:** estruturas de controle, funções, sessões (`$_SESSION`, com expiração por inatividade) e manipulação de formulários via `$_POST` e `$_GET`, com validação de todos os campos no servidor.
+- **SQL relacional:** `JOIN`, subconsultas, agregações (`GROUP BY` e `SUM`), views, stored procedures, transações (`BEGIN`, `COMMIT` e `ROLLBACK`), travamento de linha e chaves estrangeiras. É preciso atenção a armadilhas como o produto cartesiano em somas agregadas.
+- **Segurança de aplicações web:**
+  - prepared statements, contra SQL Injection;
+  - hash de senha com tamanho mínimo;
+  - limite de tentativas de login;
+  - proteção CSRF;
+  - escape de saída, contra XSS;
+  - cookies de sessão seguros;
+  - cabeçalhos HTTP de segurança e HTTPS.
+- **HTML, CSS e JavaScript:** estruturação e estilização de interfaces com design system próprio, responsividade, temas, acessibilidade (foco e leitores de tela) e manipulação segura do DOM.
+- **Modelagem de permissões (RBAC):** papéis (Administrador, Gerente e Usuário), regras de acesso por papel aplicadas no servidor em todas as telas e regras de responsabilidade: cada usuário só movimenta os livros da própria mesa.
+- **Modelagem de processo:** fluxo de etapas configurável, com etapas opcionais, idas e voltas, contagem de rodadas e histórico de movimentações que nunca é apagado.
+- **Datas e fuso horário:** todas as datas são geradas em PHP com fuso fixo (`America/Sao_Paulo`) e as diferenças de dias são calculadas em PHP, não no MySQL. Isso foi necessário para corrigir um problema real de fuso encontrado durante o desenvolvimento.
+- **Publicação e operação:** configuração de hospedagem compartilhada (banco, PHP, HTTPS) e separação entre os ambientes de desenvolvimento e produção.
 
 ## 2. Viabilidade Operacional
 
