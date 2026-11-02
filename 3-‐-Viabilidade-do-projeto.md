@@ -75,36 +75,49 @@ Nenhuma API paga ou serviço de terceiros. O projeto é autocontido: o único cu
 
 ## 2. Viabilidade Operacional
 
-Se o sistema será adotado e sustentado na rotina real da organização.
+Se o sistema será adotado e sustentado na rotina real da editora.
 
 ### 2.1 Usuários e perfis
 
-O sistema atende diferentes perfis (por exemplo, administrador, gerente e operador de estoque), cada um com permissões próprias. A interface é simples, voltada a usuários com familiaridade básica de computador, sem exigir conhecimento técnico.
+O sistema atende cerca de 5 usuários da editora, todos envolvidos na movimentação dos livros. Há três perfis (Administrador, Gerente e Usuário), cada um com permissões próprias, e cada usuário só movimenta os livros da própria mesa. A interface é simples, voltada a pessoas com familiaridade básica com computador, sem exigir conhecimento técnico.
 
 ### 2.2 Aderência ao processo
 
-O sistema foi desenhado para refletir o fluxo real do estoque: cadastro de produtos, registro de entradas e saídas, consulta de saldo e rastreabilidade por log de alterações. Antes da implantação, o fluxo atual da empresa deve ser levantado e validado com quem opera o estoque, para ajustar o sistema ao processo, e não o contrário.
+O sistema foi desenhado para refletir o fluxo real da editora: cadastro dos livros e das pessoas envolvidas, passagem pelas etapas de produção, consulta da situação e do responsável por cada livro e rastreabilidade pelo histórico de movimentações.
+
+O fluxo é configurável, com etapas opcionais, como a ilustração, e idas e voltas entre etapas. A diagramação pode ir e voltar até 3 vezes e a revisão até 2 vezes; o que passar disso é cobrado. O limite de rodadas fica na configuração das etapas, para que possa ser ajustado sem reescrever o sistema.
+
+Antes da implantação, o fluxo deve ser validado com quem trabalha nos livros, para ajustar o sistema ao processo, e não o contrário. Ainda precisam ser confirmados com a editora:
+
+- o que conta como uma rodada;
+- o que acontece ao passar do limite;
+- se há nova revisão após a última diagramação;
+- quem pode voltar uma etapa.
 
 ### 2.3 Treinamento e adoção
 
-Se a empresa hoje usa planilhas ou registros manuais, há risco de resistência à mudança. Como mitigação, prevê-se treinamento curto por perfil de usuário, material de apoio (manual ou guia rápido) e um período de uso acompanhado.
+Hoje a editora controla os livros com papéis, caderno, planilhas, WhatsApp e de cabeça, o que traz risco de resistência à mudança. Como mitigação, prevê-se treinamento curto por perfil de usuário, material de apoio (manual ou guia rápido) e um período de uso acompanhado.
 
 ### 2.4 Infraestrutura no local
 
-O sistema exige um computador ou servidor que fique ligado durante o expediente, conectado à rede local, com Apache e MySQL configurados. Os demais usuários acessam apenas pelo navegador. Se houver necessidade de acesso remoto, é preciso avaliar hospedagem externa.
+O sistema fica em uma hospedagem externa (Hostinger), então a editora não precisa manter um servidor próprio nem instalar nada nas estações de trabalho. Basta um computador ou celular com navegador atualizado e acesso à internet, o que também permite o acesso fora da editora. Em contrapartida, o uso depende da conexão com a internet e da disponibilidade da hospedagem.
 
 ### 2.5 Backup e continuidade
 
-Backup periódico do banco de dados (exportação automática ou agendada), armazenado fora da máquina do servidor, com procedimento de restauração documentado. Devem estar definidos o responsável e a frequência do backup.
+Backup periódico do banco de dados, armazenado fora do servidor de hospedagem, com procedimento de restauração documentado. Devem estar definidos o responsável e a frequência do backup. O histórico de movimentações nunca é apagado, o que preserva a rastreabilidade dos livros ao longo do tempo.
 
 ### 2.6 Suporte e manutenção
 
-Deve estar definido quem corrige falhas, aplica atualizações e faz ajustes após a entrega, e por qual canal a empresa solicita suporte. Como o código é em PHP puro e versionado no GitHub, a manutenção é simples e não depende de licenças.
+Deve estar definido quem corrige falhas, aplica atualizações e faz ajustes após a entrega, e por qual canal a editora solicita suporte. Após a apresentação, o sistema será ajustado e receberá novas funcionalidades conforme o feedback da editora. Como o código é em PHP puro e versionado no GitHub, a manutenção é simples e não depende de licenças.
 
 ### 2.7 Implantação e migração de dados
 
-A implantação deve ocorrer sem interromper o estoque: importação dos produtos e saldos atuais (por exemplo, a partir de planilha), fase de testes com dados reais, período curto de uso paralelo ao método antigo e, por fim, a virada definitiva para o sistema.
+A implantação deve ocorrer sem interromper a produção dos livros:
 
+1. Cadastro dos livros em andamento, com a etapa atual e o responsável de cada um, a partir dos registros usados hoje.
+2. Fase de testes com dados reais.
+3. Período curto de uso paralelo ao método antigo.
+4. Virada definitiva para o sistema.
 
 ---
 
