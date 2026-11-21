@@ -23,6 +23,6 @@ Desenvolver um sistema web capaz de:
 
 
 <h2>👨‍💻 Desenvolvimento</h2>
-<p>Projeto desenvolvido como parte das atividades acadêmicas da <strong>FATEC</strong>, com foco no desenvolvimento de uma aplicação web para gerenciamento de estoque.</p>
+<p>Projeto desenvolvido como parte das atividades acadêmicas da <strong>FATEC</strong>, com foco no desenvolvimento de uma aplicação web para controle editorial.</p>
 
-![Sistema de Controle de Estoque](https://raw.githubusercontent.com/VictorRdaSL/Projeto_Interdisciplinar_26-27/main/img/editora-home.jpg)
+![Sistema de Controle Editorial](https://raw.githubusercontent.com/VictorRdaSL/Projeto_Interdisciplinar_26-27/main/img/editora-home.jpg)
